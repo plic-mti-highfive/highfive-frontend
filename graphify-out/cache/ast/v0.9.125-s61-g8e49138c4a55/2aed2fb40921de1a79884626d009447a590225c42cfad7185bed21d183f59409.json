@@ -1,0 +1,694 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "label": "ProjectCreateInput.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagline",
+      "label": "tagline",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_description",
+      "label": "description",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_description_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_description_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "label": "tags",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_minitems",
+      "label": "minItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_needs",
+      "label": "needs",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_label",
+      "label": "label",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagid",
+      "label": "tagId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_visibility",
+      "label": "visibility",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_visibility_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_visibility_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_participation",
+      "label": "participation",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_participation_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_participation_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L57"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagline_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_description",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_description",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_description_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_description",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_description_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_minitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tags_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_needs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_label",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_label_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_tagid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_tagid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_visibility",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_visibility",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_visibility_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_visibility",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_visibility_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_participation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_participation",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_participation_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_properties_participation",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_participation_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_projectcreateinput_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ProjectCreateInput.json",
+      "source_location": "L57",
+      "weight": 1.0
+    }
+  ]
+}

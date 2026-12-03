@@ -1,0 +1,317 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "label": "ReportCreateInput.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targettype",
+      "label": "targetType",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targettype_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targettype_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targetid",
+      "label": "targetId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_reason",
+      "label": "reason",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_reason_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_reason_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_detail",
+      "label": "detail",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_detail_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_detail_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L32"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targettype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targettype",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targettype_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targettype",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targettype_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targetid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_targetid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_reason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_reason",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_reason_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_reason",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_reason_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_detail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_detail",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_detail_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_properties_detail",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_detail_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_reportcreateinput_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ReportCreateInput.json",
+      "source_location": "L32",
+      "weight": 1.0
+    }
+  ]
+}

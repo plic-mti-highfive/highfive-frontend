@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "label": "ApiErrorBody.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_code",
+      "label": "code",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_code_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_message",
+      "label": "message",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_message_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_details",
+      "label": "details",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_code",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_code",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_code_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_message",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_message_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_properties_details",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_apierrorbody_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ApiErrorBody.json",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ]
+}

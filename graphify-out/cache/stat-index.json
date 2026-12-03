@@ -1,0 +1,4223 @@
+{
+  ".github/workflows/e2e.yml": {
+    "size": 544,
+    "mtime_ns": 1793566849999919063,
+    "indexed_at_ns": 1796321141008861767,
+    "hashes": {
+      ".github/workflows/e2e.yml": "4fe2fe644c201d778e93bd0cbfde4108afed90720fa3c50818479edb54bcb22b"
+    },
+    "word_count": 70
+  },
+  ".github/workflows/pipeline.yml": {
+    "size": 3925,
+    "mtime_ns": 1793566849999919063,
+    "indexed_at_ns": 1796321141009710620,
+    "hashes": {
+      ".github/workflows/pipeline.yml": "8a01460d97f67dce61ccf73da6e5d42d1737accb178912653aa5154bc8f4241c"
+    },
+    "word_count": 392
+  },
+  ".lintstagedrc.mjs": {
+    "size": 145,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141013766116,
+    "hashes": {
+      ".lintstagedrc.mjs": "c533d462d001be487e7961bf62d6cc62eb71006f2e210328a671cab277f4c5d9"
+    },
+    "word_count": 15
+  },
+  ".portfolio.yml": {
+    "size": 1433,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141014352122,
+    "hashes": {
+      ".portfolio.yml": "9751099d58a80c01dddded1666caec4ad584b3bac12a28cb5da96ff30487c8e2"
+    },
+    "word_count": 186
+  },
+  ".vscode/settings.json": {
+    "size": 204,
+    "mtime_ns": 1776590124058453699,
+    "indexed_at_ns": 1796321141015647433,
+    "hashes": {
+      ".vscode/settings.json": "a24eb85ff103c14a09b7d1178cd7fcfc93b78ff975fe1549fcfa535ad3f0dbe5"
+    },
+    "word_count": 13
+  },
+  "CHANGELOG.md": {
+    "size": 6465,
+    "mtime_ns": 1793566849999919063,
+    "indexed_at_ns": 1796321141017296703,
+    "hashes": {
+      "CHANGELOG.md": "e3e8d8ac19ccf7ae83cbd8fad043d7fe65a8ef471a9b581b112ae2cdca41110f"
+    },
+    "word_count": 932
+  },
+  "DESIGN.md": {
+    "size": 22064,
+    "mtime_ns": 1791297957601172116,
+    "indexed_at_ns": 1796321141018751640,
+    "hashes": {
+      "DESIGN.md": "2e4a6f338a961c6d64a55de83474a93c666b1611fbd49fe43d387583c0328668"
+    },
+    "word_count": 3003
+  },
+  "PRODUCT.md": {
+    "size": 4986,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141020967749,
+    "hashes": {
+      "PRODUCT.md": "5799309d702bab3f39b678d66d06fb97d3ac5a24b735a6c1e8da00edcaa612ed"
+    },
+    "word_count": 757
+  },
+  "README.md": {
+    "size": 5892,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141022173013,
+    "hashes": {
+      "README.md": "be6fd82eb7c0d04772bf87df282cec9f69d9ea9e43f0ba7831041be5b41b0ef8"
+    },
+    "word_count": 655
+  },
+  "components.json": {
+    "size": 531,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141022601033,
+    "hashes": {
+      "components.json": "8f631194bcbcaa0bfa0fa5dda1997656a1592f57493c206f2c4a3e9303b4fece"
+    },
+    "word_count": 46
+  },
+  "docker-compose.yml": {
+    "size": 147,
+    "mtime_ns": 1789573210834246180,
+    "indexed_at_ns": 1796321141023056417,
+    "hashes": {
+      "docker-compose.yml": "ba293b560a58f43f93a83267c2c0996198be2b62edec51dd47d4242281d26920"
+    },
+    "word_count": 12
+  },
+  "docs/CAHIER-DE-TESTS.md": {
+    "size": 117757,
+    "mtime_ns": 1793566850000919087,
+    "indexed_at_ns": 1796321141024542533,
+    "hashes": {
+      "docs/CAHIER-DE-TESTS.md": "2b141844a0fa957a78e87dc1530c808beff9e27712d72faa7af5705482fbf67b"
+    },
+    "word_count": 11873
+  },
+  "docs/v2/API-ROUTES.md": {
+    "size": 36494,
+    "mtime_ns": 1793566850000919087,
+    "indexed_at_ns": 1796321141027851323,
+    "hashes": {
+      "docs/v2/API-ROUTES.md": "22d144ece814bba5e0bf6e0264caa7a76e2b2847d1f2757d0cfaaf72f86883cc"
+    },
+    "word_count": 3497
+  },
+  "docs/v2/CONVENTIONS.md": {
+    "size": 6942,
+    "mtime_ns": 1791304205597645667,
+    "indexed_at_ns": 1796321141029774578,
+    "hashes": {
+      "docs/v2/CONVENTIONS.md": "dee879904a8459ebc61abe92479f24c35b84c10c08f892e42614b12fe456624c"
+    },
+    "word_count": 613
+  },
+  "docs/v2/backend/SPEC.md": {
+    "size": 58537,
+    "mtime_ns": 1793566850000919087,
+    "indexed_at_ns": 1796321141031461958,
+    "hashes": {
+      "docs/v2/backend/SPEC.md": "ee575be6265510380233b7181f596e1a19bc5f08475b52550483783f52a04d60"
+    },
+    "word_count": 6491
+  },
+  "docs/v2/backend/openapi.yaml": {
+    "size": 89624,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141033010607,
+    "hashes": {
+      "docs/v2/backend/openapi.yaml": "b096c452f155791625aa7a7c9a3ad6e905e92804d0083bcd0ce60762ae32371c"
+    },
+    "word_count": 7228
+  },
+  "docs/v2/backend/schemas/AccentColor.json": {
+    "size": 141,
+    "mtime_ns": 1791297957602172133,
+    "indexed_at_ns": 1796321141034924592,
+    "hashes": {
+      "docs/v2/backend/schemas/AccentColor.json": "bcfa24930c79b431dfced9c7a80de88ae939cd954307bf95155777a4c9d2da8a"
+    },
+    "word_count": 10
+  },
+  "docs/v2/backend/schemas/AcceptSuggestedTasksInput.json": {
+    "size": 888,
+    "mtime_ns": 1791304212604652693,
+    "indexed_at_ns": 1796321141035682165,
+    "hashes": {
+      "docs/v2/backend/schemas/AcceptSuggestedTasksInput.json": "b4fc51287b0e88ac4ef6d3971f51bd1e6f4905b5dbcebc53723e511344d08d18"
+    },
+    "word_count": 68
+  },
+  "docs/v2/backend/schemas/AccountStatus.json": {
+    "size": 158,
+    "mtime_ns": 1791296094581123215,
+    "indexed_at_ns": 1796321141036456315,
+    "hashes": {
+      "docs/v2/backend/schemas/AccountStatus.json": "d7b295181a041fdd99fb97ceef17f21617f15d0f284631e4243155545891598f"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/AdminAction.json": {
+    "size": 1821,
+    "mtime_ns": 1791297957602172133,
+    "indexed_at_ns": 1796321141037130077,
+    "hashes": {
+      "docs/v2/backend/schemas/AdminAction.json": "01bde8d08711964e7cbcec002903aebdf2c2feb0156bcd7dabe5ed74e140d7d7"
+    },
+    "word_count": 88
+  },
+  "docs/v2/backend/schemas/AdminActionType.json": {
+    "size": 292,
+    "mtime_ns": 1791297957602172133,
+    "indexed_at_ns": 1796321141037795729,
+    "hashes": {
+      "docs/v2/backend/schemas/AdminActionType.json": "fc00dee763d2bbd0001852ac72e98198354d618782e0a72f8bee1146f0fdefc9"
+    },
+    "word_count": 18
+  },
+  "docs/v2/backend/schemas/AdminProjectMedia.json": {
+    "size": 2095,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141038439694,
+    "hashes": {
+      "docs/v2/backend/schemas/AdminProjectMedia.json": "495c796b5d57619554dc5e0b4c3c31c11be45bf6cbdcb4115418cb07404d5ca6"
+    },
+    "word_count": 137
+  },
+  "docs/v2/backend/schemas/AdminStats.json": {
+    "size": 1709,
+    "mtime_ns": 1791296094600123718,
+    "indexed_at_ns": 1796321141039140406,
+    "hashes": {
+      "docs/v2/backend/schemas/AdminStats.json": "7026a35c2f62d5b4d66920f0b7ab3b7bf32f7f354f0f51ff8abe2b50b45eadf9"
+    },
+    "word_count": 113
+  },
+  "docs/v2/backend/schemas/Announcement.json": {
+    "size": 1661,
+    "mtime_ns": 1791296091132031951,
+    "indexed_at_ns": 1796321141039838934,
+    "hashes": {
+      "docs/v2/backend/schemas/Announcement.json": "34f1de51a28393cb85448d42e2fc968b80d0caf9fff1c307973d49885b0c02d6"
+    },
+    "word_count": 82
+  },
+  "docs/v2/backend/schemas/AnnouncementCreateInput.json": {
+    "size": 416,
+    "mtime_ns": 1791296094605123850,
+    "indexed_at_ns": 1796321141040483089,
+    "hashes": {
+      "docs/v2/backend/schemas/AnnouncementCreateInput.json": "97b7655a11104fbdca4ea4b754642fa51a6e670becf0d2166637de1722e9a4a5"
+    },
+    "word_count": 37
+  },
+  "docs/v2/backend/schemas/ApiErrorBody.json": {
+    "size": 311,
+    "mtime_ns": 1791296094607123903,
+    "indexed_at_ns": 1796321141041128399,
+    "hashes": {
+      "docs/v2/backend/schemas/ApiErrorBody.json": "ec3e8936077e78e4693cb3865a01b7d1d2493ea54636a3048b12a2001cbae70f"
+    },
+    "word_count": 28
+  },
+  "docs/v2/backend/schemas/BannerFocal.json": {
+    "size": 357,
+    "mtime_ns": 1791297957602172133,
+    "indexed_at_ns": 1796321141041759666,
+    "hashes": {
+      "docs/v2/backend/schemas/BannerFocal.json": "eef8d87711645130fd4b9c7cc32c5c3f63d6b1b03e10380e3c314b53d66d49f3"
+    },
+    "word_count": 34
+  },
+  "docs/v2/backend/schemas/Column.json": {
+    "size": 1032,
+    "mtime_ns": 1791296094611124009,
+    "indexed_at_ns": 1796321141042366409,
+    "hashes": {
+      "docs/v2/backend/schemas/Column.json": "156888f866d7f7f6d017512eb640a37e0741d991d871a5d66cb5095abc7534cb"
+    },
+    "word_count": 66
+  },
+  "docs/v2/backend/schemas/ColumnCreateInput.json": {
+    "size": 401,
+    "mtime_ns": 1791296094612124035,
+    "indexed_at_ns": 1796321141043051559,
+    "hashes": {
+      "docs/v2/backend/schemas/ColumnCreateInput.json": "40951947bad1920f3ca83d422065bf75fbb12126e4c0ff47685047f60eb0b10e"
+    },
+    "word_count": 36
+  },
+  "docs/v2/backend/schemas/Comment.json": {
+    "size": 1806,
+    "mtime_ns": 1791296094614124088,
+    "indexed_at_ns": 1796321141043734241,
+    "hashes": {
+      "docs/v2/backend/schemas/Comment.json": "7eb220ddc666e3f8062e2d9c5ccdd1ef3cd82b682cfc4051af44388105bd03ea"
+    },
+    "word_count": 81
+  },
+  "docs/v2/backend/schemas/CommentCreateInput.json": {
+    "size": 546,
+    "mtime_ns": 1791296094616124141,
+    "indexed_at_ns": 1796321141044436941,
+    "hashes": {
+      "docs/v2/backend/schemas/CommentCreateInput.json": "4a3617450d23a248fc22d63ecdd4d2cd2a1ee82fc70b381827dfe24d8c6c2393"
+    },
+    "word_count": 33
+  },
+  "docs/v2/backend/schemas/Conversation.json": {
+    "size": 1888,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141045099676,
+    "hashes": {
+      "docs/v2/backend/schemas/Conversation.json": "4b0dadddfcd0d611f59b3971557dcc3d647313a469ccdcd212a4c814f0f059be"
+    },
+    "word_count": 88
+  },
+  "docs/v2/backend/schemas/ConversationCreateInput.json": {
+    "size": 768,
+    "mtime_ns": 1791296094623124327,
+    "indexed_at_ns": 1796321141045740708,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationCreateInput.json": "4c1d21a8dc29a943d4e71a73f53c18800418a0d3f94f57d282168e0e48a12dd6"
+    },
+    "word_count": 52
+  },
+  "docs/v2/backend/schemas/ConversationDetail.json": {
+    "size": 2996,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141046357744,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationDetail.json": "d9788a71a4aae96a7d4f7a4b5fd152a8df04d3ead0c2c50991fd826b41fda969"
+    },
+    "word_count": 160
+  },
+  "docs/v2/backend/schemas/ConversationParticipantsAddInput.json": {
+    "size": 582,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141047001807,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationParticipantsAddInput.json": "295f8f240a2669d4c0adcf4347d0187dea1a066fa5a49bb2c9d8e584f22252f7"
+    },
+    "word_count": 33
+  },
+  "docs/v2/backend/schemas/ConversationSummary.json": {
+    "size": 4356,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141047647570,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationSummary.json": "5b2050d402a32671cf4f62eca710d9752f17821d0aff735cafcb9c2c747b9d00"
+    },
+    "word_count": 234
+  },
+  "docs/v2/backend/schemas/ConversationType.json": {
+    "size": 157,
+    "mtime_ns": 1791296094638124723,
+    "indexed_at_ns": 1796321141048175782,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationType.json": "b2e06d1916954f5de2541be0e1925918d2f1218ef036451feebe5ddd71ea1133"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/ConversationUpdateInput.json": {
+    "size": 292,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141048815058,
+    "hashes": {
+      "docs/v2/backend/schemas/ConversationUpdateInput.json": "c03cfd041e0c1df8dfd808ea230489683013c5f8a074949e0a7b5ab64caeba7c"
+    },
+    "word_count": 24
+  },
+  "docs/v2/backend/schemas/CurrentUser.json": {
+    "size": 2217,
+    "mtime_ns": 1791296094643124856,
+    "indexed_at_ns": 1796321141049299317,
+    "hashes": {
+      "docs/v2/backend/schemas/CurrentUser.json": "512fcd929bb4801a28158598d1e5d39ac76d08a11eed53155094e1d1daeb25a1"
+    },
+    "word_count": 126
+  },
+  "docs/v2/backend/schemas/CursorPagination.json": {
+    "size": 304,
+    "mtime_ns": 1791296091104031210,
+    "indexed_at_ns": 1796321141049965370,
+    "hashes": {
+      "docs/v2/backend/schemas/CursorPagination.json": "509f6f8008a642d943875bf0234cd9831327e0774e28cb91896942d57f2922bb"
+    },
+    "word_count": 27
+  },
+  "docs/v2/backend/schemas/CustomizationImageUpload.json": {
+    "size": 554,
+    "mtime_ns": 1791297957602172133,
+    "indexed_at_ns": 1796321141050578572,
+    "hashes": {
+      "docs/v2/backend/schemas/CustomizationImageUpload.json": "4d66d5782e14605af6a19effa1edf82ddd05f89a29cc180ac0ab4e2c3c204b0e"
+    },
+    "word_count": 32
+  },
+  "docs/v2/backend/schemas/CustomizationSection.json": {
+    "size": 364,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141051183993,
+    "hashes": {
+      "docs/v2/backend/schemas/CustomizationSection.json": "a281937558bbeb995ba3db37b08754e62e37ecd605425598a724156103481331"
+    },
+    "word_count": 32
+  },
+  "docs/v2/backend/schemas/CustomizationSectionId.json": {
+    "size": 184,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141051798737,
+    "hashes": {
+      "docs/v2/backend/schemas/CustomizationSectionId.json": "ea45f699ae29ce914485ed3d9d83f858dac178cc48f73d351f0cd5efc6f38b3e"
+    },
+    "word_count": 14
+  },
+  "docs/v2/backend/schemas/DiscoverFeed.json": {
+    "size": 16266,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141052433639,
+    "hashes": {
+      "docs/v2/backend/schemas/DiscoverFeed.json": "c0d40848ff4273c56ee271ba91fd078c34c2ea62e058c781429b2f3c296d3ecb"
+    },
+    "word_count": 853
+  },
+  "docs/v2/backend/schemas/DiscoverSection.json": {
+    "size": 7637,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141053061401,
+    "hashes": {
+      "docs/v2/backend/schemas/DiscoverSection.json": "bb7c4ecfd8c13057baed187a14b8af98458ce8b5baa08cae7b9ee6126fd72e8c"
+    },
+    "word_count": 463
+  },
+  "docs/v2/backend/schemas/DiscoverSectionId.json": {
+    "size": 233,
+    "mtime_ns": 1791296091158032639,
+    "indexed_at_ns": 1796321141053622708,
+    "hashes": {
+      "docs/v2/backend/schemas/DiscoverSectionId.json": "870add270cdeba61cf916fde76c7f9442dd05ba8ca7e39983b413e9c8705049d"
+    },
+    "word_count": 16
+  },
+  "docs/v2/backend/schemas/GalleryItem.json": {
+    "size": 708,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141054230472,
+    "hashes": {
+      "docs/v2/backend/schemas/GalleryItem.json": "2193e9d625e3d6a7bdcdc1d517eabb8ef3e322df89b2c092308d2f40dbaa6460"
+    },
+    "word_count": 49
+  },
+  "docs/v2/backend/schemas/HexColor.json": {
+    "size": 138,
+    "mtime_ns": 1791297957603172151,
+    "indexed_at_ns": 1796321141054729094,
+    "hashes": {
+      "docs/v2/backend/schemas/HexColor.json": "83754bfe3aad37fb14eb1721935e8b9bb12ef8a14b2f76861790dd9dc081dba1"
+    },
+    "word_count": 10
+  },
+  "docs/v2/backend/schemas/Highfive.json": {
+    "size": 1097,
+    "mtime_ns": 1791296094678125782,
+    "indexed_at_ns": 1796321141055311736,
+    "hashes": {
+      "docs/v2/backend/schemas/Highfive.json": "11199eb0d48bd55e6fba82e14289244768fbbd7e1e50189b2c73a00081891a3b"
+    },
+    "word_count": 44
+  },
+  "docs/v2/backend/schemas/Id.json": {
+    "size": 304,
+    "mtime_ns": 1791296091098031051,
+    "indexed_at_ns": 1796321141055974474,
+    "hashes": {
+      "docs/v2/backend/schemas/Id.json": "1a597c370ad993a32b0ea63abe16e631ff3fe8acc1533095b9a7a67d4dbc47e4"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/Invitation.json": {
+    "size": 2369,
+    "mtime_ns": 1791296094682125888,
+    "indexed_at_ns": 1796321141056581001,
+    "hashes": {
+      "docs/v2/backend/schemas/Invitation.json": "d5caa01e63d0f178ca5b2e860f8b6ea5f2931aa24114039fb56f8bea11fe650a"
+    },
+    "word_count": 104
+  },
+  "docs/v2/backend/schemas/InvitationCreateInput.json": {
+    "size": 657,
+    "mtime_ns": 1791296094684125941,
+    "indexed_at_ns": 1796321141057221526,
+    "hashes": {
+      "docs/v2/backend/schemas/InvitationCreateInput.json": "6fbb3b4bcdf604b5d78df07d6c12f5336e2d8aec24daa8b4b131072e3e985c78"
+    },
+    "word_count": 41
+  },
+  "docs/v2/backend/schemas/InvitationStatus.json": {
+    "size": 173,
+    "mtime_ns": 1791296094685125967,
+    "indexed_at_ns": 1796321141057830249,
+    "hashes": {
+      "docs/v2/backend/schemas/InvitationStatus.json": "989f02d5677f92c9ac68621eb4bab53268bc8cab29ee86950113cdfce27bd5ea"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/IsoDateTime.json": {
+    "size": 423,
+    "mtime_ns": 1791296091099031078,
+    "indexed_at_ns": 1796321141058445512,
+    "hashes": {
+      "docs/v2/backend/schemas/IsoDateTime.json": "9603fc80cdd52b12502114dae8734f38454731caad49225452473a60aa147d1c"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/JoinRequest.json": {
+    "size": 1541,
+    "mtime_ns": 1791296094689750571,
+    "indexed_at_ns": 1796321141059054695,
+    "hashes": {
+      "docs/v2/backend/schemas/JoinRequest.json": "6abf8819ea396c8d66487f776e857f41f644b04cfdc9f6339388422b12687ee9"
+    },
+    "word_count": 71
+  },
+  "docs/v2/backend/schemas/JoinRequestCreateInput.json": {
+    "size": 247,
+    "mtime_ns": 1791296091130031898,
+    "indexed_at_ns": 1796321141059700163,
+    "hashes": {
+      "docs/v2/backend/schemas/JoinRequestCreateInput.json": "66b25585e16b3937931073bba9bec49c22b2aedc1a592bcd06a78cd553170d6a"
+    },
+    "word_count": 20
+  },
+  "docs/v2/backend/schemas/JoinRequestStatus.json": {
+    "size": 163,
+    "mtime_ns": 1791296094690126099,
+    "indexed_at_ns": 1796321141060315560,
+    "hashes": {
+      "docs/v2/backend/schemas/JoinRequestStatus.json": "b3bde3136475d433b0d5d376fb020e0ecfd98fbd403de383a71bcef79d0fe0ec"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/LoginInput.json": {
+    "size": 493,
+    "mtime_ns": 1791296094692126153,
+    "indexed_at_ns": 1796321141060961468,
+    "hashes": {
+      "docs/v2/backend/schemas/LoginInput.json": "b9045d92e6d6e6f56a3b31d1c88d0992a03598024d4b65568e07b509cb53a0d4"
+    },
+    "word_count": 34
+  },
+  "docs/v2/backend/schemas/Membership.json": {
+    "size": 1295,
+    "mtime_ns": 1791296094693126179,
+    "indexed_at_ns": 1796321141061600776,
+    "hashes": {
+      "docs/v2/backend/schemas/Membership.json": "95ff0540e31d11a1cd21cf9dd5e184301ee7e2a1ccfc9cbd01044f7acbdd688c"
+    },
+    "word_count": 63
+  },
+  "docs/v2/backend/schemas/MembershipRole.json": {
+    "size": 168,
+    "mtime_ns": 1791296094694126205,
+    "indexed_at_ns": 1796321141062093041,
+    "hashes": {
+      "docs/v2/backend/schemas/MembershipRole.json": "896f38b1b70bbebeeabbfc6781c23ddf241ec2833dc16bb8e8ab499da8310ae5"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/Message.json": {
+    "size": 4031,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141062716388,
+    "hashes": {
+      "docs/v2/backend/schemas/Message.json": "cc4c9c7040ccc5ca079c07e4f6addbd044d27dd3327ac972c1dbb1d17ce4ea7b"
+    },
+    "word_count": 188
+  },
+  "docs/v2/backend/schemas/MessageAttachment.json": {
+    "size": 1631,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141063365996,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageAttachment.json": "8543165263da4098beaa8167dc837c00dcae5bae605edcffc3d41c605c167d66"
+    },
+    "word_count": 93
+  },
+  "docs/v2/backend/schemas/MessageAttachmentKind.json": {
+    "size": 161,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141064023967,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageAttachmentKind.json": "327eb5b0ad2caae62326d4b56580fcd7f22ecd0169a770994365e34c5429f861"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/MessageAttachmentPreview.json": {
+    "size": 2324,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141064664203,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageAttachmentPreview.json": "615000f2ff96ccc841a5cac51baddc2625948931d1a5d6d14288c826ab16622a"
+    },
+    "word_count": 155
+  },
+  "docs/v2/backend/schemas/MessageBodyUpdateInput.json": {
+    "size": 291,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141065166171,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageBodyUpdateInput.json": "91c7d6eeaa7815c397871726af1e12a809b8d0a0a48a1ce067cd922e21103aca"
+    },
+    "word_count": 24
+  },
+  "docs/v2/backend/schemas/MessageCreateInput.json": {
+    "size": 2002,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141065655530,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageCreateInput.json": "66b160fab83297f8488265fe599609539ec760de0b7ac71ff06132db1df2a503"
+    },
+    "word_count": 110
+  },
+  "docs/v2/backend/schemas/MessageUpload.json": {
+    "size": 678,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141066148375,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageUpload.json": "aea7e2c7aab3f6beb5cf677d88def4c65b15ff60a88f31375656af45126ec60e"
+    },
+    "word_count": 46
+  },
+  "docs/v2/backend/schemas/MessageWithAuthor.json": {
+    "size": 7444,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141066642881,
+    "hashes": {
+      "docs/v2/backend/schemas/MessageWithAuthor.json": "0c4f82638f733b18018149c67e22a31ab43d06d4c528e84089e70aef4792d074"
+    },
+    "word_count": 391
+  },
+  "docs/v2/backend/schemas/Need.json": {
+    "size": 664,
+    "mtime_ns": 1791296094703126443,
+    "indexed_at_ns": 1796321141067185470,
+    "hashes": {
+      "docs/v2/backend/schemas/Need.json": "fad5f307f81bc5244661792ee189aad24278e09587b063597cda63f1c53306be"
+    },
+    "word_count": 47
+  },
+  "docs/v2/backend/schemas/Notification.json": {
+    "size": 2409,
+    "mtime_ns": 1791296094705126496,
+    "indexed_at_ns": 1796321141067838000,
+    "hashes": {
+      "docs/v2/backend/schemas/Notification.json": "0eda8c9d01717e5c2ec5eacac3f8cc8566d7bb0ec9e16e0e7c091b9dd0e6d883"
+    },
+    "word_count": 114
+  },
+  "docs/v2/backend/schemas/NotificationChannel.json": {
+    "size": 146,
+    "mtime_ns": 1791296094706126523,
+    "indexed_at_ns": 1796321141068492241,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationChannel.json": "c0ce95c4e983cd70b5da85596d15fb85a6dabe9f2cdb8ae8fd9aa791798fb0d9"
+    },
+    "word_count": 11
+  },
+  "docs/v2/backend/schemas/NotificationPreference.json": {
+    "size": 793,
+    "mtime_ns": 1791296094707126549,
+    "indexed_at_ns": 1796321141069080392,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationPreference.json": "94622ef195e17c98230088bf95a6630c1254b461fdfa182eea7c0d4de945b4ca"
+    },
+    "word_count": 50
+  },
+  "docs/v2/backend/schemas/NotificationPreferencesUpdateInput.json": {
+    "size": 901,
+    "mtime_ns": 1791296094709126602,
+    "indexed_at_ns": 1796321141069744321,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationPreferencesUpdateInput.json": "3d7ad20b68e302e1237b186268873081780fb4e99edcb7894f00bb63fa414ca8"
+    },
+    "word_count": 55
+  },
+  "docs/v2/backend/schemas/NotificationSummary.json": {
+    "size": 5822,
+    "mtime_ns": 1791296094711126655,
+    "indexed_at_ns": 1796321141070387647,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationSummary.json": "bb63ef7b5d4494a8bab446ee928c50a44a752045ff4517482d18bd8ae0d833ff"
+    },
+    "word_count": 326
+  },
+  "docs/v2/backend/schemas/NotificationTarget.json": {
+    "size": 2211,
+    "mtime_ns": 1791296094713126708,
+    "indexed_at_ns": 1796321141071077583,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationTarget.json": "8b03ddd2329f2a92d0625824911bf5005b3015af69e141ff866b000109c82b89"
+    },
+    "word_count": 156
+  },
+  "docs/v2/backend/schemas/NotificationTargetType.json": {
+    "size": 174,
+    "mtime_ns": 1791296094714126734,
+    "indexed_at_ns": 1796321141071600807,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationTargetType.json": "ef8fde6a23c9c14cd20a94a5fac46333c12cd585a642f04262aeffe552e32a44"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/NotificationType.json": {
+    "size": 460,
+    "mtime_ns": 1791296091147032348,
+    "indexed_at_ns": 1796321141072116371,
+    "hashes": {
+      "docs/v2/backend/schemas/NotificationType.json": "7a0bb076683d92ef0aace8ed92fb9c35bedaa6b59cb737c5709cdfa35ac0b70d"
+    },
+    "word_count": 24
+  },
+  "docs/v2/backend/schemas/PaginatedCurrentUser.json": {
+    "size": 2999,
+    "mtime_ns": 1791296094717126814,
+    "indexed_at_ns": 1796321141072748683,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedCurrentUser.json": "faef3d9960e23de778b1af232ae1bdfdb57919c4273e0b616d8d08cdeecf2279"
+    },
+    "word_count": 160
+  },
+  "docs/v2/backend/schemas/PaginatedMessageWithAuthor.json": {
+    "size": 9240,
+    "mtime_ns": 1793566850001919111,
+    "indexed_at_ns": 1796321141073412634,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedMessageWithAuthor.json": "15714b2d5e17edf78884ad7ee1c11598637458868632f2563922374060732a31"
+    },
+    "word_count": 427
+  },
+  "docs/v2/backend/schemas/PaginatedNotificationSummary.json": {
+    "size": 7402,
+    "mtime_ns": 1791296094722126946,
+    "indexed_at_ns": 1796321141074143007,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedNotificationSummary.json": "6df8793ea119c576926de72d2f377267a7994a475603adb439b61c2ab302c328"
+    },
+    "word_count": 362
+  },
+  "docs/v2/backend/schemas/PaginatedProjectSummary.json": {
+    "size": 6859,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141074842986,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedProjectSummary.json": "c4b5ac2086889ba6c69604fc61060741c59f93138cc3582e760d24b3d577ad7c"
+    },
+    "word_count": 400
+  },
+  "docs/v2/backend/schemas/PaginatedReportSummary.json": {
+    "size": 5652,
+    "mtime_ns": 1791296094730127158,
+    "indexed_at_ns": 1796321141075544468,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedReportSummary.json": "0bd45e1dd26c1b767ee373003f391a5b5cee88033b31dee4ea2fc1e1ebbb474b"
+    },
+    "word_count": 286
+  },
+  "docs/v2/backend/schemas/PaginatedTag.json": {
+    "size": 1104,
+    "mtime_ns": 1791296094732127211,
+    "indexed_at_ns": 1796321141076248090,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedTag.json": "6405eb5b2ab6620c5a514601f8b4b497cc9fc4b1f031a6e8e0de438dfe3236a8"
+    },
+    "word_count": 93
+  },
+  "docs/v2/backend/schemas/PaginatedUserSummary.json": {
+    "size": 1267,
+    "mtime_ns": 1791296094733127237,
+    "indexed_at_ns": 1796321141076888400,
+    "hashes": {
+      "docs/v2/backend/schemas/PaginatedUserSummary.json": "12b02484f9be7870929b90abdf339791ba84d016bbef52fa0860f4d5231435e7"
+    },
+    "word_count": 87
+  },
+  "docs/v2/backend/schemas/Participation.json": {
+    "size": 159,
+    "mtime_ns": 1791296094734127264,
+    "indexed_at_ns": 1796321141077523511,
+    "hashes": {
+      "docs/v2/backend/schemas/Participation.json": "8074349e0d1352e2d3ea4bbc9381b3cb7909e0f964899492aef2f53795ab9343"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/PasswordResetInput.json": {
+    "size": 348,
+    "mtime_ns": 1791296094735127290,
+    "indexed_at_ns": 1796321141078166859,
+    "hashes": {
+      "docs/v2/backend/schemas/PasswordResetInput.json": "6ce4f6e981d69786ac100d6df62f29919069a7e359a18b29334e05c147e12831"
+    },
+    "word_count": 30
+  },
+  "docs/v2/backend/schemas/PasswordResetRequestInput.json": {
+    "size": 402,
+    "mtime_ns": 1791296094736127317,
+    "indexed_at_ns": 1796321141078784728,
+    "hashes": {
+      "docs/v2/backend/schemas/PasswordResetRequestInput.json": "26f1dff464ba6a5b6748dcb7427aa4fc4ffd686ef624c6bfa77117344eccb7d0"
+    },
+    "word_count": 24
+  },
+  "docs/v2/backend/schemas/PlatformRole.json": {
+    "size": 142,
+    "mtime_ns": 1791296094737127343,
+    "indexed_at_ns": 1796321141079387335,
+    "hashes": {
+      "docs/v2/backend/schemas/PlatformRole.json": "815388e5daabaf539af4407ccd03a599a46c648398f34deaf57ab73d3b7c4a95"
+    },
+    "word_count": 11
+  },
+  "docs/v2/backend/schemas/Project.json": {
+    "size": 7311,
+    "mtime_ns": 1791303318385762301,
+    "indexed_at_ns": 1796321141080004882,
+    "hashes": {
+      "docs/v2/backend/schemas/Project.json": "fd5e762106684a99643def2f5f13ee8a06fb35a92291c2e327188162cbabfd65"
+    },
+    "word_count": 432
+  },
+  "docs/v2/backend/schemas/ProjectBanner.json": {
+    "size": 996,
+    "mtime_ns": 1791303318386039098,
+    "indexed_at_ns": 1796321141080703209,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectBanner.json": "a1ad278cf1f3881783c0ccbb673a2413cb9e91cc96e62e78a4a5e317f6866043"
+    },
+    "word_count": 74
+  },
+  "docs/v2/backend/schemas/ProjectCreateInput.json": {
+    "size": 1236,
+    "mtime_ns": 1791296094745127555,
+    "indexed_at_ns": 1796321141081199985,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectCreateInput.json": "2aed2fb40921de1a79884626d009447a590225c42cfad7185bed21d183f59409"
+    },
+    "word_count": 108
+  },
+  "docs/v2/backend/schemas/ProjectCustomization.json": {
+    "size": 3144,
+    "mtime_ns": 1791303318386073408,
+    "indexed_at_ns": 1796321141081833663,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectCustomization.json": "e0465c75b67a6c361ebe6bfde61d59899d37b627b98d28b60e8411ac66680bf4"
+    },
+    "word_count": 221
+  },
+  "docs/v2/backend/schemas/ProjectFile.json": {
+    "size": 1693,
+    "mtime_ns": 1791296091138705085,
+    "indexed_at_ns": 1796321141082478366,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectFile.json": "63a6a9cf66ba1a19289e5ef614d033b704376d57943925e8b64139d2a50ebf41"
+    },
+    "word_count": 84
+  },
+  "docs/v2/backend/schemas/ProjectState.json": {
+    "size": 162,
+    "mtime_ns": 1791296094750127687,
+    "indexed_at_ns": 1796321141083106099,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectState.json": "ae428e291dadc034909bf4d9f1bf1514761612cbef36e03d0f3a121e483bddc9"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/ProjectSummary.json": {
+    "size": 5297,
+    "mtime_ns": 1791303318386100460,
+    "indexed_at_ns": 1796321141083725287,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectSummary.json": "576ea504decd0a2e38be9f6f4771273be58694b710445699e1940ef3aaec3877"
+    },
+    "word_count": 366
+  },
+  "docs/v2/backend/schemas/ProjectTheme.json": {
+    "size": 548,
+    "mtime_ns": 1791297957603172151,
+    "indexed_at_ns": 1796321141084429147,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectTheme.json": "48c22c7c6922e8bb838b497eb33e04be47abdf3b35e6bc5f526769ca48bfad6e"
+    },
+    "word_count": 46
+  },
+  "docs/v2/backend/schemas/ProjectTransition.json": {
+    "size": 186,
+    "mtime_ns": 1791296094754127793,
+    "indexed_at_ns": 1796321141085018183,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectTransition.json": "4db42981c55c073c239dd20bc7cb53f7bb124ea803e726fe4c6e6f77549cd41a"
+    },
+    "word_count": 14
+  },
+  "docs/v2/backend/schemas/ProjectUpdateInput.json": {
+    "size": 1561,
+    "mtime_ns": 1791296094756127846,
+    "indexed_at_ns": 1796321141085641347,
+    "hashes": {
+      "docs/v2/backend/schemas/ProjectUpdateInput.json": "22f3b72d36def79634adb7d7cc98d5b5bfe7579c2d8ebc35b2f5d51c7768df74"
+    },
+    "word_count": 120
+  },
+  "docs/v2/backend/schemas/ProposedTask.json": {
+    "size": 531,
+    "mtime_ns": 1791304212604652693,
+    "indexed_at_ns": 1796321141086287994,
+    "hashes": {
+      "docs/v2/backend/schemas/ProposedTask.json": "22f48334547d7cd3d5e48fc8e2f4237540c12e8458e33c3ba943783e8da274d9"
+    },
+    "word_count": 47
+  },
+  "docs/v2/backend/schemas/RegisterInput.json": {
+    "size": 732,
+    "mtime_ns": 1791296094758127899,
+    "indexed_at_ns": 1796321141086897941,
+    "hashes": {
+      "docs/v2/backend/schemas/RegisterInput.json": "0ee35bb3f9758b7733eda08d4017e8c005e587961bbb8230c4131198208222ef"
+    },
+    "word_count": 55
+  },
+  "docs/v2/backend/schemas/Report.json": {
+    "size": 2154,
+    "mtime_ns": 1791296094762128004,
+    "indexed_at_ns": 1796321141087517099,
+    "hashes": {
+      "docs/v2/backend/schemas/Report.json": "a722551ed2ee29425265d65450f2ea140054f1ce5c78b8b61cf5651b35731963"
+    },
+    "word_count": 108
+  },
+  "docs/v2/backend/schemas/ReportCreateInput.json": {
+    "size": 854,
+    "mtime_ns": 1791296094764128057,
+    "indexed_at_ns": 1796321141088167925,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportCreateInput.json": "30d7ea64d6d378983f4ac5f5b6aafc4b826affc4fe4afb0b8f718894b07974ea"
+    },
+    "word_count": 57
+  },
+  "docs/v2/backend/schemas/ReportReason.json": {
+    "size": 227,
+    "mtime_ns": 1791296091162032745,
+    "indexed_at_ns": 1796321141088778204,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportReason.json": "bbbbe1fd5f3f1945879fbd816ca724401a73dfad8c84b79d86a3a5821e4d648e"
+    },
+    "word_count": 17
+  },
+  "docs/v2/backend/schemas/ReportStatus.json": {
+    "size": 153,
+    "mtime_ns": 1791296094766128110,
+    "indexed_at_ns": 1796321141089379524,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportStatus.json": "99e5f1d39e25f3720540a70938b61dfabc07b32335e2a2cf819e55ffee79cbdf"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/ReportSummary.json": {
+    "size": 4444,
+    "mtime_ns": 1791296094768128163,
+    "indexed_at_ns": 1796321141090040102,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportSummary.json": "3c10809aa2a4eb04072eaff4e89f7c2e5900ddec567e32529111031b95a0e88b"
+    },
+    "word_count": 252
+  },
+  "docs/v2/backend/schemas/ReportTargetPreview.json": {
+    "size": 1227,
+    "mtime_ns": 1791296094769128190,
+    "indexed_at_ns": 1796321141090719427,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportTargetPreview.json": "d6542e59c517e6503767462b27a810352f78ada4a00b9ad875f52b60f1dd53b2"
+    },
+    "word_count": 86
+  },
+  "docs/v2/backend/schemas/ReportTargetType.json": {
+    "size": 168,
+    "mtime_ns": 1791296094770128216,
+    "indexed_at_ns": 1796321141091340263,
+    "hashes": {
+      "docs/v2/backend/schemas/ReportTargetType.json": "3a46e4a0e47e9f820f8198d79c845adbe151016baa50e76d86c69d2e62e08287"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/SearchEntityType.json": {
+    "size": 156,
+    "mtime_ns": 1791296094771128243,
+    "indexed_at_ns": 1796321141091964871,
+    "hashes": {
+      "docs/v2/backend/schemas/SearchEntityType.json": "9e488cc914c11074919ad6b3a69fb7bb6a9cc13c0df1a3362db9e8a0fe8ad35d"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/SearchParams.json": {
+    "size": 704,
+    "mtime_ns": 1791296094773128296,
+    "indexed_at_ns": 1796321141092744648,
+    "hashes": {
+      "docs/v2/backend/schemas/SearchParams.json": "987246084d9e3d8a3519fa8a76b99436ead02cf361d0283b4155e047fcd32a3a"
+    },
+    "word_count": 68
+  },
+  "docs/v2/backend/schemas/SearchResults.json": {
+    "size": 10378,
+    "mtime_ns": 1791303318386132668,
+    "indexed_at_ns": 1796321141093405165,
+    "hashes": {
+      "docs/v2/backend/schemas/SearchResults.json": "bc1afcd0338a52991fe53019bd536e3d3027c16aeb1b3c8d5dfe3a1a856cf94b"
+    },
+    "word_count": 584
+  },
+  "docs/v2/backend/schemas/SearchSort.json": {
+    "size": 164,
+    "mtime_ns": 1791296094777128401,
+    "indexed_at_ns": 1796321141094147497,
+    "hashes": {
+      "docs/v2/backend/schemas/SearchSort.json": "a8e55ba6091df3e2b07fb87d24b360c88638cb27822a42eef0e8a7426602751f"
+    },
+    "word_count": 13
+  },
+  "docs/v2/backend/schemas/Session.json": {
+    "size": 2666,
+    "mtime_ns": 1791296094778128428,
+    "indexed_at_ns": 1796321141094647901,
+    "hashes": {
+      "docs/v2/backend/schemas/Session.json": "146593988c1c0a1c6bb825b3702994794f2e320909b353dbb6f7b70386d921c5"
+    },
+    "word_count": 144
+  },
+  "docs/v2/backend/schemas/Slug.json": {
+    "size": 183,
+    "mtime_ns": 1791296091100031104,
+    "indexed_at_ns": 1796321141095282847,
+    "hashes": {
+      "docs/v2/backend/schemas/Slug.json": "88277d80c6c6cc5e8bb46e8993fb9d086a1493fb3ad72374a85e2c6fd54b9c6b"
+    },
+    "word_count": 14
+  },
+  "docs/v2/backend/schemas/Tag.json": {
+    "size": 604,
+    "mtime_ns": 1791296094780128481,
+    "indexed_at_ns": 1796321141095881861,
+    "hashes": {
+      "docs/v2/backend/schemas/Tag.json": "f5942bb0325a408c0f61b21035ea2cd6d24ebc452bbede01bad85eb8b0d9aa9e"
+    },
+    "word_count": 59
+  },
+  "docs/v2/backend/schemas/TagAccent.json": {
+    "size": 174,
+    "mtime_ns": 1791296094782128534,
+    "indexed_at_ns": 1796321141096498243,
+    "hashes": {
+      "docs/v2/backend/schemas/TagAccent.json": "b5e0e25cc1b5ca798a581545322ddfd144570aa421874438e01c971e3b1971b7"
+    },
+    "word_count": 15
+  },
+  "docs/v2/backend/schemas/TagFamily.json": {
+    "size": 161,
+    "mtime_ns": 1791296094783128560,
+    "indexed_at_ns": 1796321141097108798,
+    "hashes": {
+      "docs/v2/backend/schemas/TagFamily.json": "d3c2bb343a089dc58a956f210ff694a8b61be0bda5bcbbfe2b63f3399252904c"
+    },
+    "word_count": 14
+  },
+  "docs/v2/backend/schemas/Task.json": {
+    "size": 2383,
+    "mtime_ns": 1791296091135032031,
+    "indexed_at_ns": 1796321141097738082,
+    "hashes": {
+      "docs/v2/backend/schemas/Task.json": "322756b946b769fe7c7450f5a8f5ced4c97293b80e44d3ffd46940b202c9d0ef"
+    },
+    "word_count": 114
+  },
+  "docs/v2/backend/schemas/TaskCreateInput.json": {
+    "size": 1249,
+    "mtime_ns": 1791296094785128613,
+    "indexed_at_ns": 1796321141098372897,
+    "hashes": {
+      "docs/v2/backend/schemas/TaskCreateInput.json": "9c0289a51538d70f15bdaa85e71f37ee940d1b6c4bbe34d82de9bf08a8629cc1"
+    },
+    "word_count": 64
+  },
+  "docs/v2/backend/schemas/TaskMoveInput.json": {
+    "size": 564,
+    "mtime_ns": 1791296094786128639,
+    "indexed_at_ns": 1796321141098992094,
+    "hashes": {
+      "docs/v2/backend/schemas/TaskMoveInput.json": "574dddb2303f41ab38be85e739ece8f09b2f2e3142e7ef8c9ca12e7399b41405"
+    },
+    "word_count": 34
+  },
+  "docs/v2/backend/schemas/TaskUpdateInput.json": {
+    "size": 1056,
+    "mtime_ns": 1791296091136032057,
+    "indexed_at_ns": 1796321141099632730,
+    "hashes": {
+      "docs/v2/backend/schemas/TaskUpdateInput.json": "b6c313727f522dae13745de6a7d6d5b714cccb71421a5ca1d4b84ca66ff3029e"
+    },
+    "word_count": 61
+  },
+  "docs/v2/backend/schemas/TrendingTag.json": {
+    "size": 947,
+    "mtime_ns": 1791296094791128772,
+    "indexed_at_ns": 1796321141100257913,
+    "hashes": {
+      "docs/v2/backend/schemas/TrendingTag.json": "81cd42b46578affb4f757aab3e66d6773a01f57abb293a26044c0aa87bb6705f"
+    },
+    "word_count": 81
+  },
+  "docs/v2/backend/schemas/User.json": {
+    "size": 1353,
+    "mtime_ns": 1791296094793128825,
+    "indexed_at_ns": 1796321141100874464,
+    "hashes": {
+      "docs/v2/backend/schemas/User.json": "0387948ef3bc5e0f23584f23c77a20ed649d3ef3700dd5727a736e029803dd93"
+    },
+    "word_count": 85
+  },
+  "docs/v2/backend/schemas/UserProfileUpdateInput.json": {
+    "size": 460,
+    "mtime_ns": 1791296091113031448,
+    "indexed_at_ns": 1796321141101603265,
+    "hashes": {
+      "docs/v2/backend/schemas/UserProfileUpdateInput.json": "b3ac96de2f9f8860b0760457413db26609fa56b37ad9384ef6d7674ab6d25127"
+    },
+    "word_count": 41
+  },
+  "docs/v2/backend/schemas/UserSummary.json": {
+    "size": 755,
+    "mtime_ns": 1791296094799128983,
+    "indexed_at_ns": 1796321141102227802,
+    "hashes": {
+      "docs/v2/backend/schemas/UserSummary.json": "7e80132d8e5b127c401f0a5163f4c9804563bf69bbbba64522e94021cc87e4c6"
+    },
+    "word_count": 53
+  },
+  "docs/v2/backend/schemas/Username.json": {
+    "size": 175,
+    "mtime_ns": 1791296091107031290,
+    "indexed_at_ns": 1796321141102862142,
+    "hashes": {
+      "docs/v2/backend/schemas/Username.json": "e0c6e9708687ae4df740615ce89c841492f7630974dd4e3d2da6e77d8f37970a"
+    },
+    "word_count": 14
+  },
+  "docs/v2/backend/schemas/Visibility.json": {
+    "size": 142,
+    "mtime_ns": 1791296094802129063,
+    "indexed_at_ns": 1796321141103475524,
+    "hashes": {
+      "docs/v2/backend/schemas/Visibility.json": "c9c85ed16819684700889fcb7268b160717126c41dc6cc43035a587fd3974780"
+    },
+    "word_count": 11
+  },
+  "docs/v2/backend/schemas/Wall.json": {
+    "size": 904,
+    "mtime_ns": 1791296094804129116,
+    "indexed_at_ns": 1796321141104079947,
+    "hashes": {
+      "docs/v2/backend/schemas/Wall.json": "27ca8111f6ce72a85522612ac060cbe6cb1c9ba890c76068ffcd2434ef706c59"
+    },
+    "word_count": 41
+  },
+  "docs/v2/backend/schemas/WallRole.json": {
+    "size": 148,
+    "mtime_ns": 1791304212604952753,
+    "indexed_at_ns": 1796321141104742523,
+    "hashes": {
+      "docs/v2/backend/schemas/WallRole.json": "dba6086536b98b8f18e0846e9fbb8ccedf64ca96703e31befabc00d279e031cd"
+    },
+    "word_count": 12
+  },
+  "docs/v2/backend/schemas/WallSession.json": {
+    "size": 799,
+    "mtime_ns": 1791304212604952753,
+    "indexed_at_ns": 1796321141105427195,
+    "hashes": {
+      "docs/v2/backend/schemas/WallSession.json": "8b90a58444f031941f65644ed8841f9fb57dfa53764a2a28751c029c518f212b"
+    },
+    "word_count": 58
+  },
+  "docs/v2/backend/schemas/WallSuggestions.json": {
+    "size": 890,
+    "mtime_ns": 1791304212604952753,
+    "indexed_at_ns": 1796321141106075900,
+    "hashes": {
+      "docs/v2/backend/schemas/WallSuggestions.json": "2f37911366cd368451ecd2e418f50b262d774fd4d25ce0c4ea8074d733296398"
+    },
+    "word_count": 70
+  },
+  "docs/v2/backend/schemas/WallToTasksInput.json": {
+    "size": 550,
+    "mtime_ns": 1791297957603172151,
+    "indexed_at_ns": 1796321141106572977,
+    "hashes": {
+      "docs/v2/backend/schemas/WallToTasksInput.json": "16b704e9aeb335187592717cfe99c0d08adaf091c670f18083d11aa6a1815302"
+    },
+    "word_count": 45
+  },
+  "docs/v2/customization-scope.md": {
+    "size": 10995,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141108074528,
+    "hashes": {
+      "docs/v2/customization-scope.md": "9423d642527d9f165c2a35a24c5c19d49791f3a44eaf67c02536fba941358bed"
+    },
+    "word_count": 1581
+  },
+  "eslint.config.js": {
+    "size": 623,
+    "mtime_ns": 1789573210837497678,
+    "indexed_at_ns": 1796321141108656597,
+    "hashes": {
+      "eslint.config.js": "8d47d37b4fedcf255d7d7686fde392706186827c56b7eed1e7afa11feb9a14c1"
+    },
+    "word_count": 50
+  },
+  "index.html": {
+    "size": 361,
+    "mtime_ns": 1776590124058453699,
+    "indexed_at_ns": 1796321141109529793,
+    "hashes": {
+      "index.html": "228ffeba7412f693adf03fe4a8db86937d48ff9444d660ab3e1028ff7dd2e09b"
+    },
+    "word_count": 28
+  },
+  "package.json": {
+    "size": 2142,
+    "mtime_ns": 1791304212604952753,
+    "indexed_at_ns": 1796321141110012553,
+    "hashes": {
+      "package.json": "4dd75f43c4ad300908f4c4398d687e13f536611831597b126362b14e7b589077"
+    },
+    "word_count": 165
+  },
+  "pnpm-workspace.yaml": {
+    "size": 39,
+    "mtime_ns": 1789573210838497698,
+    "indexed_at_ns": 1796321141110711937,
+    "hashes": {
+      "pnpm-workspace.yaml": "e27825a5959b110c91507c7e9813f7e07151722ae49d2d8ac40e6d44db07ed2f"
+    },
+    "word_count": 5
+  },
+  "public/favicon.svg": {
+    "size": 9522,
+    "mtime_ns": 1776590124060453829,
+    "indexed_at_ns": 1796321141111146302,
+    "hashes": {
+      "public/favicon.svg": "892990fa5e09648dab3c25af3670bec40a7f09601c3c5096959840060ebeac14"
+    },
+    "word_count": 491
+  },
+  "public/icons.svg": {
+    "size": 5031,
+    "mtime_ns": 1776590124060453829,
+    "indexed_at_ns": 1796321141111823639,
+    "hashes": {
+      "public/icons.svg": "b387c02c6b89e00e196358fb912991ac7b576fc46ba7808f4d330de9659c8f91"
+    },
+    "word_count": 382
+  },
+  "public/mockServiceWorker.js": {
+    "size": 9740,
+    "mtime_ns": 1789573210838497698,
+    "indexed_at_ns": 1796321141112301327,
+    "hashes": {
+      "public/mockServiceWorker.js": "83c3aad7a14e6dec6206e39c8b5842d0cad6acf21c98d1cbb836524dd506e7ab"
+    },
+    "word_count": 1054
+  },
+  "scripts/check-tokens.mjs": {
+    "size": 5374,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141113088068,
+    "hashes": {
+      "scripts/check-tokens.mjs": "fbb45db132a4d92d166b5bfce106e4932fa45ee5fba14ce53d94d16900598df7"
+    },
+    "word_count": 586
+  },
+  "scripts/export-schemas.mjs": {
+    "size": 4005,
+    "mtime_ns": 1789573210839497719,
+    "indexed_at_ns": 1796321141113743938,
+    "hashes": {
+      "scripts/export-schemas.mjs": "5c656c7deb2c6e7c15fedc45bee97bada906b8395030d3679b184907100872c6"
+    },
+    "word_count": 404
+  },
+  "src/api/admin.ts": {
+    "size": 2648,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141114309271,
+    "hashes": {
+      "src/api/admin.ts": "790fc62d6cec248a2f02331c3e041c9d889dd4cfcf1fbeecc9eae1667ce3769e"
+    },
+    "word_count": 270
+  },
+  "src/api/announcements.ts": {
+    "size": 1268,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141114804139,
+    "hashes": {
+      "src/api/announcements.ts": "292460c660677db48d73a51518296157325574077a7187577cd408cc25441076"
+    },
+    "word_count": 114
+  },
+  "src/api/auth.ts": {
+    "size": 1149,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141115254327,
+    "hashes": {
+      "src/api/auth.ts": "0ebedbf326ce32e1987776fbea76475f7b6b640448390895fc9e07afb08734a0"
+    },
+    "word_count": 115
+  },
+  "src/api/client.msw.test.ts": {
+    "size": 5355,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141115707302,
+    "hashes": {
+      "src/api/client.msw.test.ts": "1c5eff1931746488cea5c3d76b19a48040cb2405d4ef53a2318bb05a19089118"
+    },
+    "word_count": 562
+  },
+  "src/api/client.test.ts": {
+    "size": 1336,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141116374597,
+    "hashes": {
+      "src/api/client.test.ts": "8492fd4d448e920ce1a45c77c9e9d88cf843364e28359d4d4f71ce83dce392e4"
+    },
+    "word_count": 154
+  },
+  "src/api/client.ts": {
+    "size": 4714,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141116851580,
+    "hashes": {
+      "src/api/client.ts": "84248c9b8eacf59cd337bf4509979c9902e77a68a7f7c4a47b8f7348b4c2a835"
+    },
+    "word_count": 588
+  },
+  "src/api/comments.ts": {
+    "size": 1078,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141117353018,
+    "hashes": {
+      "src/api/comments.ts": "1f034c1a203bb68321ac5d4c458be7eea99b3cb5a1732e81e5c1571b8406882c"
+    },
+    "word_count": 105
+  },
+  "src/api/config.ts": {
+    "size": 820,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141117800138,
+    "hashes": {
+      "src/api/config.ts": "0c29ad62f31ca8eb59c1a9c126520f6a6b1f3710752ae42d10d40dbd2761131f"
+    },
+    "word_count": 139
+  },
+  "src/api/conversations.ts": {
+    "size": 4049,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141118361141,
+    "hashes": {
+      "src/api/conversations.ts": "bc33a404dbdac13a6b338078d90c2458c201db93f13159dce126a567489a9013"
+    },
+    "word_count": 389
+  },
+  "src/api/customization.test.ts": {
+    "size": 2423,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141118842019,
+    "hashes": {
+      "src/api/customization.test.ts": "addb7afb509866ab5c7072f93784a6c6e048613798f7664ba6ce5b3793ddbc3c"
+    },
+    "word_count": 251
+  },
+  "src/api/customization.ts": {
+    "size": 2475,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141119422850,
+    "hashes": {
+      "src/api/customization.ts": "46e69f57782fdcae835e1a1a4092969b4a8a841fd7bbe46207555e4985dde1fd"
+    },
+    "word_count": 288
+  },
+  "src/api/files.ts": {
+    "size": 1061,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141120032971,
+    "hashes": {
+      "src/api/files.ts": "0d31c064268f2a92f2f046ec018b5264462e3d8964dbbfa43ed260ff08657e97"
+    },
+    "word_count": 117
+  },
+  "src/api/highfives.ts": {
+    "size": 1219,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141120489175,
+    "hashes": {
+      "src/api/highfives.ts": "9cdc67eb2251a1bdf61657abf0cea3a71fb5c5f039397dd55d67d6527aa5d4c7"
+    },
+    "word_count": 124
+  },
+  "src/api/memberships.ts": {
+    "size": 3470,
+    "mtime_ns": 1791304025203047764,
+    "indexed_at_ns": 1796321141120936956,
+    "hashes": {
+      "src/api/memberships.ts": "d1014bf0ef02dfe784c24337d3a1b835529d1f267e3e5f48a7c7d66076134351"
+    },
+    "word_count": 333
+  },
+  "src/api/notifications.ts": {
+    "size": 1366,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141121581332,
+    "hashes": {
+      "src/api/notifications.ts": "dda74154a3f63bd92bc3a63445cc1ef56fcb1f1991048d753b52dc8193509937"
+    },
+    "word_count": 120
+  },
+  "src/api/projects.ts": {
+    "size": 2383,
+    "mtime_ns": 1789573210840603616,
+    "indexed_at_ns": 1796321141122156167,
+    "hashes": {
+      "src/api/projects.ts": "2e87baa7191a7c79bd787fbe74dd329b2afae082d2611e075cf632992fb7df8a"
+    },
+    "word_count": 241
+  },
+  "src/api/queries/admin.ts": {
+    "size": 6936,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141122900504,
+    "hashes": {
+      "src/api/queries/admin.ts": "2f8d79f5fd53f3e8b281c5a0fdae0292296a9d2c4846dfc4a5d9aa0b309f7553"
+    },
+    "word_count": 730
+  },
+  "src/api/queries/announcements.ts": {
+    "size": 1683,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141123506649,
+    "hashes": {
+      "src/api/queries/announcements.ts": "09a8edf8d4041a6355ab77c913d97d6748055cc92991cb26d1ec6e11b0cbe75c"
+    },
+    "word_count": 150
+  },
+  "src/api/queries/auth.ts": {
+    "size": 2522,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141123991655,
+    "hashes": {
+      "src/api/queries/auth.ts": "4bcb112012832d941ecec1322cf68c1a81871e2823415b4a6ee9d0d37953dc16"
+    },
+    "word_count": 292
+  },
+  "src/api/queries/comments.ts": {
+    "size": 1411,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141124638508,
+    "hashes": {
+      "src/api/queries/comments.ts": "635ba5ab9d4c8dd994fb7d47d0b133583c8079fa141af16a0668811458d20cce"
+    },
+    "word_count": 126
+  },
+  "src/api/queries/conversations.ts": {
+    "size": 7106,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141125107824,
+    "hashes": {
+      "src/api/queries/conversations.ts": "0183f3b37ba47073e96d97bc40f81d40bc41713e8d54300ae9f977d273b269f9"
+    },
+    "word_count": 642
+  },
+  "src/api/queries/customization.ts": {
+    "size": 2018,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141125826213,
+    "hashes": {
+      "src/api/queries/customization.ts": "22c1d36ad50a52e8ab9c80bea79ba8705b3fda81fc34df77e85df46b49462fa9"
+    },
+    "word_count": 212
+  },
+  "src/api/queries/files.ts": {
+    "size": 1294,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141126316665,
+    "hashes": {
+      "src/api/queries/files.ts": "f0066041f5d9cb6cc14d4748736915cc23c7244e14f2c7bb813b5f92eac19a3f"
+    },
+    "word_count": 128
+  },
+  "src/api/queries/highfives.ts": {
+    "size": 1890,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141126794503,
+    "hashes": {
+      "src/api/queries/highfives.ts": "d46a9cedaef5d73bad96bf0988353de25a9a52ea12f2f2853398bd25eebb7ec0"
+    },
+    "word_count": 178
+  },
+  "src/api/queries/keys.ts": {
+    "size": 3021,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141127257224,
+    "hashes": {
+      "src/api/queries/keys.ts": "b2aa3a6eda013e89d7dc0707cc16d06ac796535cf38c78fe0914dfde571f4cd5"
+    },
+    "word_count": 404
+  },
+  "src/api/queries/memberships.ts": {
+    "size": 4746,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141127749094,
+    "hashes": {
+      "src/api/queries/memberships.ts": "0f71626998c1b9ea07978757f6f6e998ff217d5f7671f30de63ffb33874c6a9f"
+    },
+    "word_count": 406
+  },
+  "src/api/queries/notifications.ts": {
+    "size": 2961,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141128267878,
+    "hashes": {
+      "src/api/queries/notifications.ts": "94bb60f508183dcf8600361f7e53887132434ea1cabbbae3c3c875146e9d9d53"
+    },
+    "word_count": 292
+  },
+  "src/api/queries/projects.ts": {
+    "size": 2873,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141128780339,
+    "hashes": {
+      "src/api/queries/projects.ts": "4e3036949182b7056bfc6dedb1794750bf52399cc1b1fb47089e126775755176"
+    },
+    "word_count": 236
+  },
+  "src/api/queries/queries.test.tsx": {
+    "size": 16153,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141129270962,
+    "hashes": {
+      "src/api/queries/queries.test.tsx": "e7dfed8f1c962bbb2deaf309086e2e9e2ff1de4fb6bf4b83d4993c4dba5408c2"
+    },
+    "word_count": 1614
+  },
+  "src/api/queries/reports.ts": {
+    "size": 292,
+    "mtime_ns": 1791303318386211515,
+    "indexed_at_ns": 1796321141130008467,
+    "hashes": {
+      "src/api/queries/reports.ts": "cd72e984ceca61e649c7323aa1cf1493b2b87c48173a3eb48c8ef880c50c8eb4"
+    },
+    "word_count": 32
+  },
+  "src/api/queries/search.ts": {
+    "size": 1776,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141130635907,
+    "hashes": {
+      "src/api/queries/search.ts": "1f7ab681d1d507a66384bc91939fe7a6f972aceb43460971d95aa440dc29c80e"
+    },
+    "word_count": 216
+  },
+  "src/api/queries/tags.ts": {
+    "size": 361,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141131243023,
+    "hashes": {
+      "src/api/queries/tags.ts": "bc188d5cff97c9f8c50b81c6bced94d4cc78735eeef5c5027d09be33c306968d"
+    },
+    "word_count": 50
+  },
+  "src/api/queries/tasks.ts": {
+    "size": 4001,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141131865006,
+    "hashes": {
+      "src/api/queries/tasks.ts": "2ad4c7f05afac2cc41af934c646924474cc7da8cb2069c158824f051a1fd3d98"
+    },
+    "word_count": 387
+  },
+  "src/api/queries/users.ts": {
+    "size": 1208,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141132367480,
+    "hashes": {
+      "src/api/queries/users.ts": "0ff0e84de4fe8e600e4aa238bd7bb38f6281ce3bd9db0c6d04467b498a5f0caf"
+    },
+    "word_count": 101
+  },
+  "src/api/queries/wall.ts": {
+    "size": 2068,
+    "mtime_ns": 1791304212606046166,
+    "indexed_at_ns": 1796321141132841743,
+    "hashes": {
+      "src/api/queries/wall.ts": "a4e6fdcb1bd6f0b127b7dfc5edd448eb342132b4605630e5b1a778330eb5d4a9"
+    },
+    "word_count": 221
+  },
+  "src/api/reports.ts": {
+    "size": 384,
+    "mtime_ns": 1791303318386211515,
+    "indexed_at_ns": 1796321141133433889,
+    "hashes": {
+      "src/api/reports.ts": "abd43fd9d4985e408792db857d01dc2e8830c8cdfd9a63d596efb60952ba7093"
+    },
+    "word_count": 48
+  },
+  "src/api/search.ts": {
+    "size": 1665,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141133993478,
+    "hashes": {
+      "src/api/search.ts": "19f00639aa49f7fddd6b03139a50d360f6ac660e2bb556e9bc66ceff2ae7231c"
+    },
+    "word_count": 195
+  },
+  "src/api/tags.ts": {
+    "size": 266,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141134564154,
+    "hashes": {
+      "src/api/tags.ts": "b73b1e2c480b384f61d41d1f015b1fd7cfe8b8a3cb821ff2a8be6cc972c81aff"
+    },
+    "word_count": 36
+  },
+  "src/api/tasks.ts": {
+    "size": 1808,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141135131616,
+    "hashes": {
+      "src/api/tasks.ts": "81f406f17ca78234aa5ad9127e82df0728b07dea1602e377918094374b95559f"
+    },
+    "word_count": 198
+  },
+  "src/api/token-storage.ts": {
+    "size": 709,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141135605378,
+    "hashes": {
+      "src/api/token-storage.ts": "2599aa1137c6b84c83831e9920d5d87851912261c22f6ed50fd27511199816fc"
+    },
+    "word_count": 79
+  },
+  "src/api/users.ts": {
+    "size": 1348,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141136033834,
+    "hashes": {
+      "src/api/users.ts": "3c5cc284b3cb8310de5bcfb3eace99f27e75c20c34c59bfba615eb3eebdc36fe"
+    },
+    "word_count": 131
+  },
+  "src/api/wall.ts": {
+    "size": 1641,
+    "mtime_ns": 1791304212606111090,
+    "indexed_at_ns": 1796321141136486199,
+    "hashes": {
+      "src/api/wall.ts": "5e160777c6c30f8472fd2d3be5d54dee9157269119a3b1ec4d9645e8437a65b8"
+    },
+    "word_count": 177
+  },
+  "src/app/App.tsx": {
+    "size": 461,
+    "mtime_ns": 1789573210841020000,
+    "indexed_at_ns": 1796321141137137769,
+    "hashes": {
+      "src/app/App.tsx": "202c66ab14c78be428c7eac7adba6da66545b2ba2a86115dd39b1316a49c60a9"
+    },
+    "word_count": 56
+  },
+  "src/app/guards.tsx": {
+    "size": 1787,
+    "mtime_ns": 1789573210841749987,
+    "indexed_at_ns": 1796321141137709570,
+    "hashes": {
+      "src/app/guards.tsx": "aefa8dd67f8734508eb9fe9e90ef6afda4986deb03b12931378235aa295aba11"
+    },
+    "word_count": 220
+  },
+  "src/app/layouts/LabLayout.tsx": {
+    "size": 5219,
+    "mtime_ns": 1791304025203177559,
+    "indexed_at_ns": 1796321141138424533,
+    "hashes": {
+      "src/app/layouts/LabLayout.tsx": "7b3d3fc925b6c0183b0e57f06b0fa596fcdaa3e55d64ad23a27d36ccfe5883c2"
+    },
+    "word_count": 544
+  },
+  "src/app/layouts/Logo.tsx": {
+    "size": 662,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141139123482,
+    "hashes": {
+      "src/app/layouts/Logo.tsx": "4903e7882d70d6c9484ffd3f8f728fc4398bc996bc9290ad0e1d39b9902f19f5"
+    },
+    "word_count": 77
+  },
+  "src/app/layouts/NavigationProgress.tsx": {
+    "size": 1213,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141139612056,
+    "hashes": {
+      "src/app/layouts/NavigationProgress.tsx": "41872c538d9c45b744ec5dbb5f2a05a1641bcecf8ad0b1eb3d36a490672bafaa"
+    },
+    "word_count": 159
+  },
+  "src/app/layouts/SiteFooter.tsx": {
+    "size": 3005,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141140097759,
+    "hashes": {
+      "src/app/layouts/SiteFooter.tsx": "1bb87c99bc7f454e4cdc3f1b232c7922f27e4adc27c1fcce8a5c40df50627eee"
+    },
+    "word_count": 269
+  },
+  "src/app/layouts/SiteHeader.tsx": {
+    "size": 9545,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141140605676,
+    "hashes": {
+      "src/app/layouts/SiteHeader.tsx": "46db30bc060814bab95f2d5b7c8c2357e9a5124669a2d82478087daa383b8dbe"
+    },
+    "word_count": 842
+  },
+  "src/app/layouts/SiteLayout.tsx": {
+    "size": 2183,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141141206400,
+    "hashes": {
+      "src/app/layouts/SiteLayout.tsx": "27800967ff01f99ec5af701760e04781b324e1a3671736fa24a2aef3ac307e3d"
+    },
+    "word_count": 302
+  },
+  "src/app/layouts/SiteMobileTabBar.tsx": {
+    "size": 1881,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141141736664,
+    "hashes": {
+      "src/app/layouts/SiteMobileTabBar.tsx": "5bf38c1c517a2380e49393d49bc80df3fa2d35c0f27dd1c0702c1fda11fe839c"
+    },
+    "word_count": 211
+  },
+  "src/app/layouts/index.ts": {
+    "size": 84,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141142231218,
+    "hashes": {
+      "src/app/layouts/index.ts": "58f71ec7d42715146bc8f53939b53b8ba8c6166f8add21b9e37e43b4e7ada385"
+    },
+    "word_count": 12
+  },
+  "src/app/navigation-pending.ts": {
+    "size": 1006,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141142685366,
+    "hashes": {
+      "src/app/navigation-pending.ts": "74effdb5111af46383b0e0193af3bec6c942fe2b4828c4cffaced068de084f89"
+    },
+    "word_count": 131
+  },
+  "src/app/pages/NotFoundPage.tsx": {
+    "size": 975,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141143242153,
+    "hashes": {
+      "src/app/pages/NotFoundPage.tsx": "1c2df032bb63a7af06bac13d25e12d25f7c2f02455f53ec7750a4156fcc99fec"
+    },
+    "word_count": 113
+  },
+  "src/app/preload.ts": {
+    "size": 2095,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141143721906,
+    "hashes": {
+      "src/app/preload.ts": "6feee50016204ada1f27d3f620e85c2fc43c6d26dd20c480a635c6d8d5888df9"
+    },
+    "word_count": 232
+  },
+  "src/app/providers.tsx": {
+    "size": 1395,
+    "mtime_ns": 1789573210841864294,
+    "indexed_at_ns": 1796321141144287435,
+    "hashes": {
+      "src/app/providers.tsx": "7997a9f26fb364baff0dcbced0d839c1bd3f2ad73fab442933c67828ae22aa72"
+    },
+    "word_count": 190
+  },
+  "src/app/router.tsx": {
+    "size": 10858,
+    "mtime_ns": 1791304025203307057,
+    "indexed_at_ns": 1796321141144852937,
+    "hashes": {
+      "src/app/router.tsx": "f818d24bff9493f5268d4e95e97ce14a201dd8e7430bd6b9c620069328306184"
+    },
+    "word_count": 1076
+  },
+  "src/domain/admin.ts": {
+    "size": 4439,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141145661778,
+    "hashes": {
+      "src/domain/admin.ts": "47ad7bf0d1dbab7b78621f224feaef2d5920dcb25ff4581122bcf68f76a3d69e"
+    },
+    "word_count": 448
+  },
+  "src/domain/announcement.ts": {
+    "size": 838,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141146297013,
+    "hashes": {
+      "src/domain/announcement.ts": "7d2b64949eb06607bc366933a3aa276bc58e4f0e78c4aff78954150d1aabbf96"
+    },
+    "word_count": 95
+  },
+  "src/domain/auth.ts": {
+    "size": 1108,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141147170309,
+    "hashes": {
+      "src/domain/auth.ts": "c78cd04c5ab3b200398d3ffc6ee3afb22e1f36e7fd645bab9bc32bcec1ce4fed"
+    },
+    "word_count": 111
+  },
+  "src/domain/comment.ts": {
+    "size": 764,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141147864228,
+    "hashes": {
+      "src/domain/comment.ts": "95cdbd70269f5dbea366bacb18d8d5418b12288ca4189126c16eeea6c6b11412"
+    },
+    "word_count": 85
+  },
+  "src/domain/common.ts": {
+    "size": 1650,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141148515311,
+    "hashes": {
+      "src/domain/common.ts": "be747ddee61f22279c7448549191a8f537082a7512f85a8e1616465d0c814ec6"
+    },
+    "word_count": 209
+  },
+  "src/domain/conversation.test.ts": {
+    "size": 1888,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141148990249,
+    "hashes": {
+      "src/domain/conversation.test.ts": "973e350810c8bc4d0606863c14a0d0fa23136fce09d5215698072dfb755600f5"
+    },
+    "word_count": 184
+  },
+  "src/domain/conversation.ts": {
+    "size": 8396,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141149450701,
+    "hashes": {
+      "src/domain/conversation.ts": "5829323a6e6f5ba727ba93a381b2ec63f788229896448a93e3a5906002f4681b"
+    },
+    "word_count": 905
+  },
+  "src/domain/customization.test.ts": {
+    "size": 7843,
+    "mtime_ns": 1791303318386320074,
+    "indexed_at_ns": 1796321141150040012,
+    "hashes": {
+      "src/domain/customization.test.ts": "1743bac5eb1cbb0239155542522ee969bb224098a2cfdac86723037ca4c3a04d"
+    },
+    "word_count": 708
+  },
+  "src/domain/customization.ts": {
+    "size": 6032,
+    "mtime_ns": 1791303318386356226,
+    "indexed_at_ns": 1796321141150703392,
+    "hashes": {
+      "src/domain/customization.ts": "7032facfdf1c9ec3c49c0ec04b5db912791220e75ce3325e54887b0cf730c489"
+    },
+    "word_count": 736
+  },
+  "src/domain/file.ts": {
+    "size": 826,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141151214729,
+    "hashes": {
+      "src/domain/file.ts": "1c1dbbf9d0104789ee7355ef2a2977b73fda091ca493bffc3026b865b0dab782"
+    },
+    "word_count": 116
+  },
+  "src/domain/highfive.ts": {
+    "size": 461,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141151666233,
+    "hashes": {
+      "src/domain/highfive.ts": "099fab88b853de459faf8351ac99e28d680ece4e8a16972a28e31b811bcbae04"
+    },
+    "word_count": 70
+  },
+  "src/domain/index.ts": {
+    "size": 739,
+    "mtime_ns": 1791297957605172186,
+    "indexed_at_ns": 1796321141152109401,
+    "hashes": {
+      "src/domain/index.ts": "74c52dfdaf7ee469d33235d07ca8985d36213e675973a6f28c1b7f5583ed78d5"
+    },
+    "word_count": 117
+  },
+  "src/domain/membership.ts": {
+    "size": 2288,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141152649107,
+    "hashes": {
+      "src/domain/membership.ts": "17adc4163817d0674de0973107a19d3d6fa2ad8aa78cee07c9516032135c9809"
+    },
+    "word_count": 229
+  },
+  "src/domain/notification.ts": {
+    "size": 3543,
+    "mtime_ns": 1791304025203388450,
+    "indexed_at_ns": 1796321141153110472,
+    "hashes": {
+      "src/domain/notification.ts": "3229456c88bddb8a5b36da368ce2c38de48a32f5c061267b77dae15012b5a264"
+    },
+    "word_count": 352
+  },
+  "src/domain/project.ts": {
+    "size": 5687,
+    "mtime_ns": 1791297957606172204,
+    "indexed_at_ns": 1796321141153718090,
+    "hashes": {
+      "src/domain/project.ts": "66d4d93473621b31d19f095a5aafdcdb887bf9397568671e999d233b0966e60f"
+    },
+    "word_count": 542
+  },
+  "src/domain/search.ts": {
+    "size": 3168,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141154343054,
+    "hashes": {
+      "src/domain/search.ts": "d218ca54b9bf3afc597b99c197dd60513f9dba2b5b157984d5a041fa9037f179"
+    },
+    "word_count": 347
+  },
+  "src/domain/tag.ts": {
+    "size": 3031,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141154813368,
+    "hashes": {
+      "src/domain/tag.ts": "82324ae7688cc1ae4ef699c83866e50666af7f2d1d5526717e67923a598d08c9"
+    },
+    "word_count": 426
+  },
+  "src/domain/task.ts": {
+    "size": 2208,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141155289265,
+    "hashes": {
+      "src/domain/task.ts": "56999e4554ea0e8df521ad939e71ce9487ea496c93700cbfeaebfa9ff33ecc75"
+    },
+    "word_count": 227
+  },
+  "src/domain/user.ts": {
+    "size": 2073,
+    "mtime_ns": 1789573210842430765,
+    "indexed_at_ns": 1796321141155757901,
+    "hashes": {
+      "src/domain/user.ts": "f449ee2bb226c412b88009ab37ca99830c0c4d4cda988b1996ae43c2919b895e"
+    },
+    "word_count": 210
+  },
+  "src/domain/wall.test.ts": {
+    "size": 2487,
+    "mtime_ns": 1791304212606159615,
+    "indexed_at_ns": 1796321141156203952,
+    "hashes": {
+      "src/domain/wall.test.ts": "c794c3c1a2ca817236c3790457ba178a0a5baa6483073af7b73ba19089de61c1"
+    },
+    "word_count": 226
+  },
+  "src/domain/wall.ts": {
+    "size": 2443,
+    "mtime_ns": 1791304212606210190,
+    "indexed_at_ns": 1796321141156795321,
+    "hashes": {
+      "src/domain/wall.ts": "bed6b8b44b66e5beca94bf016adad6543442ca29ebc221837361e00545e8abd9"
+    },
+    "word_count": 297
+  },
+  "src/features/admin/components/AccountsSection.tsx": {
+    "size": 6946,
+    "mtime_ns": 1789573210842961451,
+    "indexed_at_ns": 1796321141157545776,
+    "hashes": {
+      "src/features/admin/components/AccountsSection.tsx": "d69e515775e27813311994fb510fc9b33c9474bb9ce338ef5503e4b2272d02f2"
+    },
+    "word_count": 518
+  },
+  "src/features/admin/components/ConfirmActionDialog.tsx": {
+    "size": 1951,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141158167529,
+    "hashes": {
+      "src/features/admin/components/ConfirmActionDialog.tsx": "3cdb4c8cb01ba0179a609880508f9b478882f3abc122e88e625865821f1c497d"
+    },
+    "word_count": 177
+  },
+  "src/features/admin/components/LoadMoreButton.tsx": {
+    "size": 586,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141158695648,
+    "hashes": {
+      "src/features/admin/components/LoadMoreButton.tsx": "a3737dd43903e76de1f6258df1e98b4e284ef13015be85eafb494152591366ef"
+    },
+    "word_count": 66
+  },
+  "src/features/admin/components/ModerationSection.tsx": {
+    "size": 12842,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141159201230,
+    "hashes": {
+      "src/features/admin/components/ModerationSection.tsx": "de635a09faef4bff1c77ebd60179a61bc4300cd616a47b56f0d02de245e28429"
+    },
+    "word_count": 975
+  },
+  "src/features/admin/components/ProjectMediaDialog.test.tsx": {
+    "size": 5880,
+    "mtime_ns": 1791303318386399507,
+    "indexed_at_ns": 1796321141160064722,
+    "hashes": {
+      "src/features/admin/components/ProjectMediaDialog.test.tsx": "44048cfc5077a8c22dfd24d0a186ee57cbc334247219e5e092b54ab7ea732364"
+    },
+    "word_count": 573
+  },
+  "src/features/admin/components/ProjectMediaDialog.tsx": {
+    "size": 6098,
+    "mtime_ns": 1791303318386434002,
+    "indexed_at_ns": 1796321141160822108,
+    "hashes": {
+      "src/features/admin/components/ProjectMediaDialog.tsx": "e0867404e007e94cb9dca64343752d8c4a3eddf0e3687cde98043f1c58bfb231"
+    },
+    "word_count": 515
+  },
+  "src/features/admin/components/ProjectsSection.test.tsx": {
+    "size": 2380,
+    "mtime_ns": 1791297957606172204,
+    "indexed_at_ns": 1796321141161420015,
+    "hashes": {
+      "src/features/admin/components/ProjectsSection.test.tsx": "2a295eea38dacfde93aa0022935b98f86f88c42baa73bbd45a8a7843da758433"
+    },
+    "word_count": 263
+  },
+  "src/features/admin/components/ProjectsSection.tsx": {
+    "size": 6482,
+    "mtime_ns": 1791304025203477599,
+    "indexed_at_ns": 1796321141161959186,
+    "hashes": {
+      "src/features/admin/components/ProjectsSection.tsx": "6647a9a0ace1b89d7e81ac82031f12d2bcd06f5a720b3afa40337e5727277352"
+    },
+    "word_count": 450
+  },
+  "src/features/admin/components/StatisticsSection.tsx": {
+    "size": 6417,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141162681057,
+    "hashes": {
+      "src/features/admin/components/StatisticsSection.tsx": "843f6e5289f1f60e3bcac5996c1c825451628fba40ebab2d4d7fc7673170746a"
+    },
+    "word_count": 488
+  },
+  "src/features/admin/index.ts": {
+    "size": 65,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141163338204,
+    "hashes": {
+      "src/features/admin/index.ts": "516e9a8c80de8791420d94937e930ee51459336ca9dda33737b3780b40d25f10"
+    },
+    "word_count": 6
+  },
+  "src/features/admin/lib/labels.ts": {
+    "size": 886,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141163917957,
+    "hashes": {
+      "src/features/admin/lib/labels.ts": "18fc631ccccf4086515314e7761375ec00fc37e434231487b1d371be17663121"
+    },
+    "word_count": 92
+  },
+  "src/features/admin/pages/AdminDashboardPage.tsx": {
+    "size": 1668,
+    "mtime_ns": 1789573210843046691,
+    "indexed_at_ns": 1796321141164540700,
+    "hashes": {
+      "src/features/admin/pages/AdminDashboardPage.tsx": "d02cfe1d4f8121e853d0107e4896cb1814aff9e7d8271a8b98a5b8ea1b59539c"
+    },
+    "word_count": 132
+  },
+  "src/features/auth/auth.test.tsx": {
+    "size": 10767,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141165124803,
+    "hashes": {
+      "src/features/auth/auth.test.tsx": "289f00ff8b1f6ac142c6ddf9023572f03411f5447fdde87acb0b4d4c5c70d912"
+    },
+    "word_count": 1007
+  },
+  "src/features/auth/components/AuthLayout.tsx": {
+    "size": 2125,
+    "mtime_ns": 1789573210843415787,
+    "indexed_at_ns": 1796321141166030438,
+    "hashes": {
+      "src/features/auth/components/AuthLayout.tsx": "b544fa4d2b9bbcf2df383727629a25497686749f8ccff61a0698e945890123b5"
+    },
+    "word_count": 175
+  },
+  "src/features/auth/hooks/useCurrentUser.ts": {
+    "size": 889,
+    "mtime_ns": 1789573210843415787,
+    "indexed_at_ns": 1796321141166691290,
+    "hashes": {
+      "src/features/auth/hooks/useCurrentUser.ts": "2d023f1db471a9f309c2f8f9c2a9b6e3a107c29c8dca664ff1dd3a0497331b1f"
+    },
+    "word_count": 121
+  },
+  "src/features/auth/index.ts": {
+    "size": 122,
+    "mtime_ns": 1789573210843415787,
+    "indexed_at_ns": 1796321141167190764,
+    "hashes": {
+      "src/features/auth/index.ts": "4f69c7f925c46728abfb221dc7e0a3bd2c8636d1080854e7ed299c235a38aa3d"
+    },
+    "word_count": 16
+  },
+  "src/features/auth/pages/LoginPage.tsx": {
+    "size": 2608,
+    "mtime_ns": 1789573210843415787,
+    "indexed_at_ns": 1796321141167755498,
+    "hashes": {
+      "src/features/auth/pages/LoginPage.tsx": "80ae7fe0c9830656c458127b740b5406f5a94ab5d6038f10ddb0aca6de758cbe"
+    },
+    "word_count": 246
+  },
+  "src/features/auth/pages/RegisterPage.tsx": {
+    "size": 3646,
+    "mtime_ns": 1789573210843691557,
+    "indexed_at_ns": 1796321141168281968,
+    "hashes": {
+      "src/features/auth/pages/RegisterPage.tsx": "0a91b96d6515dc58d3caadd3df93d8d971fced4049e67268eeea39b6deec3a3c"
+    },
+    "word_count": 324
+  },
+  "src/features/home/components/CreateProjectCta.tsx": {
+    "size": 1019,
+    "mtime_ns": 1793567569420212152,
+    "indexed_at_ns": 1796321141168967972,
+    "hashes": {
+      "src/features/home/components/CreateProjectCta.tsx": "f8e9250eebe98e1a59b6ea727bca9ff0ad4e93133dbe25a0ca962e41b8e3b69b"
+    },
+    "word_count": 112
+  },
+  "src/features/home/components/DiscoverSectionBlock.tsx": {
+    "size": 2875,
+    "mtime_ns": 1796319982623668619,
+    "indexed_at_ns": 1796321141169440606,
+    "hashes": {
+      "src/features/home/components/DiscoverSectionBlock.tsx": "cead5e2816e33e6e628d749dc5e0602f7ec5d3205acb0ec2683735c96cc57ac7"
+    },
+    "word_count": 278
+  },
+  "src/features/home/components/FeedSkeleton.tsx": {
+    "size": 1878,
+    "mtime_ns": 1789573210843786706,
+    "indexed_at_ns": 1796321141169907653,
+    "hashes": {
+      "src/features/home/components/FeedSkeleton.tsx": "53389b4f1ca9b37ce28c9f605dbf1105416638a83b9b4274ee08b07324538798"
+    },
+    "word_count": 212
+  },
+  "src/features/home/components/TagFilterBar.tsx": {
+    "size": 3425,
+    "mtime_ns": 1789573210843786706,
+    "indexed_at_ns": 1796321141170436710,
+    "hashes": {
+      "src/features/home/components/TagFilterBar.tsx": "91d6f85caf6431325b75562fe08ab5717e36646a79f758cd6461afec7514e89b"
+    },
+    "word_count": 374
+  },
+  "src/features/home/index.ts": {
+    "size": 56,
+    "mtime_ns": 1789573210843786706,
+    "indexed_at_ns": 1796321141171186874,
+    "hashes": {
+      "src/features/home/index.ts": "137dcdd089ac8de32171565e13cea0c9656d60664ed065bca8a8200f1e92934a"
+    },
+    "word_count": 8
+  },
+  "src/features/home/lib/searchHref.ts": {
+    "size": 938,
+    "mtime_ns": 1789573210843786706,
+    "indexed_at_ns": 1796321141171745231,
+    "hashes": {
+      "src/features/home/lib/searchHref.ts": "cd53afd8d92f5577296579b977965cb2181edbad64f0cb8b4aea797dc1e1faf9"
+    },
+    "word_count": 108
+  },
+  "src/features/home/pages/HomePage.tsx": {
+    "size": 3416,
+    "mtime_ns": 1789573210843786706,
+    "indexed_at_ns": 1796321141172309596,
+    "hashes": {
+      "src/features/home/pages/HomePage.tsx": "bcd65f11477306bda5d1924245309934e16e16e07bdd97950d370c46d197bf38"
+    },
+    "word_count": 355
+  },
+  "src/features/lab/components/ConvertSelectionDialog.tsx": {
+    "size": 3233,
+    "mtime_ns": 1791304025203558148,
+    "indexed_at_ns": 1796321141172944848,
+    "hashes": {
+      "src/features/lab/components/ConvertSelectionDialog.tsx": "aca53599bee45d12f7a7b7665336eab53887dd004ea5d78e1f379b48ea3678d8"
+    },
+    "word_count": 316
+  },
+  "src/features/lab/components/DeleteColumnDialog.tsx": {
+    "size": 2005,
+    "mtime_ns": 1789573210844154369,
+    "indexed_at_ns": 1796321141173506931,
+    "hashes": {
+      "src/features/lab/components/DeleteColumnDialog.tsx": "e707b30a93d671587c7d6e10324b7eb8c3a560038b930f2d952a841aff27196a"
+    },
+    "word_count": 179
+  },
+  "src/features/lab/components/InviteMemberDialog.tsx": {
+    "size": 6364,
+    "mtime_ns": 1789573210844154369,
+    "indexed_at_ns": 1796321141174034465,
+    "hashes": {
+      "src/features/lab/components/InviteMemberDialog.tsx": "684f8990db1be92e4efc9e2d0f4286c8b667d41c1d8d5a6a9de7e6d4c689ae49"
+    },
+    "word_count": 474
+  },
+  "src/features/lab/components/SuggestTasksDialog.test.tsx": {
+    "size": 3826,
+    "mtime_ns": 1791304340371278371,
+    "indexed_at_ns": 1796321141174627472,
+    "hashes": {
+      "src/features/lab/components/SuggestTasksDialog.test.tsx": "a7d52e5cf1263ca2c65c5c929d267d80a81d9a409af8e2cc341352836eb9b6fa"
+    },
+    "word_count": 388
+  },
+  "src/features/lab/components/SuggestTasksDialog.tsx": {
+    "size": 6844,
+    "mtime_ns": 1791304290480547045,
+    "indexed_at_ns": 1796321141175402604,
+    "hashes": {
+      "src/features/lab/components/SuggestTasksDialog.tsx": "a3715a998a58fd242d09244457693ee7a550b2b11d8e71f74eec00ed83da1754"
+    },
+    "word_count": 609
+  },
+  "src/features/lab/components/TaskCard.tsx": {
+    "size": 4912,
+    "mtime_ns": 1791304025203628982,
+    "indexed_at_ns": 1796321141176167431,
+    "hashes": {
+      "src/features/lab/components/TaskCard.tsx": "6d15312c5d2bfded0414eb39e0fef16bc38a1d9d42a61d0b96945e81b0d8d371"
+    },
+    "word_count": 423
+  },
+  "src/features/lab/components/TaskColumn.tsx": {
+    "size": 5588,
+    "mtime_ns": 1791304164915296603,
+    "indexed_at_ns": 1796321141176881141,
+    "hashes": {
+      "src/features/lab/components/TaskColumn.tsx": "3ba94df565c49190dae7264c0b81efb9df54e7ee1e1498adfd7f2a0cbf57d0d2"
+    },
+    "word_count": 487
+  },
+  "src/features/lab/components/TaskDetailDialog.tsx": {
+    "size": 7428,
+    "mtime_ns": 1791304025203781250,
+    "indexed_at_ns": 1796321141177648494,
+    "hashes": {
+      "src/features/lab/components/TaskDetailDialog.tsx": "1d0fe5426aef9791be9e71cbc2c512d391f775d79418bacc02097dab8a11ffad"
+    },
+    "word_count": 609
+  },
+  "src/features/lab/index.ts": {
+    "size": 114,
+    "mtime_ns": 1789573210844154369,
+    "indexed_at_ns": 1796321141178334408,
+    "hashes": {
+      "src/features/lab/index.ts": "25436136f4386d2582c637646826e15d329efa6645295726140dea3a29280ea4"
+    },
+    "word_count": 16
+  },
+  "src/features/lab/lib/context.ts": {
+    "size": 773,
+    "mtime_ns": 1791304025203856204,
+    "indexed_at_ns": 1796321141178911293,
+    "hashes": {
+      "src/features/lab/lib/context.ts": "7d467478c36a98557e9f4b18304784e721c270718d830f890276da9fd5df8fbe"
+    },
+    "word_count": 104
+  },
+  "src/features/lab/lib/roles.ts": {
+    "size": 641,
+    "mtime_ns": 1789573210844491497,
+    "indexed_at_ns": 1796321141179436676,
+    "hashes": {
+      "src/features/lab/lib/roles.ts": "25133d8fae6f90310c9042a77fb6a89fc13b35eb12b3841c27b8414b214bca8e"
+    },
+    "word_count": 87
+  },
+  "src/features/lab/pages/TasksPage.tsx": {
+    "size": 7878,
+    "mtime_ns": 1791304025203956856,
+    "indexed_at_ns": 1796321141180037364,
+    "hashes": {
+      "src/features/lab/pages/TasksPage.tsx": "468949959ed33246687aed21b9a7802652237c1ba3f1bc5ae49e2de47ee3e447"
+    },
+    "word_count": 697
+  },
+  "src/features/lab/pages/WallPage.tsx": {
+    "size": 10926,
+    "mtime_ns": 1791304291372967684,
+    "indexed_at_ns": 1796321141180673076,
+    "hashes": {
+      "src/features/lab/pages/WallPage.tsx": "b20eda38e84c201fe5b946f92c3f00773164094bf7ab30669c6951f1fed03ba5"
+    },
+    "word_count": 1050
+  },
+  "src/features/lab/wall/presence.test.ts": {
+    "size": 1224,
+    "mtime_ns": 1791304212606453784,
+    "indexed_at_ns": 1796321141181649216,
+    "hashes": {
+      "src/features/lab/wall/presence.test.ts": "c35870ece80649da2892f461137a5046a25bda19319f1b5c6a32298219b66ccd"
+    },
+    "word_count": 143
+  },
+  "src/features/lab/wall/presence.ts": {
+    "size": 3731,
+    "mtime_ns": 1791304212606501268,
+    "indexed_at_ns": 1796321141182347091,
+    "hashes": {
+      "src/features/lab/wall/presence.ts": "c1f91520c33e8cd21e6dd3ddfbfb028238b48cc066ec2ccc3f14131448c69cc6"
+    },
+    "word_count": 393
+  },
+  "src/features/lab/wall/tldrawTheme.ts": {
+    "size": 1556,
+    "mtime_ns": 1791304212606559134,
+    "indexed_at_ns": 1796321141183436885,
+    "hashes": {
+      "src/features/lab/wall/tldrawTheme.ts": "71fbc111ed0320069d189322893a52398cc0641c390e6a1a5091907fb7646fad"
+    },
+    "word_count": 251
+  },
+  "src/features/lab/wall/useWallSync.ts": {
+    "size": 6741,
+    "mtime_ns": 1791304290473124666,
+    "indexed_at_ns": 1796321141184362725,
+    "hashes": {
+      "src/features/lab/wall/useWallSync.ts": "984e4965c4b80347f3ade028a19314329387fdfc7f9708d3dbc1695e35372a95"
+    },
+    "word_count": 827
+  },
+  "src/features/lab/wall/yjsStoreSync.test.ts": {
+    "size": 5935,
+    "mtime_ns": 1791304212606679737,
+    "indexed_at_ns": 1796321141185376423,
+    "hashes": {
+      "src/features/lab/wall/yjsStoreSync.test.ts": "80896e82381af99238961b223117be05387cd0787ed151234cdf2ff92bcbd314"
+    },
+    "word_count": 673
+  },
+  "src/features/lab/wall/yjsStoreSync.ts": {
+    "size": 6001,
+    "mtime_ns": 1791304212606679737,
+    "indexed_at_ns": 1796321141186286547,
+    "hashes": {
+      "src/features/lab/wall/yjsStoreSync.ts": "9e7782caaedbd684d4467197d81c0cc6b3ae750401c2244a16d0d81163d1494a"
+    },
+    "word_count": 735
+  },
+  "src/features/messages/components/ConversationDetail.tsx": {
+    "size": 10345,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141187279990,
+    "hashes": {
+      "src/features/messages/components/ConversationDetail.tsx": "73b0dac9e52b2d80263bb3c6f308341815c15b70b22cae9a88708bab78708c37"
+    },
+    "word_count": 912
+  },
+  "src/features/messages/components/ConversationList.tsx": {
+    "size": 4650,
+    "mtime_ns": 1789573210844801639,
+    "indexed_at_ns": 1796321141188509455,
+    "hashes": {
+      "src/features/messages/components/ConversationList.tsx": "e2fe68fb20fa337efe251d9c30c93e19a8e4ff6025be451727df0971cc64faee"
+    },
+    "word_count": 363
+  },
+  "src/features/messages/components/ConversationListItem.tsx": {
+    "size": 2496,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141189481489,
+    "hashes": {
+      "src/features/messages/components/ConversationListItem.tsx": "5fc0b6997078239553a10643ad2abe7649fafbec9e78a9a6ddec4671e6c845f9"
+    },
+    "word_count": 206
+  },
+  "src/features/messages/components/CreateConversationModal.tsx": {
+    "size": 3851,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141190374377,
+    "hashes": {
+      "src/features/messages/components/CreateConversationModal.tsx": "3095a526f68ff797a6f0c3aef9bce1c6fa3444d199bcecb8efa9535c7450ed04"
+    },
+    "word_count": 306
+  },
+  "src/features/messages/components/EmptyConversation.tsx": {
+    "size": 348,
+    "mtime_ns": 1789573210844801639,
+    "indexed_at_ns": 1796321141191129016,
+    "hashes": {
+      "src/features/messages/components/EmptyConversation.tsx": "84627d8ac1f1b543fa31bb4482f3ed0d9996f052e9c1e06948f6718f58d20e8c"
+    },
+    "word_count": 36
+  },
+  "src/features/messages/components/GroupSettingsDialog.tsx": {
+    "size": 9685,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141191993788,
+    "hashes": {
+      "src/features/messages/components/GroupSettingsDialog.tsx": "8c0254c30cb6c038976e9d818a93b6fadceb9eb4de3ad29b040f62421c8205bc"
+    },
+    "word_count": 673
+  },
+  "src/features/messages/components/MessageBubble.tsx": {
+    "size": 7564,
+    "mtime_ns": 1793566850002919135,
+    "indexed_at_ns": 1796321141192909906,
+    "hashes": {
+      "src/features/messages/components/MessageBubble.tsx": "4fd6d2763afe8f9385629bd1fd8ee1be4986aafc8abed2897d11474600fef10a"
+    },
+    "word_count": 558
+  },
+  "src/features/messages/components/MessageDateSeparator.tsx": {
+    "size": 660,
+    "mtime_ns": 1789573210844801639,
+    "indexed_at_ns": 1796321141193591684,
+    "hashes": {
+      "src/features/messages/components/MessageDateSeparator.tsx": "e176a81ada40f8c1b61aee9d6f3480ac00ca2d37ab8fee0b7dbdc76bc6e7fdca"
+    },
+    "word_count": 68
+  },
+  "src/features/messages/components/MessageInput.tsx": {
+    "size": 4532,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141194276385,
+    "hashes": {
+      "src/features/messages/components/MessageInput.tsx": "2399bf1f56df9ea7e4b16afd2dbd845b4aa0615ae69ae22e87b7383b8f35dfd6"
+    },
+    "word_count": 403
+  },
+  "src/features/messages/components/PeoplePicker.tsx": {
+    "size": 2845,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141195072807,
+    "hashes": {
+      "src/features/messages/components/PeoplePicker.tsx": "6dbb123c01fab8a32ef61dca55424697e7fde24226c82ef83311cd21293c934e"
+    },
+    "word_count": 242
+  },
+  "src/features/messages/components/SendMessageDialog.tsx": {
+    "size": 3205,
+    "mtime_ns": 1791304025214621361,
+    "indexed_at_ns": 1796321141195622235,
+    "hashes": {
+      "src/features/messages/components/SendMessageDialog.tsx": "5966653b5aa397b5e674954947e86f9385b309505ae939bd2aaf3549555f0dfa"
+    },
+    "word_count": 258
+  },
+  "src/features/messages/index.ts": {
+    "size": 53,
+    "mtime_ns": 1789573210844801639,
+    "indexed_at_ns": 1796321141196365240,
+    "hashes": {
+      "src/features/messages/index.ts": "d18ef625d536b19537a33e2b3fd9cc150d0c283b0a1cd608120834a7ed7d36b2"
+    },
+    "word_count": 6
+  },
+  "src/features/messages/lib/attachments.ts": {
+    "size": 1304,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141197099206,
+    "hashes": {
+      "src/features/messages/lib/attachments.ts": "41d99765f53a4722ff7917d8af698de40a6ffd747e329c74025c26eb4590245d"
+    },
+    "word_count": 185
+  },
+  "src/features/messages/lib/conversationDisplay.ts": {
+    "size": 1919,
+    "mtime_ns": 1789573210844801639,
+    "indexed_at_ns": 1796321141198008504,
+    "hashes": {
+      "src/features/messages/lib/conversationDisplay.ts": "3c6e6b60c7411a7625b18466dfd387dd5a2b56af90a25b604ebe3b38ffa8980a"
+    },
+    "word_count": 217
+  },
+  "src/features/messages/pages/MessagesPage.tsx": {
+    "size": 3371,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141198886277,
+    "hashes": {
+      "src/features/messages/pages/MessagesPage.tsx": "42c8bf8b8954fffaa80f4b293517d4219290b4a6b53109c2d729bce4f8303465"
+    },
+    "word_count": 289
+  },
+  "src/features/notifications/components/NotificationItem.tsx": {
+    "size": 2860,
+    "mtime_ns": 1789573210845203568,
+    "indexed_at_ns": 1796321141199718694,
+    "hashes": {
+      "src/features/notifications/components/NotificationItem.tsx": "96832c0a2efe2ad9f6334ce796184b9484cbe7400af936c069197f2e846a21e9"
+    },
+    "word_count": 221
+  },
+  "src/features/notifications/index.ts": {
+    "size": 198,
+    "mtime_ns": 1789573210845203568,
+    "indexed_at_ns": 1796321141200477972,
+    "hashes": {
+      "src/features/notifications/index.ts": "7a8bfcc0832e8970fd4b2581ffeea57523fce9c08836c40e4552fb1b87ba30a3"
+    },
+    "word_count": 21
+  },
+  "src/features/notifications/lib/notificationGroups.ts": {
+    "size": 3078,
+    "mtime_ns": 1791304025204144305,
+    "indexed_at_ns": 1796321141201229766,
+    "hashes": {
+      "src/features/notifications/lib/notificationGroups.ts": "e133c1a782fa72c32516b4d395522d5037d5470efd41e54d19aeacf528d1ac07"
+    },
+    "word_count": 349
+  },
+  "src/features/notifications/lib/notificationText.test.ts": {
+    "size": 818,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141202044274,
+    "hashes": {
+      "src/features/notifications/lib/notificationText.test.ts": "bf58f402694a860bc7bf253f9cbe065402630748bb5dba817baa01f22633beca"
+    },
+    "word_count": 88
+  },
+  "src/features/notifications/lib/notificationText.ts": {
+    "size": 3208,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141202847778,
+    "hashes": {
+      "src/features/notifications/lib/notificationText.ts": "57b13db352cc76a5e082c52eaee23aa5f04b596388fb363bb6114f010e503a44"
+    },
+    "word_count": 391
+  },
+  "src/features/notifications/pages/NotificationsPage.tsx": {
+    "size": 5793,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141203677106,
+    "hashes": {
+      "src/features/notifications/pages/NotificationsPage.tsx": "da1b38d3f786283451497f9a000ef39820fcf54c1a386a9168929166000ffb10"
+    },
+    "word_count": 428
+  },
+  "src/features/pages.test.tsx": {
+    "size": 3912,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141204319699,
+    "hashes": {
+      "src/features/pages.test.tsx": "1615bfc1d6812ce8d2ad0a40e75bc87d7547706bb7c77d044fe50577113156d6"
+    },
+    "word_count": 396
+  },
+  "src/features/projects/components/AnnouncementCard.tsx": {
+    "size": 3246,
+    "mtime_ns": 1789573210845453267,
+    "indexed_at_ns": 1796321141204963706,
+    "hashes": {
+      "src/features/projects/components/AnnouncementCard.tsx": "03828a368ca33a0adbe87ad93be2c2f437719695c8a2ad9fa4bc4eb56c0b043e"
+    },
+    "word_count": 200
+  },
+  "src/features/projects/components/AnnouncementForm.tsx": {
+    "size": 2293,
+    "mtime_ns": 1789573210845506657,
+    "indexed_at_ns": 1796321141205648340,
+    "hashes": {
+      "src/features/projects/components/AnnouncementForm.tsx": "62644ef4bbea712641c3e743ab35bc9423f0d693881fd1bee8d0941d8c35b37e"
+    },
+    "word_count": 218
+  },
+  "src/features/projects/components/CommentItem.test.tsx": {
+    "size": 4751,
+    "mtime_ns": 1791303318386466667,
+    "indexed_at_ns": 1796321141206552912,
+    "hashes": {
+      "src/features/projects/components/CommentItem.test.tsx": "705960614ab25c32621dcefb15b4b10a1bb5e883f235e581baff6d9da978326d"
+    },
+    "word_count": 482
+  },
+  "src/features/projects/components/CommentItem.tsx": {
+    "size": 8418,
+    "mtime_ns": 1791303318386504206,
+    "indexed_at_ns": 1796321141207386955,
+    "hashes": {
+      "src/features/projects/components/CommentItem.tsx": "f081f75ebb36dd9d604cb839ac79c0f385980263380217397ca3281d2ca382ea"
+    },
+    "word_count": 700
+  },
+  "src/features/projects/components/CommentThread.test.tsx": {
+    "size": 4244,
+    "mtime_ns": 1791303318386528804,
+    "indexed_at_ns": 1796321141208197202,
+    "hashes": {
+      "src/features/projects/components/CommentThread.test.tsx": "bbc094a41e436512eaa08190f13bed9a3efdbe509e1ca0823893a2377ae1564a"
+    },
+    "word_count": 417
+  },
+  "src/features/projects/components/CommentThread.tsx": {
+    "size": 3241,
+    "mtime_ns": 1791303318386550671,
+    "indexed_at_ns": 1796321141208783414,
+    "hashes": {
+      "src/features/projects/components/CommentThread.tsx": "733b1c9d9b256193c52ca86cb1fd437204e330abd2f2908c45421d099749eba5"
+    },
+    "word_count": 325
+  },
+  "src/features/projects/components/CommentsSection.tsx": {
+    "size": 4248,
+    "mtime_ns": 1791303318386581890,
+    "indexed_at_ns": 1796321141209322611,
+    "hashes": {
+      "src/features/projects/components/CommentsSection.tsx": "3f02e4abf6996f890f00de5859ca6137a24024086fde5409af9ea4e3c8628710"
+    },
+    "word_count": 390
+  },
+  "src/features/projects/components/JoinAction.tsx": {
+    "size": 2875,
+    "mtime_ns": 1791303318386609089,
+    "indexed_at_ns": 1796321141209913010,
+    "hashes": {
+      "src/features/projects/components/JoinAction.tsx": "32c3662274524c181c71a29a8f0c275cc38b62cfee174bfdb9d7a0cb79b11272"
+    },
+    "word_count": 285
+  },
+  "src/features/projects/components/JoinProjectModal.tsx": {
+    "size": 1751,
+    "mtime_ns": 1789573210845506657,
+    "indexed_at_ns": 1796321141210637583,
+    "hashes": {
+      "src/features/projects/components/JoinProjectModal.tsx": "7d9a804e59ff5f124afc55d94626bbe25c20a29280961737d420b949a4cd399c"
+    },
+    "word_count": 162
+  },
+  "src/features/projects/components/JoinRequestCard.tsx": {
+    "size": 2040,
+    "mtime_ns": 1791304025215374987,
+    "indexed_at_ns": 1796321141211376462,
+    "hashes": {
+      "src/features/projects/components/JoinRequestCard.tsx": "8bbe9992f7e3f3f83f86ee68b4931de811018366bdf4b30fc340279322db2f1f"
+    },
+    "word_count": 181
+  },
+  "src/features/projects/components/NearbyProjects.tsx": {
+    "size": 1217,
+    "mtime_ns": 1796319982623668619,
+    "indexed_at_ns": 1796321141212056815,
+    "hashes": {
+      "src/features/projects/components/NearbyProjects.tsx": "008c72adf00a11147fa2a4bf702b20cc9a3e48d2bd2851b99705a531469895c8"
+    },
+    "word_count": 155
+  },
+  "src/features/projects/components/PinnedAnnouncementPreview.tsx": {
+    "size": 1504,
+    "mtime_ns": 1791303318386658243,
+    "indexed_at_ns": 1796321141212522211,
+    "hashes": {
+      "src/features/projects/components/PinnedAnnouncementPreview.tsx": "f6340d345ff1dfbbcc725d4f10c89ae94544fd41e2b7fd2b2a6d9d2e587a6dcd"
+    },
+    "word_count": 127
+  },
+  "src/features/projects/components/ProjectBanner.test.tsx": {
+    "size": 2420,
+    "mtime_ns": 1791303318386684041,
+    "indexed_at_ns": 1796321141213166034,
+    "hashes": {
+      "src/features/projects/components/ProjectBanner.test.tsx": "30104eed1cc7ee3b655a258fe14db09ccc814464c05cb8cee7dc477f6ab326ec"
+    },
+    "word_count": 258
+  },
+  "src/features/projects/components/ProjectBanner.tsx": {
+    "size": 2023,
+    "mtime_ns": 1791303318386710533,
+    "indexed_at_ns": 1796321141213849888,
+    "hashes": {
+      "src/features/projects/components/ProjectBanner.tsx": "8806dfb164da168a04dc8948c10facbb4ced01135d80f7c3c737629e376a7791"
+    },
+    "word_count": 215
+  },
+  "src/features/projects/components/ProjectFicheHeader.tsx": {
+    "size": 1310,
+    "mtime_ns": 1791303318386735451,
+    "indexed_at_ns": 1796321141214615389,
+    "hashes": {
+      "src/features/projects/components/ProjectFicheHeader.tsx": "5f0148421dcab5f4b6e36fca3027ae6e5e79bb5bcd1148c3d5af04c0ef829b81"
+    },
+    "word_count": 142
+  },
+  "src/features/projects/components/ProjectGallery.test.tsx": {
+    "size": 4557,
+    "mtime_ns": 1791303318386764375,
+    "indexed_at_ns": 1796321141216082776,
+    "hashes": {
+      "src/features/projects/components/ProjectGallery.test.tsx": "45dee1872ef7637e46856a9ce670a7a211bc1574cd1e1c6d3cd09c93299c0d40"
+    },
+    "word_count": 482
+  },
+  "src/features/projects/components/ProjectGallery.tsx": {
+    "size": 2044,
+    "mtime_ns": 1791303318386791071,
+    "indexed_at_ns": 1796321141217469293,
+    "hashes": {
+      "src/features/projects/components/ProjectGallery.tsx": "0a401b95d8c3a6321e440f676c1856717e03b5ed85ffbb4d4be751290932bd6b"
+    },
+    "word_count": 172
+  },
+  "src/features/projects/components/ProjectHeader.tsx": {
+    "size": 4913,
+    "mtime_ns": 1791303318386820856,
+    "indexed_at_ns": 1796321141218704612,
+    "hashes": {
+      "src/features/projects/components/ProjectHeader.tsx": "ae095ba24dad85c988c0c575ada68be70e3b9b1a6cc94e2cb20bf2a06a0147b7"
+    },
+    "word_count": 432
+  },
+  "src/features/projects/components/ProjectLayout.tsx": {
+    "size": 6989,
+    "mtime_ns": 1791303318386855252,
+    "indexed_at_ns": 1796321141219947708,
+    "hashes": {
+      "src/features/projects/components/ProjectLayout.tsx": "b1cb26901d788b9322f64c2621514757b0c2787206fb0318746877fb63d13f04"
+    },
+    "word_count": 680
+  },
+  "src/features/projects/components/ProjectNeeds.tsx": {
+    "size": 1910,
+    "mtime_ns": 1791303318386874880,
+    "indexed_at_ns": 1796321141220775280,
+    "hashes": {
+      "src/features/projects/components/ProjectNeeds.tsx": "eee5ac642378c7d54e4503bea7cf81b85065e38c35c710c0d00be925bfc3d780"
+    },
+    "word_count": 178
+  },
+  "src/features/projects/components/ProjectOverview.test.tsx": {
+    "size": 6387,
+    "mtime_ns": 1791303318386908362,
+    "indexed_at_ns": 1796321141221388362,
+    "hashes": {
+      "src/features/projects/components/ProjectOverview.test.tsx": "d8fb74fd03b41824ffb23b4c6af4af7d411a02663f88f3e97a21418126418dc2"
+    },
+    "word_count": 668
+  },
+  "src/features/projects/components/ProjectOverview.tsx": {
+    "size": 4215,
+    "mtime_ns": 1791303318386938724,
+    "indexed_at_ns": 1796321141222024892,
+    "hashes": {
+      "src/features/projects/components/ProjectOverview.tsx": "9150f075de8d0676e463dae46fb9371703738cdd58cafc5530710db4a03e1728"
+    },
+    "word_count": 399
+  },
+  "src/features/projects/components/ProjectOverviewSidebar.tsx": {
+    "size": 2847,
+    "mtime_ns": 1791304025204299274,
+    "indexed_at_ns": 1796321141222606966,
+    "hashes": {
+      "src/features/projects/components/ProjectOverviewSidebar.tsx": "069aa4f9f49b3bb59d7f5d52200cc67a3c3aada2019a2cd29db138df650c5db9"
+    },
+    "word_count": 217
+  },
+  "src/features/projects/components/ProjectPanel.tsx": {
+    "size": 631,
+    "mtime_ns": 1791303318386983099,
+    "indexed_at_ns": 1796321141223301548,
+    "hashes": {
+      "src/features/projects/components/ProjectPanel.tsx": "27c64817496d995866b703871444c41b959c8ed90dfc337d105abfbe01a320c1"
+    },
+    "word_count": 86
+  },
+  "src/features/projects/components/ReportDialog.test.tsx": {
+    "size": 2611,
+    "mtime_ns": 1791303318387003277,
+    "indexed_at_ns": 1796321141223823106,
+    "hashes": {
+      "src/features/projects/components/ReportDialog.test.tsx": "a9ffef47ca8e160f4b2262fbe3d66a56c353391bdcebf51b0039315d23086aad"
+    },
+    "word_count": 268
+  },
+  "src/features/projects/components/ReportDialog.tsx": {
+    "size": 3547,
+    "mtime_ns": 1791303318387023910,
+    "indexed_at_ns": 1796321141224363387,
+    "hashes": {
+      "src/features/projects/components/ReportDialog.tsx": "8f575b1122600353ac2904bb6aa8e3d69794fee5a9af21d1958feb07420c710c"
+    },
+    "word_count": 315
+  },
+  "src/features/projects/components/TagPicker.tsx": {
+    "size": 1954,
+    "mtime_ns": 1789573210845506657,
+    "indexed_at_ns": 1796321141224917180,
+    "hashes": {
+      "src/features/projects/components/TagPicker.tsx": "6015c8d9c23f0ff9606ed51857ce7912e7079c4462886ad1cb68f117da9b61bc"
+    },
+    "word_count": 210
+  },
+  "src/features/projects/components/TeamMemberRow.tsx": {
+    "size": 6170,
+    "mtime_ns": 1791304025215507619,
+    "indexed_at_ns": 1796321141225582412,
+    "hashes": {
+      "src/features/projects/components/TeamMemberRow.tsx": "a173ecab2eaaf669e34cfe73f4fa6a81328ddb0bad0a4d51a7bc8fe107b4fcb2"
+    },
+    "word_count": 512
+  },
+  "src/features/projects/components/customize/BannerEditor.test.tsx": {
+    "size": 6468,
+    "mtime_ns": 1791303318387067634,
+    "indexed_at_ns": 1796321141226441031,
+    "hashes": {
+      "src/features/projects/components/customize/BannerEditor.test.tsx": "942c14849ece02a5a3a86781c68bd2e8a4a33d1bc209a2e4b9e463203ed361ef"
+    },
+    "word_count": 689
+  },
+  "src/features/projects/components/customize/BannerEditor.tsx": {
+    "size": 7157,
+    "mtime_ns": 1791303318387105373,
+    "indexed_at_ns": 1796321141227209798,
+    "hashes": {
+      "src/features/projects/components/customize/BannerEditor.tsx": "f628b264a8d9bf7f9c98b5a4a68b85bc02e582c200847dba9c3eb7a5c7970a15"
+    },
+    "word_count": 626
+  },
+  "src/features/projects/components/customize/ColorField.tsx": {
+    "size": 2408,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141227863213,
+    "hashes": {
+      "src/features/projects/components/customize/ColorField.tsx": "85463c2b8dfa9ada2cb3ce7f4b459b1529490c6dbafb0e6d7cc96cec7b7b1ec7"
+    },
+    "word_count": 256
+  },
+  "src/features/projects/components/customize/CustomizePreview.test.tsx": {
+    "size": 3696,
+    "mtime_ns": 1791303318387135494,
+    "indexed_at_ns": 1796321141228600217,
+    "hashes": {
+      "src/features/projects/components/customize/CustomizePreview.test.tsx": "ab28514dd206f0235762a81744adeb130d3ac90f6bfeb564a2c38168a4ec9ae0"
+    },
+    "word_count": 341
+  },
+  "src/features/projects/components/customize/CustomizePreview.tsx": {
+    "size": 2584,
+    "mtime_ns": 1791303318387162081,
+    "indexed_at_ns": 1796321141229167250,
+    "hashes": {
+      "src/features/projects/components/customize/CustomizePreview.tsx": "271739d8424af1c2aab0c746d7739c8335d0d8357aaed449626d2b32f32a4339"
+    },
+    "word_count": 282
+  },
+  "src/features/projects/components/customize/GalleryEditor.test.tsx": {
+    "size": 7549,
+    "mtime_ns": 1791303318387197623,
+    "indexed_at_ns": 1796321141229869137,
+    "hashes": {
+      "src/features/projects/components/customize/GalleryEditor.test.tsx": "f0ebda5b80f304d108bba9c8616cf08f6810f68a04c5e798e7b3b2c9420a5e18"
+    },
+    "word_count": 751
+  },
+  "src/features/projects/components/customize/GalleryEditor.tsx": {
+    "size": 8055,
+    "mtime_ns": 1791303318387235781,
+    "indexed_at_ns": 1796321141230510344,
+    "hashes": {
+      "src/features/projects/components/customize/GalleryEditor.tsx": "1dafe91eae859a886c4881dd483e4cc7d4a1ddc4f76dd95f0c63562340395d91"
+    },
+    "word_count": 711
+  },
+  "src/features/projects/components/customize/ImageUploadButton.tsx": {
+    "size": 1396,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141231139682,
+    "hashes": {
+      "src/features/projects/components/customize/ImageUploadButton.tsx": "36fca937d4c00d6693de2d972e21270a43d1fa0a03021c7d328df3848e8ae4f4"
+    },
+    "word_count": 151
+  },
+  "src/features/projects/components/customize/InfoEditor.test.tsx": {
+    "size": 2045,
+    "mtime_ns": 1791303318387258149,
+    "indexed_at_ns": 1796321141231792836,
+    "hashes": {
+      "src/features/projects/components/customize/InfoEditor.test.tsx": "aa8d83d2218c45ef644087be36c8c6e554604f8d2454a6a9ffbcd1e1b652c6d5"
+    },
+    "word_count": 213
+  },
+  "src/features/projects/components/customize/InfoEditor.tsx": {
+    "size": 6186,
+    "mtime_ns": 1791303318387282399,
+    "indexed_at_ns": 1796321141232355148,
+    "hashes": {
+      "src/features/projects/components/customize/InfoEditor.tsx": "eef024b8eb1b143869c86a53176a396ce7484037b5cf35370fdd393c79ffd0e9"
+    },
+    "word_count": 484
+  },
+  "src/features/projects/components/customize/SectionsEditor.test.tsx": {
+    "size": 3600,
+    "mtime_ns": 1791303318387309959,
+    "indexed_at_ns": 1796321141232950923,
+    "hashes": {
+      "src/features/projects/components/customize/SectionsEditor.test.tsx": "56bb48132b4193c1f2d5568a468a86df857b4ef2d044ea03d8ca040a13126c6c"
+    },
+    "word_count": 317
+  },
+  "src/features/projects/components/customize/SectionsEditor.tsx": {
+    "size": 3329,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141233528195,
+    "hashes": {
+      "src/features/projects/components/customize/SectionsEditor.tsx": "23c474d6df80eb621b7ed181f2a8392143451aebea53b9a3938fdd655e95c2b3"
+    },
+    "word_count": 306
+  },
+  "src/features/projects/components/customize/SortableList.test.tsx": {
+    "size": 5185,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141234206319,
+    "hashes": {
+      "src/features/projects/components/customize/SortableList.test.tsx": "f0862085a6a70c165cc288abf785f678051dd4fbf15b5f30bac3d51bd07d71c3"
+    },
+    "word_count": 536
+  },
+  "src/features/projects/components/customize/SortableList.tsx": {
+    "size": 5433,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141234931211,
+    "hashes": {
+      "src/features/projects/components/customize/SortableList.tsx": "bfe0f948da1e1df4a53bac7604949c125c96515ab6b50585ae1a7e6a11566169"
+    },
+    "word_count": 593
+  },
+  "src/features/projects/components/customize/ThemeEditor.test.tsx": {
+    "size": 5417,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141235536220,
+    "hashes": {
+      "src/features/projects/components/customize/ThemeEditor.test.tsx": "cdcfde7a175b6bfc99ae8e75f465ecc989d4127c96674e99d43d44043046be6d"
+    },
+    "word_count": 480
+  },
+  "src/features/projects/components/customize/ThemeEditor.tsx": {
+    "size": 5402,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141236140273,
+    "hashes": {
+      "src/features/projects/components/customize/ThemeEditor.tsx": "a23841caf5c79660d6d75e2f4c2f1c021998e3b236d8083d2bf777bb61a59610"
+    },
+    "word_count": 502
+  },
+  "src/features/projects/components/customize/types.ts": {
+    "size": 316,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141236773004,
+    "hashes": {
+      "src/features/projects/components/customize/types.ts": "3a31e10158f8aafbb78fb3250f570858d6c4d2856d4fb6cefd59e57575168ca0"
+    },
+    "word_count": 42
+  },
+  "src/features/projects/index.ts": {
+    "size": 315,
+    "mtime_ns": 1789573210845506657,
+    "indexed_at_ns": 1796321141237338198,
+    "hashes": {
+      "src/features/projects/index.ts": "58a333c38d6436cdb76298f9bcbf510f83ea22973cd8766ac775a0d2bf57f390"
+    },
+    "word_count": 32
+  },
+  "src/features/projects/lib/capabilities.ts": {
+    "size": 2290,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141238040075,
+    "hashes": {
+      "src/features/projects/lib/capabilities.ts": "71657b066ffd1d4e69bab50092c2ec67612ef66d6a642f46866c5d3df6ff2a8e"
+    },
+    "word_count": 267
+  },
+  "src/features/projects/lib/commentAnchor.ts": {
+    "size": 168,
+    "mtime_ns": 1791303318387309959,
+    "indexed_at_ns": 1796321141238593104,
+    "hashes": {
+      "src/features/projects/lib/commentAnchor.ts": "563acb879c9b89f108fe19969b75b6e6bb786100dfa2d5d5a2be101c1c6eb082"
+    },
+    "word_count": 20
+  },
+  "src/features/projects/lib/customization.test.ts": {
+    "size": 10232,
+    "mtime_ns": 1791303318387365860,
+    "indexed_at_ns": 1796321141239101470,
+    "hashes": {
+      "src/features/projects/lib/customization.test.ts": "9448d925eaa4a88e32d2b19500f683bdf2a123bfb87aba94a5c573f47bc421e2"
+    },
+    "word_count": 989
+  },
+  "src/features/projects/lib/customization.ts": {
+    "size": 5641,
+    "mtime_ns": 1791303318387403091,
+    "indexed_at_ns": 1796321141239884462,
+    "hashes": {
+      "src/features/projects/lib/customization.ts": "cb3878dea368e1f1f40b19db89e57eb4c8dd6edf84fdc2edc7f7cc97fea32dd6"
+    },
+    "word_count": 688
+  },
+  "src/features/projects/lib/imageCompression.test.ts": {
+    "size": 1945,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141240486548,
+    "hashes": {
+      "src/features/projects/lib/imageCompression.test.ts": "527e22404d61e7220e5febf84e1ad80c69202f9df22a8444288b9fb49f5adaf6"
+    },
+    "word_count": 214
+  },
+  "src/features/projects/lib/imageCompression.ts": {
+    "size": 3993,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141241004662,
+    "hashes": {
+      "src/features/projects/lib/imageCompression.ts": "42b180b2fc38e0afeff9235c0fbee81dbfe838a3e7ae6b4bf2d4af11e9e87cba"
+    },
+    "word_count": 523
+  },
+  "src/features/projects/lib/labels.ts": {
+    "size": 838,
+    "mtime_ns": 1789573210846089002,
+    "indexed_at_ns": 1796321141241562886,
+    "hashes": {
+      "src/features/projects/lib/labels.ts": "e031b1e169cf23e635cfbde77bb80688080d3051ede7b104c556375b8feb1c47"
+    },
+    "word_count": 94
+  },
+  "src/features/projects/lib/markdown.ts": {
+    "size": 1524,
+    "mtime_ns": 1789573210846089002,
+    "indexed_at_ns": 1796321141242190031,
+    "hashes": {
+      "src/features/projects/lib/markdown.ts": "fd0becfa7490bd391e5167e694959b25e6ad2898f1819fe0cc4434b18601b113"
+    },
+    "word_count": 165
+  },
+  "src/features/projects/lib/projectInfo.test.ts": {
+    "size": 1655,
+    "mtime_ns": 1791303318387421172,
+    "indexed_at_ns": 1796321141242860904,
+    "hashes": {
+      "src/features/projects/lib/projectInfo.test.ts": "dbab90f22bc4c44c9b262b31ab3865239e447392444df48ccf893f9bb8a67274"
+    },
+    "word_count": 151
+  },
+  "src/features/projects/lib/projectInfo.ts": {
+    "size": 2526,
+    "mtime_ns": 1791303318387439708,
+    "indexed_at_ns": 1796321141243386495,
+    "hashes": {
+      "src/features/projects/lib/projectInfo.ts": "4e810397f098576d755e282b3ae9fa51379cbdcc6fa4614d504ea256e45cd50d"
+    },
+    "word_count": 276
+  },
+  "src/features/projects/lib/uploadError.ts": {
+    "size": 675,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141243919055,
+    "hashes": {
+      "src/features/projects/lib/uploadError.ts": "423f6c25396f200cac12cfd3f8da811cb59ce03ce0ca45e3fc6ef70249f5ef65"
+    },
+    "word_count": 92
+  },
+  "src/features/projects/lib/useUnsavedChangesGuard.test.tsx": {
+    "size": 1292,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141244437407,
+    "hashes": {
+      "src/features/projects/lib/useUnsavedChangesGuard.test.tsx": "7da32404e0056667e7033050177594ffcefc2481d760fc37f3eaf01ed4da33a1"
+    },
+    "word_count": 130
+  },
+  "src/features/projects/lib/useUnsavedChangesGuard.ts": {
+    "size": 799,
+    "mtime_ns": 1791297957607983726,
+    "indexed_at_ns": 1796321141244934733,
+    "hashes": {
+      "src/features/projects/lib/useUnsavedChangesGuard.ts": "38da2cee3fad077ed02d107be53324ea598a923f2115a5960477c9d189bc3087"
+    },
+    "word_count": 99
+  },
+  "src/features/projects/pages/CreateProjectPage.tsx": {
+    "size": 12136,
+    "mtime_ns": 1789573210846089002,
+    "indexed_at_ns": 1796321141245539794,
+    "hashes": {
+      "src/features/projects/pages/CreateProjectPage.tsx": "fe8dd2c6b9229e39127ef02861584a551f2021a96f6d370eb799f23d3068b977"
+    },
+    "word_count": 1049
+  },
+  "src/features/projects/pages/ProjectCustomizePage.test.tsx": {
+    "size": 14352,
+    "mtime_ns": 1791303318387487145,
+    "indexed_at_ns": 1796321141246203287,
+    "hashes": {
+      "src/features/projects/pages/ProjectCustomizePage.test.tsx": "624d892aba98f3159e150ee0baf3dd4b4ac4ec2102ef9191154efca48cc4201a"
+    },
+    "word_count": 1236
+  },
+  "src/features/projects/pages/ProjectCustomizePage.tsx": {
+    "size": 17792,
+    "mtime_ns": 1791303318387540237,
+    "indexed_at_ns": 1796321141246900179,
+    "hashes": {
+      "src/features/projects/pages/ProjectCustomizePage.tsx": "9b232e765431334fa72d162f0c684f4db5ec966bcd5d95dbe92063849cf8eeca"
+    },
+    "word_count": 1534
+  },
+  "src/features/projects/pages/ProjectDetailPage.tsx": {
+    "size": 843,
+    "mtime_ns": 1791297957608172239,
+    "indexed_at_ns": 1796321141247649823,
+    "hashes": {
+      "src/features/projects/pages/ProjectDetailPage.tsx": "6b5e9627aae1665ec687284f227b4146745311af706a9dd30023bbc04dc0a079"
+    },
+    "word_count": 82
+  },
+  "src/features/projects/pages/ProjectNewsPage.tsx": {
+    "size": 3221,
+    "mtime_ns": 1789573210846247070,
+    "indexed_at_ns": 1796321141248147763,
+    "hashes": {
+      "src/features/projects/pages/ProjectNewsPage.tsx": "726b1b1c66187fdac1e6859bb37af3fe9e8f7eab9e692e0e2215125556047da0"
+    },
+    "word_count": 245
+  },
+  "src/features/projects/pages/ProjectTeamPage.tsx": {
+    "size": 5796,
+    "mtime_ns": 1791304025204383150,
+    "indexed_at_ns": 1796321141248685697,
+    "hashes": {
+      "src/features/projects/pages/ProjectTeamPage.tsx": "84a3ff2278cf2f522bd7c8fc8533b9d490fa5d64be6ebfc5fd340c181d203ff6"
+    },
+    "word_count": 516
+  },
+  "src/features/projects/parcours.test.tsx": {
+    "size": 8169,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141249360865,
+    "hashes": {
+      "src/features/projects/parcours.test.tsx": "33ea6b186993f42ed87a62e2ba961c63560450e86df1766e055eb866ebf06869"
+    },
+    "word_count": 786
+  },
+  "src/features/search/components/SearchBar.tsx": {
+    "size": 4167,
+    "mtime_ns": 1789573210846384309,
+    "indexed_at_ns": 1796321141250188942,
+    "hashes": {
+      "src/features/search/components/SearchBar.tsx": "128c994c3f848016acd598431611b09bed5956791e547a55d976db65cb0a541d"
+    },
+    "word_count": 378
+  },
+  "src/features/search/components/SearchResultsDropdown.tsx": {
+    "size": 3523,
+    "mtime_ns": 1789573210846451619,
+    "indexed_at_ns": 1796321141250896863,
+    "hashes": {
+      "src/features/search/components/SearchResultsDropdown.tsx": "713c2ea033a7ac310139be956c92ba96bc9d3939bf7a50839f68afd295b2ab31"
+    },
+    "word_count": 297
+  },
+  "src/features/search/components/SearchResultsSkeleton.tsx": {
+    "size": 799,
+    "mtime_ns": 1789573210846451619,
+    "indexed_at_ns": 1796321141251441357,
+    "hashes": {
+      "src/features/search/components/SearchResultsSkeleton.tsx": "e447f6ca756d7dca6ffba1b20fd45093e0b86de21b5079174c2e33a8326d4fdc"
+    },
+    "word_count": 84
+  },
+  "src/features/search/index.ts": {
+    "size": 101,
+    "mtime_ns": 1789573210846451619,
+    "indexed_at_ns": 1796321141252013180,
+    "hashes": {
+      "src/features/search/index.ts": "1783374c690d98d15067301db04e94720a4c101e60c3ef6a16b5a75096c9dcb1"
+    },
+    "word_count": 12
+  },
+  "src/features/search/pages/SearchPage.tsx": {
+    "size": 14085,
+    "mtime_ns": 1796319982623668619,
+    "indexed_at_ns": 1796321141252727305,
+    "hashes": {
+      "src/features/search/pages/SearchPage.tsx": "ad58176d3e6d873cbcf31c359a584d2eb9bbff4023d2bccaaa0f75838c19126e"
+    },
+    "word_count": 1193
+  },
+  "src/features/user/components/EditProfileDialog.tsx": {
+    "size": 7831,
+    "mtime_ns": 1789573210846656284,
+    "indexed_at_ns": 1796321141253449740,
+    "hashes": {
+      "src/features/user/components/EditProfileDialog.tsx": "65469f2275d90be7bc7afc98b091cb3fbcb513a5a8c6e069f9522a9d8096accd"
+    },
+    "word_count": 670
+  },
+  "src/features/user/components/InterestsPicker.tsx": {
+    "size": 1948,
+    "mtime_ns": 1789573210846731550,
+    "indexed_at_ns": 1796321141254226657,
+    "hashes": {
+      "src/features/user/components/InterestsPicker.tsx": "3622b2d3d82447d36195475ba919589286a69f1dbe27fdf0d0599a2c63936a73"
+    },
+    "word_count": 196
+  },
+  "src/features/user/components/ProfileHeader.tsx": {
+    "size": 3089,
+    "mtime_ns": 1789573210846731550,
+    "indexed_at_ns": 1796321141254802609,
+    "hashes": {
+      "src/features/user/components/ProfileHeader.tsx": "7e790e33fd7a97620af070a3c5d95f0dedde2ed34f88777d06c4bcfcaf61dd38"
+    },
+    "word_count": 288
+  },
+  "src/features/user/index.ts": {
+    "size": 70,
+    "mtime_ns": 1789573210846731550,
+    "indexed_at_ns": 1796321141255434527,
+    "hashes": {
+      "src/features/user/index.ts": "f44594d214ebf2490f700978e706a0a1a12592cf7c304ebffcd6cc1352d80e18"
+    },
+    "word_count": 8
+  },
+  "src/features/user/pages/UserProfilePage.tsx": {
+    "size": 7796,
+    "mtime_ns": 1796319982623668619,
+    "indexed_at_ns": 1796321141256013217,
+    "hashes": {
+      "src/features/user/pages/UserProfilePage.tsx": "bddbada490b400e3de11a70500a346605a826df7a803809fd41db23abf962793"
+    },
+    "word_count": 666
+  },
+  "src/index.css": {
+    "size": 19340,
+    "mtime_ns": 1791297957608172239,
+    "indexed_at_ns": 1796321141256592391,
+    "hashes": {
+      "src/index.css": "77a0061d2856b3e2c0997d99ba1fe9daf7e254aef2ca24a972a7ff84d061bbfe"
+    },
+    "word_count": 1842
+  },
+  "src/main.tsx": {
+    "size": 1485,
+    "mtime_ns": 1789573210846731550,
+    "indexed_at_ns": 1796321141257449478,
+    "hashes": {
+      "src/main.tsx": "2f0bb581420e40e54456c76c899db99fd5b3669a08c988e912a82e749f51d98e"
+    },
+    "word_count": 156
+  },
+  "src/mocks/browser.ts": {
+    "size": 360,
+    "mtime_ns": 1789573210846731550,
+    "indexed_at_ns": 1796321141257998374,
+    "hashes": {
+      "src/mocks/browser.ts": "d058b3fe62199bb6c564a819cd7097d8223d0f832684278533125517c9f671d7"
+    },
+    "word_count": 44
+  },
+  "src/mocks/data/adminStats.ts": {
+    "size": 943,
+    "mtime_ns": 1789573210847117203,
+    "indexed_at_ns": 1796321141258570686,
+    "hashes": {
+      "src/mocks/data/adminStats.ts": "1b75e6c6ba57da299f58dd430550d627e8aa3c236168873fe15db01b18e0ed3d"
+    },
+    "word_count": 166
+  },
+  "src/mocks/data/announcements.ts": {
+    "size": 15355,
+    "mtime_ns": 1791303318387604163,
+    "indexed_at_ns": 1796321141259081583,
+    "hashes": {
+      "src/mocks/data/announcements.ts": "431637ef8c2f56ab9c42288962d754917f7f6c9462d7d9b338584b6927f61cfe"
+    },
+    "word_count": 2022
+  },
+  "src/mocks/data/comments.ts": {
+    "size": 25490,
+    "mtime_ns": 1791303318387686152,
+    "indexed_at_ns": 1796321141259931724,
+    "hashes": {
+      "src/mocks/data/comments.ts": "4025d3c38bb2e6babbccb86246bb5cb2054624e385653de8997a8288085977d1"
+    },
+    "word_count": 3361
+  },
+  "src/mocks/data/conversations.ts": {
+    "size": 23001,
+    "mtime_ns": 1791303318387757674,
+    "indexed_at_ns": 1796321141260842619,
+    "hashes": {
+      "src/mocks/data/conversations.ts": "d1cb7c0bbd50dd88ed0954c51fbd5a522272374b454f94aa1d05f4a38dbb9404"
+    },
+    "word_count": 2769
+  },
+  "src/mocks/data/customizationFixtures.ts": {
+    "size": 8612,
+    "mtime_ns": 1791304778332409578,
+    "indexed_at_ns": 1796321141261710911,
+    "hashes": {
+      "src/mocks/data/customizationFixtures.ts": "1987cf71420211412ced705c971479aa53f0663065ec4f4f76703fe6026a624e"
+    },
+    "word_count": 959
+  },
+  "src/mocks/data/data.test.ts": {
+    "size": 17088,
+    "mtime_ns": 1791303318387834397,
+    "indexed_at_ns": 1796321141262531828,
+    "hashes": {
+      "src/mocks/data/data.test.ts": "f639896b99c51f2facaec13d76137ed51dcd3b1d738facbe6d160e740b06bd9a"
+    },
+    "word_count": 1506
+  },
+  "src/mocks/data/files.ts": {
+    "size": 9609,
+    "mtime_ns": 1791303318387875369,
+    "indexed_at_ns": 1796321141263363099,
+    "hashes": {
+      "src/mocks/data/files.ts": "3aa63f66ed734566c2fc59e2d7f9d6ae72fcb15b8bfb956bf4884e13262e0b53"
+    },
+    "word_count": 743
+  },
+  "src/mocks/data/highfives.ts": {
+    "size": 3935,
+    "mtime_ns": 1791303318387904846,
+    "indexed_at_ns": 1796321141263955698,
+    "hashes": {
+      "src/mocks/data/highfives.ts": "22ad57c71fef69ba7dd7fcd949caa630fb228253ecf9616cf409ab81acd61570"
+    },
+    "word_count": 403
+  },
+  "src/mocks/data/ids.ts": {
+    "size": 1194,
+    "mtime_ns": 1791303318387926161,
+    "indexed_at_ns": 1796321141264484695,
+    "hashes": {
+      "src/mocks/data/ids.ts": "c3bc3935f46af8d8dbf69a82eac4fb26f88a115cb15f960443f9b2fe7bf6e70c"
+    },
+    "word_count": 185
+  },
+  "src/mocks/data/index.ts": {
+    "size": 3356,
+    "mtime_ns": 1791303318387952254,
+    "indexed_at_ns": 1796321141264970645,
+    "hashes": {
+      "src/mocks/data/index.ts": "6474cd4ba1a6b640e4245ab8d306d6c91c560383f32fd4fce2ec6b840381fda9"
+    },
+    "word_count": 421
+  },
+  "src/mocks/data/memberships.ts": {
+    "size": 6534,
+    "mtime_ns": 1791303318387980920,
+    "indexed_at_ns": 1796321141265474201,
+    "hashes": {
+      "src/mocks/data/memberships.ts": "8d97d257ace31a5f6f7f82417987a56f1ff1d6856ecd03709b4be702e9f4c5d0"
+    },
+    "word_count": 639
+  },
+  "src/mocks/data/notifications.ts": {
+    "size": 8105,
+    "mtime_ns": 1791303318388011923,
+    "indexed_at_ns": 1796321141266030445,
+    "hashes": {
+      "src/mocks/data/notifications.ts": "e4d7b4a8b0b085dcbe94b0875f6bb9ca43c27ae71d7be5b93b724b051b1b3440"
+    },
+    "word_count": 723
+  },
+  "src/mocks/data/projects.ts": {
+    "size": 30926,
+    "mtime_ns": 1791303318388105365,
+    "indexed_at_ns": 1796321141266618838,
+    "hashes": {
+      "src/mocks/data/projects.ts": "506131069bbdc974c01cc194f30749061a0bdac031178ade29453095b74f0733"
+    },
+    "word_count": 4062
+  },
+  "src/mocks/data/reports.ts": {
+    "size": 4541,
+    "mtime_ns": 1791303318388135284,
+    "indexed_at_ns": 1796321141267746081,
+    "hashes": {
+      "src/mocks/data/reports.ts": "e91f74af2503a5e46a732d608cabebfa3858d23dc8cbc0b22b4d9ce46a374eaa"
+    },
+    "word_count": 451
+  },
+  "src/mocks/data/requests.ts": {
+    "size": 6384,
+    "mtime_ns": 1791303318388165744,
+    "indexed_at_ns": 1796321141268305500,
+    "hashes": {
+      "src/mocks/data/requests.ts": "ce2ce6f8902965b7371d65ebb644b28dce28e746c8a2291faee54638f959e7b8"
+    },
+    "word_count": 669
+  },
+  "src/mocks/data/tasks.ts": {
+    "size": 16926,
+    "mtime_ns": 1791303318388213642,
+    "indexed_at_ns": 1796321141268864066,
+    "hashes": {
+      "src/mocks/data/tasks.ts": "5386727344a84df32702926412d28ffe2d1194229a2bdf11a3d471678239b9de"
+    },
+    "word_count": 2084
+  },
+  "src/mocks/data/users.ts": {
+    "size": 9224,
+    "mtime_ns": 1791303318388254662,
+    "indexed_at_ns": 1796321141269777178,
+    "hashes": {
+      "src/mocks/data/users.ts": "27b696b21af3fc8fbd12deab787f61ef98fe6d3dfa06c58ad70161bd1c69118d"
+    },
+    "word_count": 938
+  },
+  "src/mocks/data/wall.ts": {
+    "size": 325,
+    "mtime_ns": 1789573210847160689,
+    "indexed_at_ns": 1796321141270366753,
+    "hashes": {
+      "src/mocks/data/wall.ts": "7af25089cdcc526c434ba6d3427630463eda7b3ea2dc88e4a55d179e7c3355a9"
+    },
+    "word_count": 47
+  },
+  "src/mocks/db.ts": {
+    "size": 6801,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141270989855,
+    "hashes": {
+      "src/mocks/db.ts": "0ba713c788e9b165a8ea7243013305518bfbb07c6e3020c21afc3ca34ad47e3a"
+    },
+    "word_count": 730
+  },
+  "src/mocks/handlers/admin.ts": {
+    "size": 10753,
+    "mtime_ns": 1791297957608172239,
+    "indexed_at_ns": 1796321141271755748,
+    "hashes": {
+      "src/mocks/handlers/admin.ts": "b30c544a673e889093cf0c97ec260393675b6d7a9bf2e72ceb9ec0f876c96da3"
+    },
+    "word_count": 1039
+  },
+  "src/mocks/handlers/announcements.ts": {
+    "size": 4283,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141272487267,
+    "hashes": {
+      "src/mocks/handlers/announcements.ts": "5aa1a84f3442e01e97ab6ef3e7e48c49e6c3d3dad62f4faa93f41b29f820271e"
+    },
+    "word_count": 411
+  },
+  "src/mocks/handlers/auth.ts": {
+    "size": 3771,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141273144213,
+    "hashes": {
+      "src/mocks/handlers/auth.ts": "407835ce7cfe063e4169caa72e6c94f2919d2d8fee06b5bbe0f0e0cfafe2660e"
+    },
+    "word_count": 354
+  },
+  "src/mocks/handlers/comments.ts": {
+    "size": 3932,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141273655203,
+    "hashes": {
+      "src/mocks/handlers/comments.ts": "f96818f6119adb11ea440eca53042d41ca49f37707a38c6c5040faa4ce9a61f4"
+    },
+    "word_count": 414
+  },
+  "src/mocks/handlers/conversations.ts": {
+    "size": 19972,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141274151627,
+    "hashes": {
+      "src/mocks/handlers/conversations.ts": "3ab794dc0d1d80a77e85c2bf2f0a0ab1ed9e4fde4355fcef63f1b6e81ab6544f"
+    },
+    "word_count": 1931
+  },
+  "src/mocks/handlers/customization.test.ts": {
+    "size": 12777,
+    "mtime_ns": 1791303318388304248,
+    "indexed_at_ns": 1796321141275049790,
+    "hashes": {
+      "src/mocks/handlers/customization.test.ts": "eacee006f00660c232591da716769887dbf63078a1a0b1ed241ff989b7c92326"
+    },
+    "word_count": 1231
+  },
+  "src/mocks/handlers/customization.ts": {
+    "size": 6671,
+    "mtime_ns": 1791297957608172239,
+    "indexed_at_ns": 1796321141275809614,
+    "hashes": {
+      "src/mocks/handlers/customization.ts": "9c312ea7a795021c6801676dd537f28a737352af09921c06c8dc8db594e7724f"
+    },
+    "word_count": 676
+  },
+  "src/mocks/handlers/files.ts": {
+    "size": 3689,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141276473307,
+    "hashes": {
+      "src/mocks/handlers/files.ts": "33a965c7f2de5177c313e95765ea65c4728b1ec5a2d30871d665f3869b180b9f"
+    },
+    "word_count": 397
+  },
+  "src/mocks/handlers/highfives.ts": {
+    "size": 3035,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141277144631,
+    "hashes": {
+      "src/mocks/handlers/highfives.ts": "3dd77a372bf860030a78b00c2bc9ba20cac163b2c299cdb42eb9b429a166c57a"
+    },
+    "word_count": 330
+  },
+  "src/mocks/handlers/index.ts": {
+    "size": 1284,
+    "mtime_ns": 1791303318388330548,
+    "indexed_at_ns": 1796321141277652460,
+    "hashes": {
+      "src/mocks/handlers/index.ts": "46c0635fad9e70bf854850db341ae7a9685e43a8befb2a68b3a6bede3fb4dfab"
+    },
+    "word_count": 143
+  },
+  "src/mocks/handlers/memberships.ts": {
+    "size": 12172,
+    "mtime_ns": 1791304025204481574,
+    "indexed_at_ns": 1796321141278118334,
+    "hashes": {
+      "src/mocks/handlers/memberships.ts": "9c1c3920dc9c0d5683f821b5324a10b656f9f2fa2d61d0495b785d46793e9391"
+    },
+    "word_count": 1157
+  },
+  "src/mocks/handlers/notifications.ts": {
+    "size": 6377,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141278887457,
+    "hashes": {
+      "src/mocks/handlers/notifications.ts": "5ffbcb8b02ebeaa543fd74d21878621ce8c8474f2a860d1a7f7e93140add0813"
+    },
+    "word_count": 639
+  },
+  "src/mocks/handlers/projectHelpers.ts": {
+    "size": 2205,
+    "mtime_ns": 1791297957608172239,
+    "indexed_at_ns": 1796321141279571669,
+    "hashes": {
+      "src/mocks/handlers/projectHelpers.ts": "34a294b7c0e37ebab93f7996ae06ba9228a20171a0a44eebe9ade1b9e143287a"
+    },
+    "word_count": 260
+  },
+  "src/mocks/handlers/projects.ts": {
+    "size": 9606,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141280170229,
+    "hashes": {
+      "src/mocks/handlers/projects.ts": "8a33da0e0ab5d1b5e0a05c72f55cf13c7dcdd782e6d70c3cff392bcebab41f2e"
+    },
+    "word_count": 915
+  },
+  "src/mocks/handlers/reports.test.ts": {
+    "size": 3838,
+    "mtime_ns": 1791304212606826331,
+    "indexed_at_ns": 1796321141280763585,
+    "hashes": {
+      "src/mocks/handlers/reports.test.ts": "9af7d1539debe28e380988c6001dc35893263dbc5bce296f1387dc0bb7f332fc"
+    },
+    "word_count": 406
+  },
+  "src/mocks/handlers/reports.ts": {
+    "size": 2236,
+    "mtime_ns": 1791303318388369081,
+    "indexed_at_ns": 1796321141281384506,
+    "hashes": {
+      "src/mocks/handlers/reports.ts": "ff428ffed1dceafb0a977c8e98bb64690c153ca081a809fad9a35ee6c19d3973"
+    },
+    "word_count": 258
+  },
+  "src/mocks/handlers/search.test.ts": {
+    "size": 2229,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141282010043,
+    "hashes": {
+      "src/mocks/handlers/search.test.ts": "10e09f94f62aca9f90e3d6b16cc6a9792394004da6e052ced648b971bc60a8b1"
+    },
+    "word_count": 230
+  },
+  "src/mocks/handlers/search.ts": {
+    "size": 7954,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141282616405,
+    "hashes": {
+      "src/mocks/handlers/search.ts": "574e5522a2e08099a667a29c2b1a52c367f48c7a7ba9a86742526df5bb67fc66"
+    },
+    "word_count": 813
+  },
+  "src/mocks/handlers/tags.ts": {
+    "size": 284,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141283310354,
+    "hashes": {
+      "src/mocks/handlers/tags.ts": "1a90b0f3589f70ca13281c22ec806b05f56cd331862c10f4ae0a9e09e63ccc23"
+    },
+    "word_count": 36
+  },
+  "src/mocks/handlers/tasks.ts": {
+    "size": 7674,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141283781005,
+    "hashes": {
+      "src/mocks/handlers/tasks.ts": "52675ec7c27af7f3c6e74b946ce71a45c9522b94df3c88a56c92f1494879848b"
+    },
+    "word_count": 780
+  },
+  "src/mocks/handlers/users.ts": {
+    "size": 2968,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141284357642,
+    "hashes": {
+      "src/mocks/handlers/users.ts": "206ce2532eb226aaf4cfbc7e82011c04798aae4b80b218dcacd27315cf9c345a"
+    },
+    "word_count": 300
+  },
+  "src/mocks/handlers/utils.ts": {
+    "size": 3932,
+    "mtime_ns": 1789573210847881343,
+    "indexed_at_ns": 1796321141284847686,
+    "hashes": {
+      "src/mocks/handlers/utils.ts": "2b37b8b649f4b5648b17e4ff5bd9e60575a450273f43c7bbcaa249ab440e9c9d"
+    },
+    "word_count": 515
+  },
+  "src/mocks/handlers/wall.ts": {
+    "size": 6832,
+    "mtime_ns": 1791304212606895542,
+    "indexed_at_ns": 1796321141285358702,
+    "hashes": {
+      "src/mocks/handlers/wall.ts": "0621a1a48bd69018e18fc467d52323e1649742a64ee1a972f24e950c9f1a9c50"
+    },
+    "word_count": 682
+  },
+  "src/shared/components/ErrorBoundary.tsx": {
+    "size": 2457,
+    "mtime_ns": 1789573210848649400,
+    "indexed_at_ns": 1796321141286159457,
+    "hashes": {
+      "src/shared/components/ErrorBoundary.tsx": "647f0f5d7a6053f9d22e127639cedf344b23d427b1b885a969536406c82fe1f6"
+    },
+    "word_count": 225
+  },
+  "src/shared/components/ImageViewer.test.tsx": {
+    "size": 18358,
+    "mtime_ns": 1791303318388420572,
+    "indexed_at_ns": 1796321141286792971,
+    "hashes": {
+      "src/shared/components/ImageViewer.test.tsx": "d2741b32c37b3d4fd0fc89fc75956382c41014dfc57eb073c6d6f7328a5f19ee"
+    },
+    "word_count": 1745
+  },
+  "src/shared/components/ImageViewer.tsx": {
+    "size": 13906,
+    "mtime_ns": 1791303318388473048,
+    "indexed_at_ns": 1796321141287641144,
+    "hashes": {
+      "src/shared/components/ImageViewer.tsx": "bb23e184f290d77dcb714a2dbbe126f4935d3e59825b288635ce18cd4b32057b"
+    },
+    "word_count": 1409
+  },
+  "src/shared/components/ScrollToTop.tsx": {
+    "size": 330,
+    "mtime_ns": 1791303318388473048,
+    "indexed_at_ns": 1796321141288438886,
+    "hashes": {
+      "src/shared/components/ScrollToTop.tsx": "ef437811c508a11be743fbeeb34990c165ff2e499bbf5b765693b23bd614ebbd"
+    },
+    "word_count": 42
+  },
+  "src/shared/components/ScrollToTopButton.tsx": {
+    "size": 871,
+    "mtime_ns": 1789573210848717971,
+    "indexed_at_ns": 1796321141288906739,
+    "hashes": {
+      "src/shared/components/ScrollToTopButton.tsx": "e9c54e2630fdca7d888ea70f4629fa5b9c12b1a284ca04d6deb16163ffa80c8b"
+    },
+    "word_count": 89
+  },
+  "src/shared/components/projects/HighfiveButton.tsx": {
+    "size": 4142,
+    "mtime_ns": 1791304567635403133,
+    "indexed_at_ns": 1796321141289611739,
+    "hashes": {
+      "src/shared/components/projects/HighfiveButton.tsx": "973dc1163d991d55bfb6c6f53c0752e5517f6b5e2318880e216a55f1f5729382"
+    },
+    "word_count": 483
+  },
+  "src/shared/components/projects/ProjectCard.test.tsx": {
+    "size": 4548,
+    "mtime_ns": 1791303318388532487,
+    "indexed_at_ns": 1796321141290315994,
+    "hashes": {
+      "src/shared/components/projects/ProjectCard.test.tsx": "9c52ed86954ef00da07e9181a07c998b1d1cf36a7bd84fdf9ae85639e4b90665"
+    },
+    "word_count": 428
+  },
+  "src/shared/components/projects/ProjectCard.tsx": {
+    "size": 13455,
+    "mtime_ns": 1793567569421501514,
+    "indexed_at_ns": 1796321141291045089,
+    "hashes": {
+      "src/shared/components/projects/ProjectCard.tsx": "0fcd752e6f64fc3b87a33d7f1c86c6de47b7c102eaff132f02c74f858b6cece9"
+    },
+    "word_count": 1181
+  },
+  "src/shared/components/projects/index.ts": {
+    "size": 328,
+    "mtime_ns": 1789573210848834596,
+    "indexed_at_ns": 1796321141291641673,
+    "hashes": {
+      "src/shared/components/projects/index.ts": "14c7fe2534fc6e2d3ac4d953097f61f92d37a76e19f42da06a85be1f4212e524"
+    },
+    "word_count": 42
+  },
+  "src/shared/contexts/AuthContext.tsx": {
+    "size": 1687,
+    "mtime_ns": 1789573210848834596,
+    "indexed_at_ns": 1796321141292328865,
+    "hashes": {
+      "src/shared/contexts/AuthContext.tsx": "72175a6e495cf6d329b26c699b763799cf1be9aca5f1e7131a6d4f867aa31f17"
+    },
+    "word_count": 218
+  },
+  "src/shared/contexts/ThemeContext.tsx": {
+    "size": 2764,
+    "mtime_ns": 1789573210848985255,
+    "indexed_at_ns": 1796321141292970474,
+    "hashes": {
+      "src/shared/contexts/ThemeContext.tsx": "8a1994c774c6daade1fd8d86a80e65f6da1b8c1b99ed32628c5725e7dc572789"
+    },
+    "word_count": 277
+  },
+  "src/shared/contexts/index.ts": {
+    "size": 113,
+    "mtime_ns": 1789573210848985255,
+    "indexed_at_ns": 1796321141293597444,
+    "hashes": {
+      "src/shared/contexts/index.ts": "75ebb37695a54f46bd95d5c10056d4b025d7e4d913bc56b5f9ddf847a3c40c8e"
+    },
+    "word_count": 14
+  },
+  "src/shared/lib/accent.ts": {
+    "size": 968,
+    "mtime_ns": 1789573210848985255,
+    "indexed_at_ns": 1796321141294135625,
+    "hashes": {
+      "src/shared/lib/accent.ts": "2dfd00ee71105bb3ee514bc04982ef54aea763d864b05d56b28e6f775472a08c"
+    },
+    "word_count": 149
+  },
+  "src/shared/lib/accentColor.test.ts": {
+    "size": 4558,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141294622865,
+    "hashes": {
+      "src/shared/lib/accentColor.test.ts": "476b88d2ead6de3f778a1b9be37b2b6a30ca7417fafd31807a5a5b49bd06e3d1"
+    },
+    "word_count": 437
+  },
+  "src/shared/lib/accentColor.ts": {
+    "size": 9516,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141295271805,
+    "hashes": {
+      "src/shared/lib/accentColor.ts": "02ed6de62f25e3ba4e0d4a1cfe66462593c78fff0b7357665259cfd3c001a684"
+    },
+    "word_count": 1413
+  },
+  "src/shared/lib/accentPresets.test.ts": {
+    "size": 1105,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141295909050,
+    "hashes": {
+      "src/shared/lib/accentPresets.test.ts": "292b895442dd131bb804a797074fa900779c0ea693a09ca4b71ebe0292d437d9"
+    },
+    "word_count": 122
+  },
+  "src/shared/lib/accentPresets.ts": {
+    "size": 982,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141296375473,
+    "hashes": {
+      "src/shared/lib/accentPresets.ts": "529f6d5133d437b94ad3fd48d39418d6f668e0540f9ac2ed012fe30d6ad596cd"
+    },
+    "word_count": 141
+  },
+  "src/shared/lib/cn.ts": {
+    "size": 1005,
+    "mtime_ns": 1789573210849120706,
+    "indexed_at_ns": 1796321141296845296,
+    "hashes": {
+      "src/shared/lib/cn.ts": "a97498353275f6e18e55125f9e32a85e2e36de3d6e4f6d4a55da8b78bf1911f0"
+    },
+    "word_count": 113
+  },
+  "src/shared/lib/dates.ts": {
+    "size": 1778,
+    "mtime_ns": 1789573210849120706,
+    "indexed_at_ns": 1796321141297425056,
+    "hashes": {
+      "src/shared/lib/dates.ts": "cb78dabb4cf880ea1170fbffb34e837e7ef113ee3454d8a52c1805bb285b6c60"
+    },
+    "word_count": 247
+  },
+  "src/shared/lib/projectTheme.test.ts": {
+    "size": 5041,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141298032269,
+    "hashes": {
+      "src/shared/lib/projectTheme.test.ts": "11a848b4e7500cda87fbbf8f3aee1d1303bb8caa4b3bc71a8de216673f20475d"
+    },
+    "word_count": 452
+  },
+  "src/shared/lib/projectTheme.ts": {
+    "size": 3729,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141298698799,
+    "hashes": {
+      "src/shared/lib/projectTheme.ts": "0a1d711343bf2c6ceb3c02754f6f2db239ffff448fd560a7c7e08c8e60cc45e6"
+    },
+    "word_count": 440
+  },
+  "src/shared/lib/projectThemePresets.test.ts": {
+    "size": 1415,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141299205060,
+    "hashes": {
+      "src/shared/lib/projectThemePresets.test.ts": "ec706f62f85c29fa56fd0a35bc30adc8d6954572cf685464e949774bb0a88ea6"
+    },
+    "word_count": 121
+  },
+  "src/shared/lib/projectThemePresets.ts": {
+    "size": 2401,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141299675371,
+    "hashes": {
+      "src/shared/lib/projectThemePresets.ts": "ff08c503f9682545c11197a47f35d31288d3924683d6fde3b73c81ddc00011d9"
+    },
+    "word_count": 284
+  },
+  "src/shared/lib/scrollScope.test.ts": {
+    "size": 738,
+    "mtime_ns": 1791303318388554163,
+    "indexed_at_ns": 1796321141300163753,
+    "hashes": {
+      "src/shared/lib/scrollScope.test.ts": "4f087a40fa444bc5bf40f4a4d26fd6940919bb049b4023686dc6b65a1409815a"
+    },
+    "word_count": 52
+  },
+  "src/shared/lib/scrollScope.ts": {
+    "size": 417,
+    "mtime_ns": 1791303318388569692,
+    "indexed_at_ns": 1796321141300629003,
+    "hashes": {
+      "src/shared/lib/scrollScope.ts": "fa306798b64ebdadd7ba70c3472c2da78a2a40cafe8c8eb9fab3adf83c63cfcc"
+    },
+    "word_count": 52
+  },
+  "src/shared/lib/useDocumentTitle.ts": {
+    "size": 382,
+    "mtime_ns": 1789573210849120706,
+    "indexed_at_ns": 1796321141301074035,
+    "hashes": {
+      "src/shared/lib/useDocumentTitle.ts": "3986b183320688f98ee8b69fe494b85037878033e3dc44b7f9a2c388f57e5e8b"
+    },
+    "word_count": 63
+  },
+  "src/shared/ui/avatar.tsx": {
+    "size": 2520,
+    "mtime_ns": 1789573210849120706,
+    "indexed_at_ns": 1796321141301725629,
+    "hashes": {
+      "src/shared/ui/avatar.tsx": "427a2e24de5a86c2bf514604be2d8afd30e1e6d5ced3bd52d456bc473118839b"
+    },
+    "word_count": 263
+  },
+  "src/shared/ui/badge-variants.ts": {
+    "size": 775,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141302366515,
+    "hashes": {
+      "src/shared/ui/badge-variants.ts": "00c0d9620e9824dbf17d7d2446970cac16c641a4fe32af8157b886ff568a8643"
+    },
+    "word_count": 60
+  },
+  "src/shared/ui/badge.tsx": {
+    "size": 975,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141302830006,
+    "hashes": {
+      "src/shared/ui/badge.tsx": "9705c26a58ef67cac10dd4cd9c5be40254891637272ed1a1479a98deca9cbf55"
+    },
+    "word_count": 119
+  },
+  "src/shared/ui/breadcrumb.tsx": {
+    "size": 2581,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141303296996,
+    "hashes": {
+      "src/shared/ui/breadcrumb.tsx": "7fa8cfc647bd19b69ff41e4d71943e141b0b561e4c9607ae4cdea5fbaf6751a3"
+    },
+    "word_count": 208
+  },
+  "src/shared/ui/button-variants.ts": {
+    "size": 2691,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141303774849,
+    "hashes": {
+      "src/shared/ui/button-variants.ts": "f796c5b9b31eb58af62a9b31599f77a71d6ed22af2cfcc97c3ae849378842169"
+    },
+    "word_count": 149
+  },
+  "src/shared/ui/button.tsx": {
+    "size": 1304,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141304268980,
+    "hashes": {
+      "src/shared/ui/button.tsx": "e249d419b3930fa597b00a126885177297e61f60f7d52511355956331c714c33"
+    },
+    "word_count": 152
+  },
+  "src/shared/ui/card-variants.ts": {
+    "size": 1520,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141304759034,
+    "hashes": {
+      "src/shared/ui/card-variants.ts": "bc6dfe1a982f3fe6d84cae541560e12fabcea9a37c092b2cb556bb89b265eddf"
+    },
+    "word_count": 201
+  },
+  "src/shared/ui/card.tsx": {
+    "size": 1245,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141305240166,
+    "hashes": {
+      "src/shared/ui/card.tsx": "498dd9702b89b8c089a90551ff1273ae820b89ad93039508de08c7b3376f364b"
+    },
+    "word_count": 126
+  },
+  "src/shared/ui/checkbox.tsx": {
+    "size": 1351,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141305701655,
+    "hashes": {
+      "src/shared/ui/checkbox.tsx": "b5d02b20227d93c866e7a7b8a0a48189bb5e46548d5a27ed8f55a68a2ff0bef9"
+    },
+    "word_count": 87
+  },
+  "src/shared/ui/dialog.tsx": {
+    "size": 3549,
+    "mtime_ns": 1791297957609172257,
+    "indexed_at_ns": 1796321141306155709,
+    "hashes": {
+      "src/shared/ui/dialog.tsx": "8c84655d99d3cc78ea2c66bbe374dab1a2c9bba7e35bd4a541b8cf370b931911"
+    },
+    "word_count": 269
+  },
+  "src/shared/ui/divider.tsx": {
+    "size": 534,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141306774584,
+    "hashes": {
+      "src/shared/ui/divider.tsx": "b70ffe2661a03bf1baeb33c0bc760d2bee4b5a51ec0436136141d249202f9c62"
+    },
+    "word_count": 54
+  },
+  "src/shared/ui/dropdown-menu.tsx": {
+    "size": 2536,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141307338147,
+    "hashes": {
+      "src/shared/ui/dropdown-menu.tsx": "2358c9f45d81660c17d627e13d735244377c0a3b39a39f36e50e30ed3ccdce53"
+    },
+    "word_count": 205
+  },
+  "src/shared/ui/empty-state.tsx": {
+    "size": 1129,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141307935083,
+    "hashes": {
+      "src/shared/ui/empty-state.tsx": "b17978da1d0365ee6be8789875bedc257c042d9c2e4028a856c8470c64ba50cd"
+    },
+    "word_count": 106
+  },
+  "src/shared/ui/error-state.tsx": {
+    "size": 1020,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141308399273,
+    "hashes": {
+      "src/shared/ui/error-state.tsx": "499403df9cf8d07f98839e168ef2ffcf6ce25990df016561dc476a3966cbd608"
+    },
+    "word_count": 101
+  },
+  "src/shared/ui/field.tsx": {
+    "size": 1039,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141308862957,
+    "hashes": {
+      "src/shared/ui/field.tsx": "72abb3e2205a180b25b56a8622d39c7611a410bf0281d0bac19f1df531273017"
+    },
+    "word_count": 107
+  },
+  "src/shared/ui/icon-button.tsx": {
+    "size": 1124,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141309322895,
+    "hashes": {
+      "src/shared/ui/icon-button.tsx": "0fdd87f235c1c714bed923e3f6ab64418ba20185ad08d5fa273efd8e523516ee"
+    },
+    "word_count": 122
+  },
+  "src/shared/ui/index.ts": {
+    "size": 2107,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141309803176,
+    "hashes": {
+      "src/shared/ui/index.ts": "a4453091b92b933d871ccb7ec74ad83faa95045da9ada56b4e7b4aca49a9fdb4"
+    },
+    "word_count": 249
+  },
+  "src/shared/ui/input.tsx": {
+    "size": 1024,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141310273567,
+    "hashes": {
+      "src/shared/ui/input.tsx": "53608656abb94e9908a3da4640f4a4c1de6b7528408d67aa31cfc31ac8908810"
+    },
+    "word_count": 78
+  },
+  "src/shared/ui/label.tsx": {
+    "size": 512,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141310732437,
+    "hashes": {
+      "src/shared/ui/label.tsx": "ea7ae0d17158dfbc97a37191ebb684ac151297edfb3fc6dbe80ae6c2356da157"
+    },
+    "word_count": 45
+  },
+  "src/shared/ui/list-item.tsx": {
+    "size": 1663,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141311174199,
+    "hashes": {
+      "src/shared/ui/list-item.tsx": "194d2ac41f6fbdcc2097a2b5edf1a1b325dde4f67654aadfb6211495ab8977cf"
+    },
+    "word_count": 185
+  },
+  "src/shared/ui/page-header.tsx": {
+    "size": 1138,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141311657707,
+    "hashes": {
+      "src/shared/ui/page-header.tsx": "20ceff82fe0182f3100eb8db9bfc371de3f03bfd054aecc17d19fe3a2581ecbd"
+    },
+    "word_count": 106
+  },
+  "src/shared/ui/password-input.tsx": {
+    "size": 1361,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141312141521,
+    "hashes": {
+      "src/shared/ui/password-input.tsx": "9e9f9394e147ce65d168d28fdeed35a5418db3e9800b165486f7b3ea955790cd"
+    },
+    "word_count": 129
+  },
+  "src/shared/ui/radio.tsx": {
+    "size": 1373,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141312610301,
+    "hashes": {
+      "src/shared/ui/radio.tsx": "c264e9c5242c562d3882ece6261be04f630ce1730adc60c4198fd7edc7872959"
+    },
+    "word_count": 126
+  },
+  "src/shared/ui/section.tsx": {
+    "size": 1236,
+    "mtime_ns": 1791303318388611674,
+    "indexed_at_ns": 1796321141313071870,
+    "hashes": {
+      "src/shared/ui/section.tsx": "5e0d1ddd99f4cdca1f07865e1ecea805e093663b4d9da7a023aa99761ce00092"
+    },
+    "word_count": 122
+  },
+  "src/shared/ui/skeleton.tsx": {
+    "size": 267,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141313677864,
+    "hashes": {
+      "src/shared/ui/skeleton.tsx": "a6d6e03939b8cb64e77880e3d7565ff447af558026af9d6db97eb8bd07586ed8"
+    },
+    "word_count": 28
+  },
+  "src/shared/ui/spinner.tsx": {
+    "size": 651,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141314241747,
+    "hashes": {
+      "src/shared/ui/spinner.tsx": "aad7cf3fce46a815d85df44f99c5b85318a5bf0266247fd7409884f6a58e1ff3"
+    },
+    "word_count": 72
+  },
+  "src/shared/ui/stat.tsx": {
+    "size": 595,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141314831279,
+    "hashes": {
+      "src/shared/ui/stat.tsx": "f8fb4349d8653315ffb75b16989dead037e9b40410c27164f1eca28748aef6c1"
+    },
+    "word_count": 59
+  },
+  "src/shared/ui/table.tsx": {
+    "size": 2450,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141315292998,
+    "hashes": {
+      "src/shared/ui/table.tsx": "61e221839bd3c03c66e6e85227fbd8a69fc39d2e1ea6903b50045993e4da3e88"
+    },
+    "word_count": 228
+  },
+  "src/shared/ui/tabs.tsx": {
+    "size": 2151,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141315801751,
+    "hashes": {
+      "src/shared/ui/tabs.tsx": "64b63725f98645942f3671ad26aadfd9dbd5cc4b132f646fd74473e10ad9228e"
+    },
+    "word_count": 202
+  },
+  "src/shared/ui/tag-pill.tsx": {
+    "size": 1214,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141316415041,
+    "hashes": {
+      "src/shared/ui/tag-pill.tsx": "5a9b8f97c7f3bedd7fbfa491d7dbb20dc586db4077ac0746d6eae5d3ef17c377"
+    },
+    "word_count": 126
+  },
+  "src/shared/ui/textarea.tsx": {
+    "size": 828,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141316885529,
+    "hashes": {
+      "src/shared/ui/textarea.tsx": "209aa3b676ad28d07f7233e0746f606c0f0dd8f369b71f5b3010c9308641d2fb"
+    },
+    "word_count": 60
+  },
+  "src/test/msw.ts": {
+    "size": 1911,
+    "mtime_ns": 1793566850003919159,
+    "indexed_at_ns": 1796321141317402303,
+    "hashes": {
+      "src/test/msw.ts": "05dc01dc8321a1e177d9758b64d06e49abe1d33a85aad4a60d3a1bc509fce75f"
+    },
+    "word_count": 249
+  },
+  "src/test/render.tsx": {
+    "size": 1973,
+    "mtime_ns": 1793566850005243467,
+    "indexed_at_ns": 1796321141317987791,
+    "hashes": {
+      "src/test/render.tsx": "a72ec27b26574e92709d09a936cbc572d699ded8e56c9f077d8df3dee980db25"
+    },
+    "word_count": 219
+  },
+  "tsconfig.app.json": {
+    "size": 862,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141318543148,
+    "hashes": {
+      "tsconfig.app.json": "3ef62ad19160ea8e3750fa9458a41a8be36b3976802a03ee3e98695be427abf9"
+    },
+    "word_count": 63
+  },
+  "tsconfig.json": {
+    "size": 295,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141318926436,
+    "hashes": {
+      "tsconfig.json": "8de0c1be40059fbffa26cabfb0bd54f06ce667e53133b19a845ca8623c146542"
+    },
+    "word_count": 29
+  },
+  "tsconfig.node.json": {
+    "size": 653,
+    "mtime_ns": 1776590124060453829,
+    "indexed_at_ns": 1796321141319304856,
+    "hashes": {
+      "tsconfig.node.json": "a249d3747a1f69412c214e08809d6e21c0f26a33f83121330dd07b6694d1f8a0"
+    },
+    "word_count": 48
+  },
+  "vite.config.ts": {
+    "size": 844,
+    "mtime_ns": 1789573210849268404,
+    "indexed_at_ns": 1796321141319860721,
+    "hashes": {
+      "vite.config.ts": "f677708cc6cb674d90dd9fb022af3c432dc39d7b0f0ed2b29f300765e15b221a"
+    },
+    "word_count": 113
+  }
+}

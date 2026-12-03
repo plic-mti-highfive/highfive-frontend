@@ -1,0 +1,477 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "label": "TrendingTag.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "label": "tag",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_label",
+      "label": "label",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_family",
+      "label": "family",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_family_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_family_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_accent",
+      "label": "accent",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_accent_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_accent_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_projectscount",
+      "label": "projectsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_trendingtag_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_id_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_label",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_label",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_label_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_family",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_family",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_family_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_family",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_family_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_accent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_accent",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_accent_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_accent",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_accent_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_tag",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_tag_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_projectscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_projectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_projectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_properties_projectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_projectscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_trendingtag_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_trendingtag_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TrendingTag.json",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ]
+}

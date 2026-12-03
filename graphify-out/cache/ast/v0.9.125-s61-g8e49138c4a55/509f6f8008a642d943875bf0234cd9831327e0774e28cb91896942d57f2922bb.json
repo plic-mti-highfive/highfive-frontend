@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "label": "CursorPagination.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_cursor",
+      "label": "cursor",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_cursor_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_limit",
+      "label": "limit",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_cursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_cursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_cursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_limit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_limit_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_cursorpagination_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CursorPagination.json",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "label": "CurrentUser.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "label": "username",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_displayname",
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_avatar",
+      "label": "avatar",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_avatar_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_avatar_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_bio",
+      "label": "bio",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_bio_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_bio_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "label": "interests",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_createdat",
+      "label": "createdAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_email",
+      "label": "email",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_accountstatus",
+      "label": "accountStatus",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_accountstatus_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_accountstatus_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_platformrole",
+      "label": "platformRole",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_platformrole_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_platformrole_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_lastvisitat",
+      "label": "lastVisitAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L57"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L58"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L61"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L72"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_currentuser_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L73"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_username_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_displayname_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_avatar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_avatar",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_avatar_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_avatar",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_avatar_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_bio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_bio",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_bio_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_bio",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_bio_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_interests",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_interests_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_createdat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_createdat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_email",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_email_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_accountstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_accountstatus",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_accountstatus_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_accountstatus",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_accountstatus_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_platformrole",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_platformrole",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_platformrole_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_platformrole",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_platformrole_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_lastvisitat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_lastvisitat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_lastvisitat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_properties_lastvisitat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_lastvisitat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_currentuser_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_currentuser_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/CurrentUser.json",
+      "source_location": "L73",
+      "weight": 1.0
+    }
+  ]
+}

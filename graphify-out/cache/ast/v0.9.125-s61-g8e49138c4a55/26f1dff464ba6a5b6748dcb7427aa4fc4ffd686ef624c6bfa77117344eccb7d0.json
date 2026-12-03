@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "label": "PasswordResetRequestInput.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties_email",
+      "label": "email",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties_email",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_properties_email",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_email_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_passwordresetrequestinput_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PasswordResetRequestInput.json",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ]
+}

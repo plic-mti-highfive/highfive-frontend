@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "label": "MessageCreateInput.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_body",
+      "label": "body",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_body_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_body_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_attachment",
+      "label": "attachment",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_attachment_oneof",
+      "label": "oneOf",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L62"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L63"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_body",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_body",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_body_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_body",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_body_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_attachment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_properties_attachment",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_attachment_oneof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messagecreateinput_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageCreateInput.json",
+      "source_location": "L63",
+      "weight": 1.0
+    }
+  ]
+}

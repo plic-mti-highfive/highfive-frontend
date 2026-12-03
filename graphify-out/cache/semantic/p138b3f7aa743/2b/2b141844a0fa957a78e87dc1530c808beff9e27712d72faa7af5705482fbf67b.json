@@ -1,0 +1,669 @@
+{
+  "nodes": [
+    {
+      "id": "docs_cahier_de_tests_doc",
+      "label": "Cahier de tests highfive-frontend",
+      "file_type": "document",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_test_types",
+      "label": "Types de tests (unitaire, composant, integration MSW)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_tools",
+      "label": "Outils : Vitest, Testing Library, MSW, zod",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_msw_setup",
+      "label": "Setup MSW de test (src/test/msw.ts, seedDb, loginAs)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_coverage",
+      "label": "Couverture par module (31 % -> 49 %)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_domain",
+      "label": "Tests Domaine (schemas zod)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_api",
+      "label": "Tests Client API apiFetch",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_queries",
+      "label": "Tests hooks TanStack Query",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_auth",
+      "label": "Tests Authentification",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_guards",
+      "label": "Tests gardes de routes",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_projects",
+      "label": "Tests Projets et editeur de personnalisation",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_lab",
+      "label": "Tests Lab : Mur et Etapes",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_admin",
+      "label": "Tests Administration (ProjectMediaDialog)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_notifications",
+      "label": "Tests Notifications",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_search",
+      "label": "Tests Recherche",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_user",
+      "label": "Tests Profil",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_shared",
+      "label": "Tests partages (ImageViewer, accentColor, projectTheme, ProjectCard)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_sec_mocks",
+      "label": "Tests jeu de demo et handlers MSW",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_observations",
+      "label": "Observations (401 non centralise, message inscription)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_not_covered",
+      "label": "Non couvert / a faire",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_status_legend",
+      "label": "Legende de statuts T10",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_cahier_de_tests_task_t10",
+      "label": "Tache T10 (76 tests ajoutes)",
+      "file_type": "concept",
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_test_types",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_tools",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_msw_setup",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_coverage",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_domain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_queries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_guards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_projects",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_lab",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_admin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_notifications",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_search",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_shared",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_sec_mocks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_observations",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_not_covered",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_status_legend",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_doc",
+      "target": "docs_cahier_de_tests_task_t10",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_msw_setup",
+      "target": "docs_v2_conventions_v2_5",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_msw_setup",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_domain",
+      "target": "docs_v2_conventions_v2_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_projects",
+      "target": "docs_v2_customization_scope_editor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_projects",
+      "target": "docs_v2_customization_scope_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_admin",
+      "target": "docs_v2_customization_scope_moderation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_shared",
+      "target": "docs_v2_customization_scope_viewer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_shared",
+      "target": "design_project_theme_ts",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_shared",
+      "target": "docs_v2_customization_scope_theme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_mocks",
+      "target": "docs_v2_api_routes_customization_routes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_mocks",
+      "target": "docs_v2_api_routes_deviations",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_api",
+      "target": "docs_v2_api_routes_doc",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_coverage",
+      "target": "docs_cahier_de_tests_task_t10",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_lab",
+      "target": "product_tableau_blanc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_notifications",
+      "target": "changelog_admin_decision_fix",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_auth",
+      "target": "docs_v2_api_routes_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_queries",
+      "target": "docs_v2_conventions_v2_7",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_sec_guards",
+      "target": "docs_v2_api_routes_auth",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_msw_setup",
+      "target": "docs_cahier_de_tests_tools",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_test_types",
+      "target": "docs_cahier_de_tests_tools",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_de_tests_status_legend",
+      "target": "docs_cahier_de_tests_task_t10",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/CAHIER-DE-TESTS.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,733 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "label": "AdminStats.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_userscount",
+      "label": "usersCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_onlinecount",
+      "label": "onlineCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_activeprojectscount",
+      "label": "activeProjectsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_doneprojectscount",
+      "label": "doneProjectsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_archivedprojectscount",
+      "label": "archivedProjectsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_pendingreportscount",
+      "label": "pendingReportsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_signupslast30days",
+      "label": "signupsLast30Days",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_date",
+      "label": "date",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_count",
+      "label": "count",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L65"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_adminstats_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L66"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_userscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_userscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_userscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_userscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_userscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_onlinecount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_onlinecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_onlinecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_onlinecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_onlinecount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_activeprojectscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_activeprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_activeprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_activeprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_activeprojectscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_doneprojectscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_doneprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_doneprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_doneprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_doneprojectscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_archivedprojectscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_archivedprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_archivedprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_archivedprojectscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_archivedprojectscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_pendingreportscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_pendingreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_pendingreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_pendingreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_pendingreportscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_signupslast30days",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_signupslast30days",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_signupslast30days",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_date",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_date",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_date",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_date",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_date_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_count",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_count",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_count",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_properties_count",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_count_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_signupslast30days_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_adminstats_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_adminstats_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/AdminStats.json",
+      "source_location": "L66",
+      "weight": 1.0
+    }
+  ]
+}

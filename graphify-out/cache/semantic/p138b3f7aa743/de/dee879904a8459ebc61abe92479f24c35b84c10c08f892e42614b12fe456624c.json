@@ -1,0 +1,427 @@
+{
+  "nodes": [
+    {
+      "id": "docs_v2_conventions_doc",
+      "label": "Conventions de refonte v2",
+      "file_type": "document",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_1",
+      "label": "V2-1 Design system conserve",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_2",
+      "label": "V2-2 Zero valeur visuelle en dur",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_3",
+      "label": "V2-3 Primitives maison",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_4",
+      "label": "V2-4 Contrat de donnees unique zod",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_5",
+      "label": "V2-5 Une seule implementation d'API (MSW)",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_6",
+      "label": "V2-6 Handlers MSW = spec backend",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_7",
+      "label": "V2-7 TanStack Query pour tout fetch",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_8",
+      "label": "V2-8 Vocabulaire du glossaire",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_9",
+      "label": "V2-9 Routes FR",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_10",
+      "label": "V2-10 Mur remplace Canvas + Moodboard",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_v2_11",
+      "label": "V2-11 ApiError unique et etats d'ecran",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_check_tokens_script",
+      "label": "scripts/check-tokens.mjs garde-fou",
+      "file_type": "code",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_target_tree",
+      "label": "Arborescence cible src/",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_conventions_acceptance",
+      "label": "Criteres d'acceptation globaux",
+      "file_type": "concept",
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_acceptance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_target_tree",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_check_tokens_script",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_1",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_3",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_5",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_7",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_8",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_9",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_10",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_doc",
+      "target": "docs_v2_conventions_v2_11",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_1",
+      "target": "design_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_2",
+      "target": "docs_v2_conventions_check_tokens_script",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_2",
+      "target": "readme_check_tokens",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_5",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_4",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_10",
+      "target": "product_tableau_blanc",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_11",
+      "target": "docs_v2_conventions_v2_7",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_9",
+      "target": "docs_v2_api_routes_doc",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_8",
+      "target": "product_glossary",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_conventions_v2_6",
+      "target": "readme_rule_msw_spec",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/v2/CONVENTIONS.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "mock_as_backend_spec_chain",
+      "label": "MSW comme spec backend (V2-5, V2-6, API-ROUTES, SPEC)",
+      "nodes": [
+        "docs_v2_conventions_v2_5",
+        "docs_v2_conventions_v2_6",
+        "docs_v2_api_routes_doc",
+        "docs_v2_backend_spec_doc"
+      ],
+      "relation": "implement",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/v2/CONVENTIONS.md"
+    }
+  ]
+}
