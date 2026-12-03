@@ -1,0 +1,301 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "label": "MessageUpload.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filename",
+      "label": "fileName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_filename_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filesize",
+      "label": "fileSize",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_mimetype",
+      "label": "mimeType",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_mimetype_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_messageupload_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filename",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filename",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_filename_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filesize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filesize",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filesize",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_filesize",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_filesize_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_mimetype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_properties_mimetype",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_mimetype_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_messageupload_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_messageupload_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/MessageUpload.json",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ]
+}

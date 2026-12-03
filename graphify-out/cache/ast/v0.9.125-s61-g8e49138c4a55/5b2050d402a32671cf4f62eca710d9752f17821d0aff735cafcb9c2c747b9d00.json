@@ -1,0 +1,1482 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "label": "ConversationSummary.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participantids",
+      "label": "participantIds",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_minitems",
+      "label": "minItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectid",
+      "label": "projectId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_adminid",
+      "label": "adminId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_createdat",
+      "label": "createdAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participants",
+      "label": "participants",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "label": "username",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L57"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_displayname",
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L59"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L60"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L61"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L62"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_avatar",
+      "label": "avatar",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L64"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_avatar_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L65"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_avatar_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L66"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L69"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L70"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "label": "projectSlug",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L73"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L74"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L75"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L76"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L77"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projecttitle",
+      "label": "projectTitle",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projecttitle_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L80"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "label": "lastMessage",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L84"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_body",
+      "label": "body",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L85"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_body_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_authorid",
+      "label": "authorId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L89"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L90"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L91"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_sentat",
+      "label": "sentAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L94"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L95"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L96"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_deleted",
+      "label": "deleted",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L98"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_deleted_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L99"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_deleted_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L100"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_attachmentkind",
+      "label": "attachmentKind",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L102"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_attachmentkind_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L103"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_attachmentkind_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L104"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L107"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L108"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_unreadcount",
+      "label": "unreadCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L110"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L111"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L112"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L113"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_ismessagerequest",
+      "label": "isMessageRequest",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L115"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_ismessagerequest_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L116"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_ismessagerequest_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L117"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L120"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L129"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L130"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_type",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_type",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_type_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participantids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participantids",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_minitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participantids",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participantids",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participantids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_adminid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_adminid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_adminid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_adminid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_adminid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_createdat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_createdat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participants",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participants",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_participants",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_username",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_username_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_displayname",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_displayname_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_avatar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_avatar",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_avatar_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_avatar",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_avatar_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_participants_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projectslug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projectslug_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projecttitle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_projecttitle",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_projecttitle_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_body",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_body",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_body_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_authorid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_authorid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_sentat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_sentat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_deleted",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_deleted",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_deleted_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_deleted",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_deleted_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_attachmentkind",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_attachmentkind",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_attachmentkind_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_attachmentkind",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_attachmentkind_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_lastmessage",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_lastmessage_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_unreadcount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_unreadcount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_unreadcount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_unreadcount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_unreadcount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_ismessagerequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_ismessagerequest",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_ismessagerequest_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_properties_ismessagerequest",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_ismessagerequest_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_conversationsummary_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/ConversationSummary.json",
+      "source_location": "L130",
+      "weight": 1.0
+    }
+  ]
+}

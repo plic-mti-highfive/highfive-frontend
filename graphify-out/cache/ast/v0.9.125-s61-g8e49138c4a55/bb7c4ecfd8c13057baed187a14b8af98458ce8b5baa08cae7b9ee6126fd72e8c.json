@@ -1,0 +1,1800 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "label": "DiscoverSection.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "label": "slug",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tagline",
+      "label": "tagline",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "label": "tags",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_minitems",
+      "label": "minItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "label": "needs",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L74"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L75"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_visibility",
+      "label": "visibility",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L78"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_visibility_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_visibility_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L80"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_participation",
+      "label": "participation",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_participation_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_participation_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L84"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_state",
+      "label": "state",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_state_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L87"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_state_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_highfivecount",
+      "label": "highfiveCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L90"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L91"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L92"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_memberscount",
+      "label": "membersCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L95"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L96"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L97"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L98"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "label": "teamPreview",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L100"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L101"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_maxitems",
+      "label": "maxItems",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L102"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L103"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L104"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "label": "owner",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L132"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L133"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L134"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_username",
+      "label": "username",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L140"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_displayname",
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L146"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_avatar",
+      "label": "avatar",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L151"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L156"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L157"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_accent",
+      "label": "accent",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L159"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_accent_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L160"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_accent_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L161"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "label": "banner",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L163"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L164"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L165"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_url",
+      "label": "url",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L171"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_alt",
+      "label": "alt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L175"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_focal",
+      "label": "focal",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L180"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L198"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L199"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_seeall",
+      "label": "seeAll",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L220"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L221"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L222"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_q",
+      "label": "q",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L223"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_q_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L224"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_q_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L225"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_types",
+      "label": "types",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L227"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L228"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L229"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L231"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_sort",
+      "label": "sort",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L240"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_sort_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L241"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_sort_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L242"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_cursor",
+      "label": "cursor",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L244"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_cursor_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L245"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_limit",
+      "label": "limit",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L247"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L248"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L249"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L250"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L253"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L256"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L257"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_discoversection_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L258"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_slug",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_slug_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_title_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tagline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tagline",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tagline_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_minitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_needs",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_needs_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_visibility",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_visibility",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_visibility_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_visibility",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_visibility_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_participation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_participation",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_participation_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_participation",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_participation_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_state",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_state",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_state_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_state",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_state_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_highfivecount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_highfivecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_highfivecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_highfivecount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_highfivecount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_memberscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_memberscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_memberscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_memberscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_memberscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_maxitems",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_teampreview",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_teampreview_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_username",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_avatar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_owner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_owner_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_accent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_accent",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_accent_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_accent",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_accent_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L164",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L166",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_alt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L175",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_focal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L180",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_banner",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_banner_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_seeall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L220",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_seeall",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L221",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_seeall",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L222",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_q",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_q",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_q_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_q",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_q_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_types",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_types",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_types_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L234",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L235",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L236",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_tags_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L237",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_sort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L240",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_sort",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_sort_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L241",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_sort",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_sort_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_cursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_cursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_cursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L245",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_limit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L247",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L248",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_limit",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_limit_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L250",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_properties_seeall",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_seeall_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L256",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L257",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_discoversection_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_discoversection_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/DiscoverSection.json",
+      "source_location": "L258",
+      "weight": 1.0
+    }
+  ]
+}

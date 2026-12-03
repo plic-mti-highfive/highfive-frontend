@@ -1,0 +1,1151 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "label": "PaginatedReportSummary.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporterid",
+      "label": "reporterId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targettype",
+      "label": "targetType",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targettype_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targettype_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targetid",
+      "label": "targetId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reason",
+      "label": "reason",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reason_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reason_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_detail",
+      "label": "detail",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_detail_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_detail_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_status",
+      "label": "status",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_status_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_status_enum",
+      "label": "enum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_handledby",
+      "label": "handledBy",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_createdat",
+      "label": "createdAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "label": "reporter",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L58"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L59"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L60"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_username",
+      "label": "username",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L66"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_displayname",
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L72"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_avatar",
+      "label": "avatar",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L77"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_target",
+      "label": "target",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L85"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L87"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_author",
+      "label": "author",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_excerpt",
+      "label": "excerpt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L115"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_projecttitle",
+      "label": "projectTitle",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L119"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_projectslug",
+      "label": "projectSlug",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L122"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L129"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_similarreportscount",
+      "label": "similarReportsCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L131"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L132"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_exclusiveminimum",
+      "label": "exclusiveMinimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L133"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L134"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L137"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L148"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_nextcursor",
+      "label": "nextCursor",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L151"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_nextcursor_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L152"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_total",
+      "label": "total",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L154"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L155"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L156"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L157"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L160"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L161"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L162"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporterid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporterid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporterid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporterid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporterid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targettype",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targettype",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targettype_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targettype",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targettype_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targetid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_targetid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_targetid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reason",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reason",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reason_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reason",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reason_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_detail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_detail",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_detail_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_detail",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_detail_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_status",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_status",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_status_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_status",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_status_enum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_handledby",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_handledby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_handledby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_handledby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_handledby_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_createdat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_createdat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_createdat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_username",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_avatar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_reporter",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_reporter_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_target",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_target",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_target",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_author",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_excerpt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_projecttitle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_projectslug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_target",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_target_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_similarreportscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_similarreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_similarreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_exclusiveminimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_similarreportscount",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_similarreportscount_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_nextcursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_nextcursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_nextcursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_total",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_total_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L157",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L161",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_paginatedreportsummary_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/PaginatedReportSummary.json",
+      "source_location": "L162",
+      "weight": 1.0
+    }
+  ]
+}

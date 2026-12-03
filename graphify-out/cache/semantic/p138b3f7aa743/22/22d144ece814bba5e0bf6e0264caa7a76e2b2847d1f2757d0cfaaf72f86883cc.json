@@ -1,0 +1,641 @@
+{
+  "nodes": [
+    {
+      "id": "docs_v2_api_routes_doc",
+      "label": "API-ROUTES contrat v2",
+      "file_type": "document",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_auth",
+      "label": "Routes Auth",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_users",
+      "label": "Routes Personnes",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_projects",
+      "label": "Routes Projets",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_customization_routes",
+      "label": "Routes de personnalisation",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_highfive",
+      "label": "Routes Highfive",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_memberships",
+      "label": "Routes Equipe, demandes, invitations",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_announcements",
+      "label": "Routes Annonces",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_comments",
+      "label": "Routes Commentaires",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_reports",
+      "label": "Routes Signalements",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_tasks",
+      "label": "Routes Taches et colonnes",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_wall",
+      "label": "Routes Tableau blanc",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_files",
+      "label": "Routes Fichiers",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_messaging",
+      "label": "Routes Messagerie",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_notifications",
+      "label": "Routes Notifications",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_search",
+      "label": "Routes Recherche et fil",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_admin",
+      "label": "Routes Administration",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_discover_sections",
+      "label": "Sections /feed/discover (for_you, starting, ...)",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_tag_filter_bar",
+      "label": "TagFilterBar sous-barre de tags",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_deviations",
+      "label": "Ecarts vs modele de domaine (doc 04)",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_auth_roles_legend",
+      "label": "Legende auth/role",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_demo_account",
+      "label": "Compte de demonstration alex.rivera",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_moderation_ui_note",
+      "label": "Note UI moderation (DELETE admin/projects orphelin)",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_api_routes_wall_ai_suggest",
+      "label": "Suggestion de taches IA du Mur",
+      "file_type": "concept",
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_backend_spec_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_users",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_projects",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_highfive",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_memberships",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_announcements",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_comments",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_reports",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_tasks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_wall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_files",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_messaging",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_notifications",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_search",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_admin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_discover_sections",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_tag_filter_bar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_deviations",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_auth_roles_legend",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_demo_account",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "docs_v2_api_routes_moderation_ui_note",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_projects",
+      "target": "docs_v2_api_routes_customization_routes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_search",
+      "target": "docs_v2_api_routes_discover_sections",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_search",
+      "target": "docs_v2_api_routes_tag_filter_bar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_discover_sections",
+      "target": "docs_v2_backend_spec_discover_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_customization_routes",
+      "target": "docs_v2_customization_scope_api_routes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_customization_routes",
+      "target": "docs_v2_backend_spec_customization_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_deviations",
+      "target": "docs_v2_customization_scope_data_contract",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_admin",
+      "target": "docs_v2_api_routes_moderation_ui_note",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_wall",
+      "target": "docs_v2_api_routes_wall_ai_suggest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_auth_roles_legend",
+      "target": "product_roles",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_doc",
+      "target": "readme_rule_msw_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_demo_account",
+      "target": "readme_quickstart",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_messaging",
+      "target": "changelog_messaging_contract",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_notifications",
+      "target": "changelog_admin_decision_fix",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_api_routes_deviations",
+      "target": "docs_v2_api_routes_discover_sections",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/API-ROUTES.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

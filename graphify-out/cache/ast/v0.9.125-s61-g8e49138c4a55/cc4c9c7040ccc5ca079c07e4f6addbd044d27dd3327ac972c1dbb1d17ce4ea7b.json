@@ -1,0 +1,669 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "label": "Message.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_id_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_id_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_id_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_conversationid",
+      "label": "conversationId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_authorid",
+      "label": "authorId",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_authorid_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_authorid_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_authorid_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_body",
+      "label": "body",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_body_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_body_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_attachment",
+      "label": "attachment",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_attachment_oneof",
+      "label": "oneOf",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_readby",
+      "label": "readBy",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L76"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_readby_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L77"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_readby_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L78"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_readby_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L80"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_items_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L81"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_items_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_sentat",
+      "label": "sentAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L85"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_sentat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_sentat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L87"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_sentat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_editedat",
+      "label": "editedAt",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L90"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_editedat_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L91"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_editedat_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L92"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_editedat_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_properties_deleted",
+      "label": "deleted",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L95"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_deleted_default",
+      "label": "default",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L96"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_deleted_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L97"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L100"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L109"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_message_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L110"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_id_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_id_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_id",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_id_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_conversationid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_conversationid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_conversationid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_conversationid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_conversationid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_authorid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_authorid_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_authorid_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_authorid",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_authorid_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_body",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_body",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_body_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_body",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_body_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_attachment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_attachment",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_attachment_oneof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_readby",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_readby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_readby_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_readby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_readby_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_readby",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_readby_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_readby_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_readby_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_items_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_readby_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_items_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_sentat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_sentat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_sentat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_sentat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_sentat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_editedat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_editedat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_editedat_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_editedat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_editedat_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_editedat",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_editedat_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_properties_deleted",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_deleted",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_deleted_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_properties_deleted",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_deleted_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_message_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_message_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/Message.json",
+      "source_location": "L110",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "nodes": [
+    {
+      "id": "docs_v2_customization_scope_doc",
+      "label": "Personnalisation de la fiche projet scope v1",
+      "file_type": "document",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_can_customize",
+      "label": "Capacite canCustomize (porteur seul)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_banner",
+      "label": "Banniere avec point focal",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_theme",
+      "label": "Palette de quatre couleurs + presets",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_sections",
+      "label": "Sections de l'Apercu ordonnables",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_gallery",
+      "label": "Galerie 8 images max",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_viewer",
+      "label": "Visionneuse : zoom 100-500 % et plein ecran",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_editor",
+      "label": "Editeur /projets/:slug/modifier avec apercu live",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_reorder",
+      "label": "Reordonnancement boutons + dnd-kit (WCAG 2.5.7)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_moderation",
+      "label": "Moderation admin des medias",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_compression",
+      "label": "Compression WebP cote client",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_alt_required",
+      "label": "Texte alternatif obligatoire",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_data_contract",
+      "label": "Contrat de donnees additif (Project.customization)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_api_routes",
+      "label": "Trois routes d'API de personnalisation",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_unsaved_guard",
+      "label": "Garde changements non sauvegardes (sans useBlocker)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_banner_on_cards",
+      "label": "Banniere sur les cartes card et hero",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_backend_notes",
+      "label": "Points signales au backend (R-V3, quotas, journal)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_out_of_scope",
+      "label": "Hors scope v1",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_contrast_derivation",
+      "label": "Derivation et correction du contraste (OKLCH)",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_customization_scope_theme_wrapper",
+      "label": "Wrapper data-project-theme recable les tokens",
+      "file_type": "concept",
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_can_customize",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_banner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_theme",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_sections",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_gallery",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_viewer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_editor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_moderation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_compression",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_data_contract",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_api_routes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_unsaved_guard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_banner_on_cards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_backend_notes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_out_of_scope",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_alt_required",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_contrast_derivation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_theme_wrapper",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "docs_v2_customization_scope_reorder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_editor",
+      "target": "docs_v2_customization_scope_reorder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_editor",
+      "target": "docs_v2_customization_scope_unsaved_guard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_editor",
+      "target": "docs_v2_customization_scope_compression",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_theme",
+      "target": "docs_v2_customization_scope_contrast_derivation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_theme",
+      "target": "docs_v2_customization_scope_theme_wrapper",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_theme_wrapper",
+      "target": "design_project_theme_exception",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_banner",
+      "target": "docs_v2_customization_scope_viewer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_gallery",
+      "target": "docs_v2_customization_scope_viewer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_banner",
+      "target": "docs_v2_customization_scope_banner_on_cards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_data_contract",
+      "target": "docs_v2_conventions_v2_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_api_routes",
+      "target": "docs_v2_api_routes_customization_routes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_moderation",
+      "target": "docs_v2_api_routes_admin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_alt_required",
+      "target": "docs_v2_customization_scope_banner",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_alt_required",
+      "target": "docs_v2_customization_scope_gallery",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_backend_notes",
+      "target": "docs_v2_backend_spec_customization_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_can_customize",
+      "target": "product_roles",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_customization_scope_doc",
+      "target": "product_dont_invent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/customization-scope.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "project_customization_feature",
+      "label": "Personnalisation de la fiche projet (scope, contrat, routes, editeur)",
+      "nodes": [
+        "docs_v2_customization_scope_doc",
+        "docs_v2_customization_scope_data_contract",
+        "docs_v2_customization_scope_api_routes",
+        "docs_v2_customization_scope_editor",
+        "docs_v2_customization_scope_moderation"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/v2/customization-scope.md"
+    }
+  ]
+}

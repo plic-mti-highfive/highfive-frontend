@@ -1,0 +1,793 @@
+{
+  "nodes": [
+    {
+      "id": "docs_v2_backend_spec_doc",
+      "label": "SPEC backend HighFive! v2",
+      "file_type": "document",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_conventions",
+      "label": "Conventions (prefixe /api, JSON, dates ISO, uuid)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_auth",
+      "label": "Authentification Bearer, sessions, hash mot de passe",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_error_format",
+      "label": "Format d'erreur ApiErrorBody",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_pagination",
+      "label": "Pagination par curseur opaque Paginated<T>",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_idempotence",
+      "label": "Idempotence des highfives",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_zod_validation",
+      "label": "Validation par schemas zod partages (package contracts)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_persistence_model",
+      "label": "Modele de persistance PostgreSQL propose",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_derived_fields",
+      "label": "Champs derives calcules serveur (R-X2)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_deferred_deletion",
+      "label": "Suppression differee R-X3",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_customization_rules",
+      "label": "Regles serveur de personnalisation de la fiche",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_project_rules",
+      "label": "Regles Projets (R-PR1, transition, transfert R-M2)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_membership_rules",
+      "label": "Regles Equipe/demandes/invitations (R-M, R-D, R-I)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_messaging_rules",
+      "label": "Regles Messagerie R-MSG1..R-MSG9",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_notification_rules",
+      "label": "Regles Notifications R-N1..R-N4",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_discover_rules",
+      "label": "Regles /feed/discover et recherche",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_admin_rules",
+      "label": "Regles Administration R-S2, R-S4, R-RP2",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_realtime",
+      "label": "Temps reel hors perimetre (Yjs/Hocuspocus)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_ai_boundary",
+      "label": "Frontiere api -> ai (U1-U4, R-IA)",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_open_decisions",
+      "label": "Ecarts connus et decisions ouvertes",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_source_precedence",
+      "label": "Ordre de precedence des sources",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_tasks_rules",
+      "label": "Regles Taches/colonnes R-K1..R-K7",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_files_rules",
+      "label": "Regles Fichiers R-F1..R-F4",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_wall_rules",
+      "label": "Regles Tableau blanc R-W1..R-W3",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_comment_rules",
+      "label": "Regles Commentaires R-C1..R-C4, R-V8",
+      "file_type": "concept",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_v2_backend_spec_openapi",
+      "label": "openapi.yaml et schemas/*.json generes",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_source_precedence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_conventions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_error_format",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_pagination",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_idempotence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_zod_validation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_persistence_model",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_derived_fields",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_deferred_deletion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_customization_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_project_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_membership_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_messaging_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_notification_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_discover_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_admin_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_realtime",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_ai_boundary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_open_decisions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_tasks_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_files_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_wall_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_comment_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_doc",
+      "target": "docs_v2_backend_spec_openapi",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_zod_validation",
+      "target": "docs_v2_conventions_v2_4",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_zod_validation",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_openapi",
+      "target": "readme_doc",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_realtime",
+      "target": "product_tableau_blanc",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_customization_rules",
+      "target": "docs_v2_customization_scope_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_project_rules",
+      "target": "docs_v2_backend_spec_customization_rules",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_derived_fields",
+      "target": "docs_v2_backend_spec_persistence_model",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_deferred_deletion",
+      "target": "docs_v2_backend_spec_persistence_model",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_messaging_rules",
+      "target": "docs_v2_api_routes_messaging",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_notification_rules",
+      "target": "docs_v2_api_routes_notifications",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_discover_rules",
+      "target": "docs_v2_api_routes_discover_sections",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_admin_rules",
+      "target": "docs_v2_api_routes_admin",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_open_decisions",
+      "target": "docs_v2_backend_spec_project_rules",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_open_decisions",
+      "target": "docs_v2_backend_spec_deferred_deletion",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_membership_rules",
+      "target": "docs_v2_api_routes_memberships",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_error_format",
+      "target": "docs_v2_conventions_v2_11",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_auth",
+      "target": "docs_v2_api_routes_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_pagination",
+      "target": "docs_v2_api_routes_search",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_tasks_rules",
+      "target": "docs_v2_api_routes_tasks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_files_rules",
+      "target": "docs_v2_api_routes_files",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_wall_rules",
+      "target": "docs_v2_api_routes_wall",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_comment_rules",
+      "target": "docs_v2_api_routes_comments",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_ai_boundary",
+      "target": "docs_v2_api_routes_wall_ai_suggest",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_source_precedence",
+      "target": "docs_v2_conventions_v2_6",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_v2_backend_spec_openapi",
+      "target": "docs_v2_api_routes_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/v2/backend/SPEC.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

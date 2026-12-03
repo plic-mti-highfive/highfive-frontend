@@ -1,0 +1,1108 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "label": "SearchResults.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "label": "projects",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_id",
+      "label": "id",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_slug",
+      "label": "slug",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tagline",
+      "label": "tagline",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "label": "tags",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_needs",
+      "label": "needs",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_visibility",
+      "label": "visibility",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L71"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_participation",
+      "label": "participation",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L75"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_state",
+      "label": "state",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_highfivecount",
+      "label": "highfiveCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_memberscount",
+      "label": "membersCount",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_teampreview",
+      "label": "teamPreview",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_owner",
+      "label": "owner",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L125"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_accent",
+      "label": "accent",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L152"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_banner",
+      "label": "banner",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L156"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L195"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L210"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "label": "nextCursor",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L213"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_nextcursor_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L214"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "label": "total",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L216"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L217"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_minimum",
+      "label": "minimum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L218"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_maximum",
+      "label": "maximum",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L219"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L222"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L223"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "label": "users",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L225"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L226"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L227"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_username",
+      "label": "username",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L238"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_displayname",
+      "label": "displayName",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L244"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_avatar",
+      "label": "avatar",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L249"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L267"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L268"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L271"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L272"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_label",
+      "label": "label",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L283"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_family",
+      "label": "family",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L288"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_required",
+      "label": "required",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L310"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L311"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L314"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_searchresults_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L315"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_slug",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tagline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_needs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_visibility",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_participation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_state",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_highfivecount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_memberscount",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_teampreview",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_owner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_accent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_banner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L213",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_nextcursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L216",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L217",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L219",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L222",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_projects",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_projects_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L226",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L227",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L230",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L232",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_username",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_avatar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L255",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L258",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_nextcursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L259",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L262",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L263",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L264",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L267",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_users",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_users_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L268",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L270",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L271",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L272",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L273",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L274",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L275",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L276",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_id",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L278",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_label",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_family",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_accent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L297",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_items_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L298",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L301",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_nextcursor",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_nextcursor_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L302",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L304",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L305",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_minimum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L306",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_total",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_total_maximum",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L307",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_required",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L310",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_properties_tags",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_tags_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L311",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L314",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_searchresults_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_searchresults_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/SearchResults.json",
+      "source_location": "L315",
+      "weight": 1.0
+    }
+  ]
+}

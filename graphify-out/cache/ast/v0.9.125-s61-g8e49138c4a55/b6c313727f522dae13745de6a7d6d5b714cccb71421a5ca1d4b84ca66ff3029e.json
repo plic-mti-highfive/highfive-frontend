@@ -1,0 +1,333 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "label": "TaskUpdateInput.json",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_schema",
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "label": "properties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_minlength",
+      "label": "minLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_details",
+      "label": "details",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_details_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_details_maxlength",
+      "label": "maxLength",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_assigneeids",
+      "label": "assigneeIds",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_items",
+      "label": "items",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_format",
+      "label": "format",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_pattern",
+      "label": "pattern",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_duedate",
+      "label": "dueDate",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_duedate_anyof",
+      "label": "anyOf",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_additionalproperties",
+      "label": "additionalProperties",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title",
+      "label": "title",
+      "file_type": "code",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L36"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_minlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_title",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_details",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_details",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_details_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_details",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_details_maxlength",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_assigneeids",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_assigneeids",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_assigneeids",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_items",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_format",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_assigneeids_items",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_items_pattern",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_duedate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_properties_duedate",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_duedate_anyof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_additionalproperties",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_json",
+      "target": "$graphify-root$_docs_v2_backend_schemas_taskupdateinput_title",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/v2/backend/schemas/TaskUpdateInput.json",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ]
+}
