@@ -23,10 +23,13 @@ export function CustomizePreview({
   project,
   members,
   draft,
+  show = "both",
 }: {
   project: Project;
   members: TeamMember[];
   draft: ProjectCustomization;
+  /** `both` : carte puis fiche, titrées. `carte` / `fiche` : une seule, sans titre (l'éditeur les alterne). */
+  show?: "both" | "carte" | "fiche";
 }) {
   const previewProject = useMemo(
     () => ({ ...project, customization: draft }),
@@ -40,40 +43,43 @@ export function CustomizePreview({
 
   return (
     <div inert className="flex flex-col gap-10 bg-background">
-      {cardPreview && (
-        <Section title="Carte du projet">
+      {cardPreview && show !== "fiche" && (
+        <Section title={show === "both" ? "Carte du projet" : undefined}>
           <div className="max-w-md">
             <ProjectCard project={cardPreview} />
           </div>
         </Section>
       )}
-      <Section title="Fiche du projet">
-        {/* Le theme couvre la fiche seule : la carte garde le theme du site,
+      {show !== "carte" && (
+        <Section title={show === "both" ? "Fiche du projet" : undefined}>
+          {/* Le theme couvre la fiche seule : la carte garde le theme du site,
             comme dans les listes. */}
-        <div
-          {...projectThemeAttributes(draft.theme)}
-          className={cn(
-            "flex flex-col gap-6",
-            draft.theme && "rounded-xl p-4 sm:p-6",
-          )}
-        >
-          <ProjectFicheHeader
-            project={previewProject}
-            owner={owner}
-            isAuthenticated
-            isMember
-            canEdit={false}
-            highfiveGiven={false}
-          />
-          <ProjectOverview
-            project={previewProject}
-            members={members}
-            canComment={false}
-            canModerateComments={false}
-            preview
-          />
-        </div>
-      </Section>
+          <div
+            {...projectThemeAttributes(draft.theme)}
+            className={cn(
+              "flex flex-col gap-6",
+              draft.theme && "rounded-xl p-4 sm:p-6",
+            )}
+          >
+            <ProjectFicheHeader
+              project={previewProject}
+              owner={owner}
+              isAuthenticated
+              isMember
+              canEdit={false}
+              highfiveGiven={false}
+            >
+              <ProjectOverview
+                project={previewProject}
+                members={members}
+                canComment={false}
+                canModerateComments={false}
+                preview
+              />
+            </ProjectFicheHeader>
+          </div>
+        </Section>
+      )}
     </div>
   );
 }

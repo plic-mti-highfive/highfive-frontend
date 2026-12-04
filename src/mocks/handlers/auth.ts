@@ -19,7 +19,9 @@ function stripPassword(user: DbUser) {
 
 function issueSession(user: DbUser) {
   const db = getDb();
-  const token = nextId();
+  // Aleatoire et non sequentiel : les sessions survivent a un rechargement
+  // (voir ../sessions.ts) alors que le compteur de nextId repart de zero.
+  const token = crypto.randomUUID();
   db.sessions.set(token, user.id);
   return sessionSchema.parse({ user: stripPassword(user), token });
 }

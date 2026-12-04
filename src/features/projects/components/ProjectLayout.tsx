@@ -11,6 +11,7 @@ import { cn } from "@shared/lib/cn";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { getMembershipRole, getProjectCapabilities } from "../lib/capabilities";
 import { projectThemeAttributes } from "@shared/lib/projectTheme";
+import { useShellProjectTheme } from "@shared/contexts/ShellThemeContext";
 import { ProjectFicheHeader } from "./ProjectFicheHeader";
 
 export interface ProjectOutletContext {
@@ -56,10 +57,11 @@ export function ProjectLayout() {
   const highfiversQuery = useProjectHighfivers(slug);
 
   useDocumentTitle(projectQuery.data?.title);
+  useShellProjectTheme(projectQuery.data?.customization?.theme);
 
   if (projectQuery.isLoading || membersQuery.isLoading) {
     return (
-      <div className="mx-auto max-w-content px-6 py-10">
+      <div className="mx-auto max-w-content px-8 py-10">
         <ProjectDetailSkeleton />
       </div>
     );
@@ -124,10 +126,12 @@ export function ProjectLayout() {
   const themed = theme !== undefined;
   // `border-[var(--accent-base)]` n'est valide que sous un theme : on ne le
   // passe qu'avec un theme, sinon l'onglet garde `border-foreground`.
-  const accentTabClass = themed
-    ? ({ isActive }: { isActive: boolean }) =>
-        isActive ? "border-[var(--accent-base)]" : undefined
-    : undefined;
+  // Onglets a 18 px, comme ceux de l'accueil.
+  const tabClass = ({ isActive }: { isActive: boolean }) =>
+    cn(
+      "text-heading-md font-semibold",
+      themed && isActive && "border-[var(--accent-base)]",
+    );
 
   return (
     <div
@@ -135,20 +139,7 @@ export function ProjectLayout() {
       // Le fond du thème descend derrière la barre d'onglets mobile.
       className={cn(themed && "max-sm:-mb-14 max-sm:pb-14")}
     >
-      <div className="mx-auto flex max-w-content flex-col gap-6 px-6 py-10">
-        {project.state === "done" && (
-          <div className="rounded-lg bg-info-bg px-4 py-3 text-body-sm text-info-fg">
-            Ce projet est terminé. Le Lab est en lecture seule, les commentaires
-            restent ouverts.
-          </div>
-        )}
-        {project.state === "archived" && (
-          <div className="rounded-lg bg-muted px-4 py-3 text-body-sm text-muted-foreground">
-            <Lock size={14} className="mr-1.5 inline align-text-bottom" />
-            Ce projet est archivé.
-          </div>
-        )}
-
+      <div className="mx-auto max-w-content px-8 pt-10">
         <ProjectFicheHeader
           project={project}
           owner={owner}
@@ -156,35 +147,48 @@ export function ProjectLayout() {
           isMember={capabilities.isMember}
           canEdit={capabilities.canEdit}
           highfiveGiven={highfiveGiven}
-        />
+        >
+          {project.state === "done" && (
+            <div className="rounded-lg bg-info-bg px-4 py-3 text-body-sm text-info-fg">
+              Ce projet est terminé. Le Lab est en lecture seule, les
+              commentaires restent ouverts.
+            </div>
+          )}
+          {project.state === "archived" && (
+            <div className="rounded-lg bg-muted px-4 py-3 text-body-sm text-muted-foreground">
+              <Lock size={14} className="mr-1.5 inline align-text-bottom" />
+              Ce projet est archivé.
+            </div>
+          )}
 
-        <nav className="border-b border-border" aria-label="Sections du projet">
-          <div className="flex gap-1">
-            <TabLink to={`/projets/${slug}`} end className={accentTabClass}>
-              Aperçu
-            </TabLink>
-            <TabLink
-              to={`/projets/${slug}/annonces`}
-              className={accentTabClass}
-            >
-              Annonces
-            </TabLink>
-            <TabLink to={`/projets/${slug}/equipe`} className={accentTabClass}>
-              <span className="flex items-center gap-2">
-                Équipe
-                <span className="rounded-full bg-muted px-2 py-0.5 text-xs font-normal text-muted-foreground">
-                  {members.length}
+          <nav
+            className="border-b border-border"
+            aria-label="Sections du projet"
+          >
+            <div className="flex gap-7">
+              <TabLink to={`/projets/${slug}`} end className={tabClass}>
+                Aperçu
+              </TabLink>
+              <TabLink to={`/projets/${slug}/annonces`} className={tabClass}>
+                Annonces
+              </TabLink>
+              <TabLink to={`/projets/${slug}/equipe`} className={tabClass}>
+                <span className="flex items-center gap-1.5">
+                  Équipe
+                  <span className="text-body-md font-normal text-muted-foreground">
+                    {members.length}
+                  </span>
                 </span>
-              </span>
-            </TabLink>
-          </div>
-        </nav>
+              </TabLink>
+            </div>
+          </nav>
 
-        <Outlet
-          context={
-            { project, members, capabilities } satisfies ProjectOutletContext
-          }
-        />
+          <Outlet
+            context={
+              { project, members, capabilities } satisfies ProjectOutletContext
+            }
+          />
+        </ProjectFicheHeader>
       </div>
     </div>
   );

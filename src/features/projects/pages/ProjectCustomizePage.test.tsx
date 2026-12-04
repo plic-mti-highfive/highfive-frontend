@@ -169,7 +169,9 @@ describe("ProjectCustomizePage", () => {
 
   it("affiche l'editeur au porteur, avec l'apercu et aucune modification", () => {
     renderPage();
-    expect(screen.getByText("Modifier la fiche")).toBeTruthy();
+    expect(
+      screen.getByRole("link", { name: /Modifier la fiche/ }),
+    ).toBeTruthy();
     expect(screen.getAllByRole("tab").map((tab) => tab.textContent)).toEqual([
       "Édition",
       "Aperçu",

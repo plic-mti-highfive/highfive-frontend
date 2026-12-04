@@ -1,0 +1,273 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_claude_md",
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_claude_highfive_frontend",
+      "label": "HighFive! \u2014 frontend",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_claude_carte_du_code",
+      "label": "Carte du code",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "label": "R\u00e8gles non n\u00e9gociables",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_claude_v\u00e9rification",
+      "label": "V\u00e9rification",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_claude_\u00e9conomie_de_tokens",
+      "label": "\u00c9conomie de tokens",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_claude_git",
+      "label": "Git",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_claude_graphify",
+      "label": "graphify",
+      "file_type": "document",
+      "node_kind": "heading",
+      "source_file": "CLAUDE.md",
+      "source_location": "L50"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_claude_md",
+      "target": "$graphify-root$_claude_highfive_frontend",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_carte_du_code",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_v\u00e9rification",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_\u00e9conomie_de_tokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_git",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_claude_highfive_frontend",
+      "target": "$graphify-root$_claude_graphify",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L50",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "$graphify-root$_claude_carte_du_code",
+      "callee": "infer",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "z.infer",
+      "source_file": "CLAUDE.md",
+      "source_location": "L9",
+      "qualifiers": ["z"]
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_carte_du_code",
+      "callee": "ApiError",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "ApiError",
+      "source_file": "CLAUDE.md",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "useState",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "useState",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "useEffect",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "useEffect",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "Skeleton",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "Skeleton",
+      "source_file": "CLAUDE.md",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "EmptyState",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "EmptyState",
+      "source_file": "CLAUDE.md",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "ErrorState",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "ErrorState",
+      "source_file": "CLAUDE.md",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_r\u00e8gles_non_n\u00e9gociables",
+      "callee": "v2",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "v2",
+      "source_file": "CLAUDE.md",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_v\u00e9rification",
+      "callee": "setupMswServer",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "setupMswServer()",
+      "source_file": "CLAUDE.md",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_v\u00e9rification",
+      "callee": "renderWithProviders",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "renderWithProviders",
+      "source_file": "CLAUDE.md",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_v\u00e9rification",
+      "callee": "renderRoutes",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "renderRoutes",
+      "source_file": "CLAUDE.md",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_\u00e9conomie_de_tokens",
+      "callee": "offset",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "offset",
+      "source_file": "CLAUDE.md",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_\u00e9conomie_de_tokens",
+      "callee": "limit",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "limit",
+      "source_file": "CLAUDE.md",
+      "source_location": "L39"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_git",
+      "callee": "dev",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "dev",
+      "source_file": "CLAUDE.md",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "$graphify-root$_claude_git",
+      "callee": "main",
+      "is_member_call": false,
+      "language": "markdown",
+      "context": "main",
+      "source_file": "CLAUDE.md",
+      "source_location": "L46"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

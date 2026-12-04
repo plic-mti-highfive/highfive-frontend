@@ -6,6 +6,7 @@ import {
   DialogDescription,
   DialogPopup,
   DialogTitle,
+  DialogFooter,
 } from "@shared/ui";
 
 export interface WallSelectionItem {
@@ -100,7 +101,7 @@ function SelectionChecklist({
         ))}
       </div>
 
-      <div className="mt-6 flex justify-end gap-2">
+      <DialogFooter>
         <Button variant="ghost" onClick={onCancel} disabled={pending}>
           Annuler
         </Button>
@@ -112,7 +113,7 @@ function SelectionChecklist({
             ? "Création…"
             : `Créer ${kept.size} étape${kept.size > 1 ? "s" : ""}`}
         </Button>
-      </div>
+      </DialogFooter>
     </>
   );
 }

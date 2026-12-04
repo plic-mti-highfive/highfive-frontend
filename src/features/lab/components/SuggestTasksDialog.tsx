@@ -8,6 +8,7 @@ import {
   DialogTitle,
   Input,
   Spinner,
+  DialogFooter,
 } from "@shared/ui";
 import type { ProposedTask } from "@/domain";
 
@@ -72,12 +73,12 @@ export function SuggestTasksDialog({
             <p className="text-body-md text-danger-fg" role="alert">
               {errorMessage ?? "La suggestion d'étapes a échoué."}
             </p>
-            <div className="flex justify-end gap-2">
+            <DialogFooter>
               <Button variant="ghost" onClick={onClose}>
                 Fermer
               </Button>
               <Button onClick={onRetry}>Réessayer</Button>
-            </div>
+            </DialogFooter>
           </div>
         )}
 
@@ -87,12 +88,12 @@ export function SuggestTasksDialog({
               Le Mur ne contient pas encore assez de texte pour proposer des
               étapes. Ajoute quelques post-its ou notes, puis réessaie.
             </p>
-            <div className="flex justify-end gap-2">
+            <DialogFooter>
               <Button variant="ghost" onClick={onClose}>
                 Fermer
               </Button>
               <Button onClick={onRetry}>Réessayer</Button>
-            </div>
+            </DialogFooter>
           </div>
         )}
 
@@ -202,7 +203,7 @@ function ProposalsChecklist({
         </p>
       )}
 
-      <div className="mt-6 flex justify-end gap-2">
+      <DialogFooter>
         <Button variant="ghost" onClick={onCancel} disabled={accepting}>
           Annuler
         </Button>
@@ -214,7 +215,7 @@ function ProposalsChecklist({
             ? "Création…"
             : `Créer ${retained.length} étape${retained.length > 1 ? "s" : ""}`}
         </Button>
-      </div>
+      </DialogFooter>
     </>
   );
 }

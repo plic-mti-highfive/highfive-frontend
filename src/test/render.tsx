@@ -1,5 +1,6 @@
 /* eslint-disable react-refresh/only-export-components -- utilitaire de test, pas de fast refresh */
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { ThemeProvider } from "@shared/contexts/ThemeContext";
 import { render } from "@testing-library/react";
 import type { ReactElement, ReactNode } from "react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
@@ -32,7 +33,9 @@ export function Providers({
 }) {
   return (
     <QueryClientProvider client={client}>
-      <MemoryRouter initialEntries={initialEntries}>{children}</MemoryRouter>
+      <ThemeProvider>
+        <MemoryRouter initialEntries={initialEntries}>{children}</MemoryRouter>
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }

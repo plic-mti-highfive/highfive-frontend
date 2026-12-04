@@ -1,12 +1,17 @@
+import { useState } from "react";
+import { MessageCircle } from "lucide-react";
 import { useTags } from "@/api/queries/tags";
 import type { User } from "@/domain";
 import { Avatar, Button, Stat, TagPill } from "@shared/ui";
 import { formatAbsoluteDate, formatExactDateTime } from "@shared/lib/dates";
+import { SendMessageDialog } from "@features/messages/components/SendMessageDialog";
 
 export interface ProfileHeaderProps {
   user: User;
   isOwnProfile: boolean;
   isSuspended: boolean;
+  /** Visiteur connecté sur le profil de quelqu'un d'autre. */
+  canMessage?: boolean;
   createdCount: number;
   joinedCount: number;
   privateCount: number;
@@ -23,27 +28,30 @@ export function ProfileHeader({
   user,
   isOwnProfile,
   isSuspended,
+  canMessage = false,
   createdCount,
   joinedCount,
   privateCount,
   onEdit,
 }: ProfileHeaderProps) {
+  const [messageOpen, setMessageOpen] = useState(false);
   const tags = useTags();
   const tagsById = new Map((tags.data ?? []).map((tag) => [tag.id, tag]));
   const displayName = user.displayName ?? user.username;
 
   return (
-    <div className="flex flex-col gap-5">
-      <div className="flex items-center gap-4">
-        <Avatar name={displayName} src={user.avatar} size="xl" />
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <h1 className="truncate text-heading-lg font-semibold text-foreground">
-            {displayName}
-          </h1>
-          <p className="truncate text-body-sm text-muted-foreground">
-            @{user.username}
-          </p>
-        </div>
+    <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-0.5">
+        <Avatar
+          name={displayName}
+          src={user.avatar}
+          size="2xl"
+          className="shadow-media"
+        />
+        <h1 className="mt-4 text-heading-lg text-foreground">{displayName}</h1>
+        <p className="truncate text-body-md text-muted-foreground">
+          @{user.username}
+        </p>
       </div>
 
       {user.bio && (
@@ -57,18 +65,37 @@ export function ProfileHeader({
           {user.interests.map((interestId) => {
             const tag = tagsById.get(interestId);
             return (
-              <TagPill
-                key={interestId}
-                label={tag?.label ?? interestId}
-                accent={tag?.accent}
-                size="xs"
-              />
+              <TagPill key={interestId} label={tag?.label ?? interestId} />
             );
           })}
         </div>
       )}
 
-      <div className="flex items-center gap-6 border-y border-border py-4">
+      {canMessage && !isOwnProfile && (
+        <>
+          <Button onClick={() => setMessageOpen(true)}>
+            <MessageCircle size={16} />
+            Envoyer un message
+          </Button>
+          <SendMessageDialog
+            open={messageOpen}
+            onOpenChange={setMessageOpen}
+            recipient={user}
+          />
+        </>
+      )}
+
+      {isOwnProfile &&
+        (isSuspended ? (
+          <p className="text-body-sm text-muted-foreground">
+            Ton compte est suspendu. Modification du profil indisponible.
+          </p>
+        ) : (
+          <Button variant="outline" onClick={onEdit}>
+            Modifier mon profil
+          </Button>
+        ))}
+      <div className="flex items-center gap-7 border-t border-border pt-4">
         <Stat value={createdCount} label="Projets créés" />
         <Stat value={joinedCount} label="Projets rejoints" />
       </div>
@@ -86,17 +113,6 @@ export function ProfileHeader({
       >
         Membre depuis {formatAbsoluteDate(user.createdAt)}
       </p>
-
-      {isOwnProfile &&
-        (isSuspended ? (
-          <p className="text-body-sm text-muted-foreground">
-            Ton compte est suspendu. Modification du profil indisponible.
-          </p>
-        ) : (
-          <Button variant="outline" onClick={onEdit}>
-            Modifier mon profil
-          </Button>
-        ))}
     </div>
   );
 }

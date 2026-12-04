@@ -72,16 +72,16 @@ export function TaskColumn({
         if (taskId) onMoveTask(taskId, column.id);
       }}
       className={cn(
-        "group/column flex flex-col gap-5 rounded-2xl bg-muted/50 p-5 transition-shadow md:w-80 md:shrink-0 lg:flex-1 lg:basis-72",
+        "group/column flex flex-col gap-3 rounded-xl bg-muted p-2 transition-shadow md:w-80 md:shrink-0",
         isOver && "ring-2 ring-[var(--accent-base)]",
       )}
     >
-      <header className="flex items-center justify-between gap-2">
+      <header className="flex items-center justify-between gap-2 px-2 pt-1.5">
         <div className="flex min-w-0 items-center gap-2">
-          <h2 className="truncate font-display text-heading-md font-semibold text-foreground">
+          <h2 className="truncate text-body-lg font-semibold text-foreground">
             {column.label}
           </h2>
-          <span className="shrink-0 text-body-sm text-muted-foreground">
+          <span className="flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-card px-1.5 text-label text-muted-foreground tabular-nums">
             {tasks.length}
           </span>
         </div>
@@ -98,7 +98,7 @@ export function TaskColumn({
       </header>
 
       {tasks.length > 0 ? (
-        <ul className="flex flex-col gap-3">
+        <ul className="flex flex-col gap-2">
           {tasks.map((task) => (
             <li key={task.id}>
               <TaskCard

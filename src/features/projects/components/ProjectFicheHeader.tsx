@@ -1,12 +1,14 @@
+import type { ReactNode } from "react";
+
 import type { Project, UserSummary } from "@/domain";
 import { ProjectBanner } from "./ProjectBanner";
 import { ProjectHeader } from "./ProjectHeader";
 
 /**
- * Haut de la fiche : banniere puis header. Partage entre la fiche
- * (`ProjectLayout`) et l'apercu live de l'editeur de personnalisation, pour
- * que l'apercu rende exactement la fiche. Avec un theme, le header est pose
- * sur un fond teinte ; sans, rien ne change par rapport a la fiche d'origine.
+ * Cadre de la fiche (refonte) : identite collee a gauche, banniere et contenu
+ * (onglets, sections) a droite. Partage entre la fiche (`ProjectLayout`) et
+ * l'apercu live de l'editeur, pour que l'apercu rende exactement la fiche.
+ * Requete de conteneur : dans l'apercu etroit, les deux colonnes s'empilent.
  */
 export function ProjectFicheHeader({
   project,
@@ -15,6 +17,7 @@ export function ProjectFicheHeader({
   isMember,
   canEdit,
   highfiveGiven,
+  children,
 }: {
   project: Project;
   owner?: UserSummary;
@@ -22,31 +25,29 @@ export function ProjectFicheHeader({
   isMember: boolean;
   canEdit: boolean;
   highfiveGiven: boolean;
+  children?: ReactNode;
 }) {
-  const themed = project.customization?.theme !== undefined;
-  const header = (
-    <ProjectHeader
-      project={project}
-      owner={owner}
-      isAuthenticated={isAuthenticated}
-      isMember={isMember}
-      canEdit={canEdit}
-      highfiveGiven={highfiveGiven}
-      tinted={themed}
-    />
-  );
-
   return (
-    <>
-      <ProjectBanner
-        banner={project.customization?.banner}
-        projectTitle={project.title}
-      />
-      {themed ? (
-        <div className="rounded-xl bg-[var(--accent-light)] p-6">{header}</div>
-      ) : (
-        header
-      )}
-    </>
+    <div className="@container">
+      <div className="grid grid-cols-1 gap-10 @4xl:grid-cols-[19rem_minmax(0,1fr)] @4xl:gap-12">
+        <aside className="@4xl:sticky @4xl:top-24 @4xl:self-start">
+          <ProjectHeader
+            project={project}
+            owner={owner}
+            isAuthenticated={isAuthenticated}
+            isMember={isMember}
+            canEdit={canEdit}
+            highfiveGiven={highfiveGiven}
+          />
+        </aside>
+        <div className="flex min-w-0 flex-col gap-6">
+          <ProjectBanner
+            banner={project.customization?.banner}
+            projectTitle={project.title}
+          />
+          {children}
+        </div>
+      </div>
+    </div>
   );
 }

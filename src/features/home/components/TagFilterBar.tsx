@@ -29,8 +29,8 @@ function useScrollDirection() {
   return hidden;
 }
 
-const pillBase =
-  "shrink-0 whitespace-nowrap rounded-pill px-3 py-1.5 text-ui-md font-semibold transition-colors duration-fast outline-none focus-visible:ring-2 focus-visible:ring-ring/50";
+const linkBase =
+  "shrink-0 whitespace-nowrap rounded-sm px-1 text-body-lg font-medium transition-colors duration-fast outline-none focus-visible:ring-2 focus-visible:ring-ring/50";
 
 /** Tient sans defilement horizontal (V2, retour utilisateur "sous-barre de tags"). */
 const DESKTOP_LIMIT = 8;
@@ -68,31 +68,31 @@ export function TagFilterBar() {
     <nav
       aria-label="Parcourir les thèmes"
       className={cn(
-        "sticky top-14 z-sticky border-b border-sidebar-border bg-sidebar",
+        "sticky top-18 z-sticky border-b border-border bg-background",
         "transition-transform duration-300 ease-in-out",
         hidden && "-translate-y-full",
       )}
     >
-      <div className="justify-center mx-auto flex max-w-content flex-wrap items-center gap-1.5 px-6 py-2">
+      <div className="mx-auto flex h-12 max-w-content items-center justify-center gap-6 overflow-hidden px-8">
         {tags.map((tag, index) => (
           <Link
             key={tag.id}
             to={`/recherche?type=projets&tags=${encodeURIComponent(tag.id)}`}
-            data-accent={tag.accent}
             className={cn(
-              pillBase,
-              "text-foreground hover:bg-muted",
+              linkBase,
+              "text-foreground hover:text-muted-foreground",
               index >= MOBILE_LIMIT && "hidden sm:inline-flex",
             )}
           >
             {tag.label}
           </Link>
         ))}
+        <span aria-hidden className="h-5 w-px shrink-0 bg-border" />
         <Link
-          to="/recherche?type=tags"
+          to="/recherche?type=projets"
           className={cn(
-            pillBase,
-            "text-muted-foreground hover:bg-muted hover:text-foreground",
+            linkBase,
+            "text-muted-foreground hover:text-foreground",
           )}
         >
           Tous les thèmes

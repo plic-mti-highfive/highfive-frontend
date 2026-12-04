@@ -37,7 +37,7 @@ const PROJECT: ProjectSummary = {
 
 function renderCard(
   project: ProjectSummary,
-  variant?: "card" | "hero" | "list" | "top",
+  variant?: "card" | "hero" | "tile" | "list" | "top",
 ) {
   return render(
     <MemoryRouter>
@@ -48,6 +48,10 @@ function renderCard(
 
 function cover(container: HTMLElement, url = BANNER.url) {
   return container.querySelector<HTMLImageElement>(`img[src="${url}"]`);
+}
+
+function poster(container: HTMLElement) {
+  return container.querySelector('[data-slot="project-poster"]');
 }
 
 /** Les avatars sont aussi des `<img>` (avec un `alt`) : la bannière est la seule `alt=""`. */
@@ -71,22 +75,46 @@ describe("ProjectCard — bannière", () => {
     expect(decorativeImages(container)).toHaveLength(0);
   });
 
-  it("variante hero : la bannière remplace le motif et se charge sans attendre", () => {
+  it("variante hero : la bannière se charge sans attendre, sinon un aplat dans l'accent", () => {
     const withBanner = renderCard({ ...PROJECT, banner: BANNER }, "hero");
     const image = cover(withBanner.container);
     expect(image?.getAttribute("loading")).toBe("eager");
     expect(image?.getAttribute("fetchpriority")).toBe("high");
-    // Le panneau à motif n'est plus rendu : la bannière est le seul bloc décoratif.
-    expect(
-      withBanner.container.querySelector("div[style*='background-image']"),
-    ).toBeNull();
+    expect(poster(withBanner.container)).toBeNull();
     cleanup();
 
     const withoutBanner = renderCard(PROJECT, "hero");
     expect(decorativeImages(withoutBanner.container)).toHaveLength(0);
-    expect(
-      withoutBanner.container.querySelector("div[style*='background-image']"),
-    ).not.toBeNull();
+    const fallback = poster(withoutBanner.container);
+    expect(fallback?.getAttribute("aria-hidden")).toBe("true");
+    expect(fallback?.textContent).not.toContain(PROJECT.title);
+    expect(screen.getByText(PROJECT.tagline)).toBeTruthy();
+  });
+
+  it("variante tile sans bannière : affiche, puis même bloc texte que sur image", () => {
+    const { container } = renderCard(
+      {
+        ...PROJECT,
+        needs: [
+          {
+            id: "00000000-0000-4000-8000-000000000009",
+            label: "Peinture",
+            fulfilled: false,
+          },
+        ],
+      },
+      "tile",
+    );
+    expect(poster(container)?.textContent).not.toContain(PROJECT.title);
+    expect(screen.getByRole("heading", { name: PROJECT.title })).toBeTruthy();
+    expect(screen.getByText("Alex · cherche peinture")).toBeTruthy();
+  });
+
+  it("variante tile avec bannière : titre et porteur posés sur l'image", () => {
+    const { container } = renderCard({ ...PROJECT, banner: BANNER }, "tile");
+    expect(cover(container)).not.toBeNull();
+    expect(poster(container)).toBeNull();
+    expect(screen.getByText("Alex")).toBeTruthy();
   });
 
   it.each(["list", "top"] as const)(
@@ -101,7 +129,9 @@ describe("ProjectCard — bannière", () => {
     const { container } = renderCard({ ...PROJECT, banner: BANNER }, "card");
     fireEvent.error(cover(container)!);
     expect(decorativeImages(container)).toHaveLength(0);
-    expect(screen.getByText("Fresque murale")).toBeTruthy();
+    expect(
+      screen.getByRole("heading", { name: "Fresque murale" }),
+    ).toBeTruthy();
   });
 
   it("une nouvelle URL retente le chargement après une erreur", () => {

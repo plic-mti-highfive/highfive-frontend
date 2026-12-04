@@ -1,23 +1,27 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Share2 } from "lucide-react";
+import { Pencil, Share2 } from "lucide-react";
 
-import { Avatar, Badge, Button, IconButton, TagPill } from "@shared/ui";
+import { Avatar, Button, IconButton, TagPill } from "@shared/ui";
 import { HighfiveButton } from "@shared/components/projects";
+import {
+  formatAbsoluteDate,
+  formatExactDateTime,
+  formatRelativeDate,
+} from "@shared/lib/dates";
 import { preloadCustomizeProject } from "@/app/preload";
-import type { Project, UserSummary } from "@/domain";
-import { PARTICIPATION_LABEL, STATE_LABEL, STATE_TONE } from "../lib/labels";
+import { getTagById, type Project, type UserSummary } from "@/domain";
+import { PARTICIPATION_LABEL, STATE_LABEL } from "../lib/labels";
 import { JoinAction } from "./JoinAction";
 
 /**
- * En-tete de la fiche (doc 13 E-10) : porteur, titre en Geist (R-DA... le
- * display Fraunces reste reserve au seul logo, DESIGN.md "Wordmark-Only
- * Serif Rule"), accroche, tags, etat + participation, action principale.
+ * Colonne d'identite de la fiche (refonte, d'apres « Fiche · Equipe ») :
+ * porteur, grand titre, accroche, themes, etat et dates, puis l'action
+ * principale en pleine largeur et la rangee highfive / modifier / partager.
+ * Collee en haut pendant la lecture du contenu a droite.
  *
- * `Project` (GET /projects/:slug) ne porte que `ownerId` — contrairement a
- * `ProjectSummary` qui resout deja `owner`. Le porteur affiche ici vient du
- * `TeamMember` de role "owner" dans `members` (deja recupere par
- * `ProjectLayout` pour l'onglet Equipe), passe en prop plutot que refetch.
+ * `Project` (GET /projects/:slug) ne porte que `ownerId` : le porteur vient
+ * du `TeamMember` de role "owner", passe en prop par `ProjectLayout`.
  */
 export function ProjectHeader({
   project,
@@ -26,7 +30,6 @@ export function ProjectHeader({
   isMember,
   canEdit,
   highfiveGiven,
-  tinted = false,
 }: {
   project: Project;
   owner?: UserSummary;
@@ -35,8 +38,6 @@ export function ProjectHeader({
   /** Porteur ou co-porteur : affiche le lien vers l'editeur de la fiche. */
   canEdit: boolean;
   highfiveGiven: boolean;
-  /** Le header est pose sur le fond teinte de l'accent du projet : tags et badges passent sur fond carte pour rester lisibles. */
-  tinted?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
 
@@ -46,69 +47,66 @@ export function ProjectHeader({
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Presse-papiers indisponible (permissions, contexte non securise) :
-      // pas de raccourci de repli invente, l'action reste silencieuse.
+      // Presse-papiers indisponible : l'action reste silencieuse.
     }
   }
 
   return (
-    <header className="flex flex-col gap-4 sm:flex-row sm:items-stretch">
-      <div className="flex flex-1 flex-col gap-4">
-        {owner && (
-          <div className="flex items-center gap-1 text-body-sm text-muted-foreground">
-            <p>Créé par</p>
-            <Avatar
-              name={owner.displayName ?? owner.username}
-              src={owner.avatar}
-              size="xs"
-            />
+    <header className="flex flex-col">
+      {owner && (
+        <p className="flex items-center gap-2 text-body-sm text-muted-foreground">
+          <Avatar
+            name={owner.displayName ?? owner.username}
+            src={owner.avatar}
+            size="sm"
+          />
+          <span>
             <Link
               to={`/u/${owner.username}`}
               className="font-medium text-foreground hover:underline"
             >
-              @{owner.username}
-            </Link>
-          </div>
-        )}
+              {owner.displayName ?? owner.username}
+            </Link>{" "}
+            · porteur
+          </span>
+        </p>
+      )}
 
-        <h1 className="text-heading-lg font-bold text-foreground">
-          {project.title}
-        </h1>
+      <h1 className="mt-4 text-heading-lg text-foreground">{project.title}</h1>
 
-        <p className="text-body-lg text-foreground">{project.tagline}</p>
+      <p className="mt-2 text-body-lg text-foreground">{project.tagline}</p>
 
-        <div className="flex flex-wrap items-center gap-2">
+      {project.tags.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-1.5">
           {project.tags.map((tag) => (
-            <TagPill
-              key={tag}
-              label={tag}
-              className={tinted ? "bg-card" : undefined}
-            />
+            <TagPill key={tag} label={getTagById(tag)?.label ?? tag} />
           ))}
-          <Badge
-            tone={STATE_TONE[project.state]}
-            className={tinted ? "bg-card" : undefined}
-          >
-            {STATE_LABEL[project.state]}
-          </Badge>
-          <Badge tone="neutral" className={tinted ? "bg-card" : undefined}>
-            {PARTICIPATION_LABEL[project.participation]}
-          </Badge>
         </div>
-      </div>
+      )}
 
-      <div className="flex shrink-0 flex-col items-start justify-between gap-3 sm:items-end">
-        <div className="flex flex-wrap items-center gap-3">
-          <JoinAction
-            slug={project.slug}
-            projectTitle={project.title}
-            participation={project.participation}
-            isAuthenticated={isAuthenticated}
-            isMember={isMember}
-          />
+      <p className="mt-4 flex items-center gap-2 text-body-md text-muted-foreground">
+        <span aria-hidden className="size-2 rounded-full bg-foreground" />
+        <span className="font-medium text-foreground">
+          {STATE_LABEL[project.state]}
+        </span>
+        · {PARTICIPATION_LABEL[project.participation].toLowerCase()}
+      </p>
+
+      <div className="mt-6 flex flex-col gap-2">
+        <JoinAction
+          slug={project.slug}
+          projectTitle={project.title}
+          participation={project.participation}
+          isAuthenticated={isAuthenticated}
+          isMember={isMember}
+          className="h-12 w-full text-body-lg"
+        />
+        <div className="flex gap-2">
           {canEdit && (
             <Button
               variant="outline"
+              size="lg"
+              className="flex-1"
               render={
                 <Link
                   to={`/projets/${project.slug}/modifier`}
@@ -117,32 +115,50 @@ export function ProjectHeader({
                 />
               }
             >
+              <Pencil aria-hidden="true" />
               Modifier la fiche
-              <ArrowRight aria-hidden="true" />
             </Button>
           )}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-3">
           <HighfiveButton
             slug={project.slug}
             ownerId={project.ownerId}
             given={highfiveGiven}
             count={project.highfiveCount}
+            className={canEdit ? "h-10" : "h-10 flex-1"}
           />
           <IconButton
             aria-label={copied ? "Lien copié" : "Partager"}
             onClick={handleShare}
+            size="lg"
+            className="border border-input bg-card"
           >
             <Share2 size={16} />
           </IconButton>
-          {copied && (
-            <span role="status" className="text-body-sm text-muted-foreground">
-              Lien copié
-            </span>
-          )}
         </div>
+        {copied && (
+          <span role="status" className="text-body-sm text-muted-foreground">
+            Lien copié
+          </span>
+        )}
       </div>
+
+      <p className="mt-6 border-t border-border pt-4 text-body-sm text-muted-foreground">
+        Créé le{" "}
+        <time
+          dateTime={project.createdAt}
+          title={formatExactDateTime(project.createdAt)}
+        >
+          {formatAbsoluteDate(project.createdAt)}
+        </time>
+        <br />
+        Actif{" "}
+        <time
+          dateTime={project.lastActivityAt}
+          title={formatExactDateTime(project.lastActivityAt)}
+        >
+          {formatRelativeDate(project.lastActivityAt)}
+        </time>
+      </p>
     </header>
   );
 }

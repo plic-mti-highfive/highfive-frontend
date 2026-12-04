@@ -6,7 +6,7 @@ import { Label } from "./label";
 export interface FieldProps extends React.ComponentProps<"div"> {
   label?: string;
   htmlFor?: string;
-  description?: string;
+  description?: React.ReactNode;
   /** Message d'erreur ; remplace `description` quand présent. */
   error?: string;
   required?: boolean;

@@ -16,6 +16,7 @@ import {
   Input,
   Label,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
 import { InterestsPicker } from "./InterestsPicker";
@@ -239,14 +240,14 @@ function EditProfileForm({ user, onClose }: EditProfileFormProps) {
         <InterestsPicker value={interests} onChange={setInterests} />
       </Field>
 
-      <div className="flex justify-end gap-2 pt-2">
-        <Button type="button" variant="outline" onClick={onClose}>
+      <DialogFooter>
+        <Button type="button" variant="ghost" onClick={onClose}>
           Annuler
         </Button>
         <Button type="submit" disabled={updateProfile.isPending}>
           {updateProfile.isPending ? "Enregistrement…" : "Enregistrer"}
         </Button>
-      </div>
+      </DialogFooter>
     </form>
   );
 }

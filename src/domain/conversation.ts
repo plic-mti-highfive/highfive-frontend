@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { idSchema, isoDateTimeSchema, slugSchema } from "./common";
 import { userSummarySchema } from "./user";
+import { accentColorSchema } from "./customization";
 
 /**
  * Messagerie (doc 04 section 13). `direct` : exactement 2 participants
@@ -81,6 +82,8 @@ export const conversationSummarySchema = conversationBase.extend({
   /** R-MSG3 : nom/slug du projet, resolus quand `type === "channel"`. */
   projectSlug: slugSchema.optional(),
   projectTitle: z.string().optional(),
+  /** Accent du theme du projet (canal), pour teinter sa vignette. */
+  projectAccent: accentColorSchema.optional(),
   lastMessage: z
     .object({
       body: z.string(),
@@ -105,6 +108,8 @@ export const conversationDetailSchema = conversationBase.extend({
   participants: z.array(userSummarySchema),
   projectSlug: slugSchema.optional(),
   projectTitle: z.string().optional(),
+  /** Accent du theme du projet (canal), pour teinter sa vignette. */
+  projectAccent: accentColorSchema.optional(),
 });
 export type ConversationDetail = z.infer<typeof conversationDetailSchema>;
 

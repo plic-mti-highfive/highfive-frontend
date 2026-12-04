@@ -4,29 +4,22 @@ import { Button } from "@shared/ui";
 
 /**
  * Clôture du feed Découvrir (V2, "donner envie de naviguer plutôt que de
- * scroller jusqu'au vide") : relance vers la création plutôt qu'une fin de
- * liste muette.
+ * scroller jusqu'au vide") : relance vers la création, dans une bande à
+ * l'encre qui ferme la page (seul aplat sombre du mode clair).
  */
 export function CreateProjectCta() {
   const navigate = useNavigate();
 
   return (
-    <div className="flex flex-col items-start justify-between gap-5 rounded-[--radius-xl] border border-[--border] bg-card p-8 sm:flex-row sm:items-center">
-      <div>
-        <h2 className="font-display text-heading-lg font-bold text-foreground">
-          Une idée de projet ?
-        </h2>
-        <p className="mt-1 text-body-md text-muted-foreground">
-          Une motivation en acier suffit à elle seule à créer quelque chose de
-          grandiose.
-        </p>
-      </div>
+    <div className="flex flex-col items-start justify-between gap-4 rounded-xl bg-foreground px-8 py-7 text-background sm:flex-row sm:items-center">
+      <h2 className="text-heading-md">Une idée de projet ?</h2>
       <Button
+        variant="brand"
         size="lg"
-        className="shrink-0"
+        className="shrink-0 rounded-full px-5"
         onClick={() => navigate("/projets/nouveau")}
       >
-        Créer un projet
+        Lancer un projet
       </Button>
     </div>
   );
