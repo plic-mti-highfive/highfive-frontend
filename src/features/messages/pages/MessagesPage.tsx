@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { useAuth } from "@shared/contexts";
 import { useConversations } from "@/api/queries/conversations";
-import { ErrorState, Skeleton } from "@shared/ui";
+import { ErrorState, Skeleton, cardVariants } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
 import { ApiError } from "@/api/client";
 import { ConversationList } from "../components/ConversationList";
@@ -27,10 +27,11 @@ export function MessagesPage() {
   return (
     <>
       <main className="bg-background">
-        <div className="mx-auto flex h-below-header w-full max-w-content min-w-0 border-x border-t border-border">
+        <div className="mx-auto flex h-below-header w-full max-w-content min-w-0 gap-4 p-3 sm:p-5">
           <aside
             className={cn(
-              "w-full min-w-0 flex-col overflow-hidden border-r border-border lg:w-90 lg:shrink-0",
+              cardVariants(),
+              "w-full min-w-0 flex-col overflow-hidden shadow-media lg:w-90 lg:shrink-0",
               conversationId ? "hidden lg:flex" : "flex",
             )}
           >
@@ -63,7 +64,8 @@ export function MessagesPage() {
 
           <section
             className={cn(
-              "min-w-0 flex-1",
+              cardVariants(),
+              "min-w-0 flex-1 overflow-hidden shadow-media",
               conversationId ? "flex" : "hidden lg:flex",
             )}
           >
@@ -76,7 +78,7 @@ export function MessagesPage() {
                 onLeft={() => navigate("/messages", { replace: true })}
               />
             ) : (
-              <EmptyConversation />
+              <EmptyConversation onCreate={() => setCreateOpen(true)} />
             )}
           </section>
         </div>

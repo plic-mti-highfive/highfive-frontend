@@ -7,12 +7,15 @@ export interface SectionProps extends React.ComponentProps<"section"> {
   actions?: React.ReactNode;
   /** `lg` : titre de section de premier niveau (Découvrir). `md` (défaut) : sous-titre compact (panneaux latéraux). */
   titleSize?: "md" | "lg";
+  /** Nombre d'elements, affiche en gris a cote du titre (« L'équipe 6 »). */
+  count?: number;
 }
 
 function Section({
   title,
   actions,
   titleSize = "md",
+  count,
   children,
   className,
   ...props
@@ -34,6 +37,11 @@ function Section({
             >
               {title}
             </h2>
+          )}
+          {count !== undefined && (
+            <span className="-ml-0.5 text-body-md text-muted-foreground">
+              {count}
+            </span>
           )}
           {actions}
         </div>

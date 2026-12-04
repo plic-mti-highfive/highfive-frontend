@@ -1,9 +1,18 @@
 import { useState } from "react";
-import { Menu } from "@base-ui/react/menu";
 import { MoreHorizontal, Paperclip } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { MessageWithAuthor } from "@/domain";
-import { Avatar, Button, Textarea } from "@shared/ui";
+import {
+  Avatar,
+  Button,
+  DropdownMenu,
+  DropdownMenuItem,
+  DropdownMenuPopup,
+  DropdownMenuPortal,
+  DropdownMenuPositioner,
+  DropdownMenuTrigger,
+  Textarea,
+} from "@shared/ui";
 import { cn } from "@shared/lib/cn";
 import { formatExactDateTime, formatTime } from "@shared/lib/dates";
 
@@ -93,10 +102,7 @@ export function MessageBubble({
   if (message.deleted) {
     return (
       <div
-        className={cn(
-          "flex px-4 py-1",
-          isOwn ? "justify-end" : "justify-start",
-        )}
+        className={cn("flex py-0.5", isOwn ? "justify-end" : "justify-start")}
       >
         <p className="text-body-sm italic text-muted-foreground">
           Message supprimé
@@ -108,7 +114,7 @@ export function MessageBubble({
   return (
     <div
       className={cn(
-        "group flex items-end gap-2 px-4 py-1",
+        "group flex items-end gap-2.5 py-0.5",
         isOwn ? "justify-end" : "justify-start",
       )}
     >
@@ -116,13 +122,13 @@ export function MessageBubble({
         <Avatar
           name={message.author.displayName ?? message.author.username}
           src={message.author.avatar}
-          size="sm"
+          size="md"
           className={showAuthor ? "" : "invisible"}
         />
       )}
       <div
         className={cn(
-          "flex max-w-md flex-col gap-1",
+          "flex max-w-2/3 flex-col gap-1",
           isOwn ? "items-end" : "items-start",
         )}
       >
@@ -186,37 +192,36 @@ export function MessageBubble({
             </div>
             {/* R-MSG5 : l'auteur modifie et supprime ses messages, sans limite de temps. */}
             {isOwn && (
-              <Menu.Root>
-                <Menu.Trigger
+              <DropdownMenu>
+                <DropdownMenuTrigger
                   aria-label="Actions sur le message"
-                  className="shrink-0 rounded-full p-1 opacity-0 outline-none transition-opacity hover:bg-black/10 group-hover:opacity-100"
+                  className="shrink-0 rounded-full p-1 opacity-0 outline-none transition-opacity hover:bg-black/10 group-hover:opacity-100 data-[popup-open]:opacity-100"
                 >
                   <MoreHorizontal size={14} />
-                </Menu.Trigger>
-                <Menu.Portal>
-                  <Menu.Positioner side="top" align="end" sideOffset={4}>
-                    <Menu.Popup className="min-w-32 rounded-md border border-border bg-card py-1 shadow-overlay">
+                </DropdownMenuTrigger>
+                <DropdownMenuPortal>
+                  <DropdownMenuPositioner side="top">
+                    <DropdownMenuPopup>
                       {canEdit && (
-                        <Menu.Item
-                          className="cursor-pointer px-3 py-1.5 text-body-sm text-foreground outline-none hover:bg-muted"
+                        <DropdownMenuItem
                           onClick={() => {
                             setDraft(message.body);
                             setEditing(true);
                           }}
                         >
                           Modifier
-                        </Menu.Item>
+                        </DropdownMenuItem>
                       )}
-                      <Menu.Item
-                        className="cursor-pointer px-3 py-1.5 text-body-sm text-danger-fg outline-none hover:bg-danger-bg"
+                      <DropdownMenuItem
+                        className="text-destructive data-[highlighted]:bg-destructive/10"
                         onClick={onDelete}
                       >
                         Supprimer
-                      </Menu.Item>
-                    </Menu.Popup>
-                  </Menu.Positioner>
-                </Menu.Portal>
-              </Menu.Root>
+                      </DropdownMenuItem>
+                    </DropdownMenuPopup>
+                  </DropdownMenuPositioner>
+                </DropdownMenuPortal>
+              </DropdownMenu>
             )}
           </div>
         )}

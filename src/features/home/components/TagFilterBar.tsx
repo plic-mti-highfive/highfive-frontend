@@ -89,7 +89,7 @@ export function TagFilterBar() {
         ))}
         <span aria-hidden className="h-5 w-px shrink-0 bg-border" />
         <Link
-          to="/recherche?type=tags"
+          to="/recherche?type=projets"
           className={cn(
             linkBase,
             "text-muted-foreground hover:text-foreground",

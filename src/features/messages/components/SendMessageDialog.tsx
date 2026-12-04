@@ -12,6 +12,7 @@ import {
   DialogTitle,
   Field,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 
 /**
@@ -88,7 +89,7 @@ export function SendMessageDialog({
             </p>
           )}
 
-          <div className="flex justify-end gap-2">
+          <DialogFooter>
             <Button
               type="button"
               variant="ghost"
@@ -102,7 +103,7 @@ export function SendMessageDialog({
             >
               {createConversation.isPending ? "Envoi…" : "Envoyer"}
             </Button>
-          </div>
+          </DialogFooter>
         </form>
       </DialogPopup>
     </Dialog>

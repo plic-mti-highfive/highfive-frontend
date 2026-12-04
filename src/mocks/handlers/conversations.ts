@@ -54,7 +54,11 @@ function projectInfoOf(db: MockDatabase, projectId: string | undefined) {
   if (!projectId) return {};
   const project = db.projects.findOne((p) => p.id === projectId);
   if (!project) return {};
-  return { projectSlug: project.slug, projectTitle: project.title };
+  return {
+    projectSlug: project.slug,
+    projectTitle: project.title,
+    projectAccent: project.customization?.theme?.accent,
+  };
 }
 
 /** R-MSG4 : resout la piece jointe (projet ou fichier) pour l'aperçu embarque. */

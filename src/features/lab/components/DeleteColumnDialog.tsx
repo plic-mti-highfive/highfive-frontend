@@ -7,6 +7,7 @@ import {
   DialogPopup,
   DialogTitle,
   Field,
+  DialogFooter,
 } from "@shared/ui";
 
 export interface DeleteColumnDialogProps {
@@ -52,7 +53,7 @@ export function DeleteColumnDialog({
           </select>
         </Field>
 
-        <div className="mt-6 flex justify-end gap-2">
+        <DialogFooter>
           <Button variant="ghost" onClick={onClose} disabled={pending}>
             Annuler
           </Button>
@@ -63,7 +64,7 @@ export function DeleteColumnDialog({
           >
             {pending ? "Suppression…" : "Supprimer la colonne"}
           </Button>
-        </div>
+        </DialogFooter>
       </DialogPopup>
     </Dialog>
   );

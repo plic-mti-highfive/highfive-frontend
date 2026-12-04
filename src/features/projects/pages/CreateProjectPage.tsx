@@ -1,35 +1,47 @@
 import { useId, useState } from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "react-router-dom";
-import { X } from "lucide-react";
 
 import {
   Button,
-  Field,
-  IconButton,
   Input,
-  PageHeader,
   Radio,
   RadioGroup,
-  Section,
+  Textarea,
+  cardVariants,
 } from "@shared/ui";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { useCreateProject } from "@/api/queries/projects";
 import { queryKeys } from "@/api/queries/keys";
 import { transitionProject } from "@/api/projects";
 import type { Participation, ProjectSummary, Visibility } from "@/domain";
+import { useTags } from "@/api/queries/tags";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
 import { cn } from "@shared/lib/cn";
 import { ProjectCard } from "@shared/components/projects/ProjectCard";
 import { TagPicker } from "../components/TagPicker";
 
 type Access = "open" | "on_request" | "on_invite" | "private";
-type Step = 1 | 2 | 3;
+type Step = 0 | 1 | 2 | 3;
+const LAST_STEP: Step = 3;
 
-const STEP_LABELS: Record<Step, string> = {
-  1: "Idée",
-  2: "Thèmes",
-  3: "Visibilité",
+/**
+ * Une question par écran, sans jauge ni phrase d'accompagnement : le nom du
+ * champ, et pour le titre et l'accroche de vrais exemples de projets.
+ */
+const QUESTIONS: Record<Step, { title: string; example?: string }> = {
+  0: {
+    title: "Le nom du projet",
+    example:
+      "Comme « Verger conservatoire » ou « Chorale improvisée du mardi ».",
+  },
+  1: {
+    title: "L'accroche",
+    example:
+      "Comme « Six bacs, vingt familles, et un composteur qui fonctionne enfin. »",
+  },
+  2: { title: "Les thèmes" },
+  3: { title: "Qui peut venir" },
 };
 
 const ACCESS_OPTIONS: {
@@ -69,54 +81,23 @@ function accessToFields(access: Access): {
   return { visibility: "public", participation: access };
 }
 
-/** Étapes en barres de progression (refonte) : l'étape en cours en rose. */
-function StepIndicator({ current }: { current: Step }) {
-  const steps: Step[] = [1, 2, 3];
-  return (
-    <ol className="flex gap-2" aria-label="Étapes de création">
-      {steps.map((step) => (
-        <li
-          key={step}
-          aria-current={step === current ? "step" : undefined}
-          className={cn(
-            "flex flex-1 flex-col gap-2 text-body-sm font-medium",
-            step <= current ? "text-foreground" : "text-subtle-foreground",
-          )}
-        >
-          <span
-            aria-hidden
-            className={cn(
-              "h-1 rounded-full",
-              step < current
-                ? "bg-foreground"
-                : step === current
-                  ? "bg-brand"
-                  : "bg-track",
-            )}
-          />
-          {step} · {STEP_LABELS[step]}
-        </li>
-      ))}
-    </ol>
-  );
-}
-
 export default function CreateProjectPage() {
   useDocumentTitle("Nouveau projet");
   const navigate = useNavigate();
   const { user } = useCurrentUser();
 
-  const [step, setStep] = useState<Step>(1);
+  const [step, setStep] = useState<Step>(0);
   const [title, setTitle] = useState("");
   const [tagline, setTagline] = useState("");
   const [tags, setTags] = useState<string[]>([]);
-  const [needs, setNeeds] = useState<string[]>([]);
-  const [newNeed, setNewNeed] = useState("");
   const [access, setAccess] = useState<Access>("open");
 
   const titleId = useId();
   const taglineId = useId();
-  const newNeedId = useId();
+  const headingId = useId();
+  const tagsQuery = useTags();
+  const tagLabel = (id: string) =>
+    tagsQuery.data?.find((tag) => tag.id === id)?.label ?? id;
 
   const queryClient = useQueryClient();
   const createProject = useCreateProject();
@@ -131,21 +112,27 @@ export default function CreateProjectPage() {
   });
 
   const canGoNext =
-    step === 1
-      ? title.trim().length >= 3 && tagline.trim().length > 0
-      : step === 2
-        ? tags.length >= 1
-        : true;
+    step === 0
+      ? title.trim().length >= 3
+      : step === 1
+        ? tagline.trim().length > 0
+        : step === 2
+          ? tags.length >= 1
+          : true;
+
+  function goNext() {
+    if (canGoNext && step < LAST_STEP) setStep((s) => (s + 1) as Step);
+  }
+
+  // Réponses déjà données, en pastilles : un clic ramène à la question.
+  const answers = [
+    title.trim(),
+    tagline.trim(),
+    tags.map(tagLabel).join(", "),
+  ].slice(0, step);
 
   const canPublish =
     title.trim().length >= 3 && tagline.trim().length > 0 && tags.length > 0;
-
-  function addNeed() {
-    const label = newNeed.trim();
-    if (label.length < 3 || needs.length >= 6) return;
-    setNeeds((current) => [...current, label]);
-    setNewNeed("");
-  }
 
   function buildInput() {
     const { visibility, participation } = accessToFields(access);
@@ -153,7 +140,6 @@ export default function CreateProjectPage() {
       title: title.trim(),
       tagline: tagline.trim(),
       tags,
-      needs: needs.length > 0 ? needs.map((label) => ({ label })) : undefined,
       visibility,
       participation,
     };
@@ -184,14 +170,10 @@ export default function CreateProjectPage() {
     ? {
         id: "00000000-0000-0000-0000-000000000000",
         slug: "apercu",
-        title: title.trim() || "Titre du projet",
-        tagline: tagline.trim() || "L'accroche apparaîtra ici.",
+        title: title.trim() || "Le nom de ton projet",
+        tagline: tagline.trim() || "Ton accroche s'affichera ici.",
         tags,
-        needs: needs.map((label, i) => ({
-          id: String(i),
-          label,
-          fulfilled: false,
-        })),
+        needs: [],
         visibility,
         participation,
         state: "active",
@@ -208,190 +190,182 @@ export default function CreateProjectPage() {
     : null;
 
   return (
-    <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-8 pt-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-24">
-      <div className="flex flex-col gap-10">
-        <StepIndicator current={step} />
-        <PageHeader title="Nouveau projet" />
-
-        {step === 1 && (
-          <Section title="Ton idée">
-            <Field label="Titre" htmlFor={titleId} required>
-              <Input
-                id={titleId}
-                value={title}
-                maxLength={70}
-                placeholder="Le nom de ton projet"
-                onChange={(e) => setTitle(e.target.value)}
-              />
-            </Field>
-            <Field
-              label="Accroche"
-              htmlFor={taglineId}
-              required
-              description={`Une phrase pour résumer globalement le projet. ${tagline.length}/140`}
-            >
-              <Input
-                id={taglineId}
-                value={tagline}
-                maxLength={140}
-                placeholder="Ce qu'on lira dans le fil"
-                onChange={(e) => setTagline(e.target.value)}
-              />
-            </Field>
-          </Section>
-        )}
-
-        {step === 2 && (
-          <>
-            <Section title="De quoi ça parle">
-              <Field label="Thèmes" required description="1 à 5">
-                <TagPicker selected={tags} onChange={setTags} searchable />
-              </Field>
-            </Section>
-
-            <Section title="Ce que tu cherches">
-              <Field
-                label="Profils recherchés"
-                description="Optionnel, maximum 6"
+    <div className="mx-auto flex max-w-2xl flex-col px-4 pt-12 pb-16 sm:px-8">
+      {/* Repère de contexte : les questions seules ne disent pas qu'on crée un projet. */}
+      <div className="flex min-h-8 flex-wrap items-center gap-x-3 gap-y-1.5">
+        <h1 className="text-body-md font-semibold text-muted-foreground">
+          Nouveau projet
+        </h1>
+        <ol aria-label="Tes réponses" className="flex flex-wrap gap-1.5">
+          {answers.map((answer, i) => (
+            <li key={i} className="min-w-0">
+              <button
+                type="button"
+                title="Modifier"
+                onClick={() => setStep(i as Step)}
+                className="h-8 max-w-60 cursor-pointer truncate rounded-full border border-border bg-card px-3 text-body-sm font-semibold text-foreground transition-colors duration-fast outline-none hover:border-input focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ring"
               >
-                <ul className="flex flex-col gap-2">
-                  {needs.map((label, index) => (
-                    <li
-                      key={`${label}-${index}`}
-                      className="flex items-center gap-2"
-                    >
-                      <span className="flex-1 text-body-sm text-foreground">
-                        {label}
-                      </span>
-                      <IconButton
-                        aria-label="Retirer ce profil"
-                        size="xs"
-                        onClick={() =>
-                          setNeeds((current) =>
-                            current.filter((_, i) => i !== index),
-                          )
-                        }
-                      >
-                        <X size={14} />
-                      </IconButton>
-                    </li>
-                  ))}
-                </ul>
-                {needs.length < 6 && (
-                  <div className="flex gap-2">
-                    <Input
-                      id={newNeedId}
-                      value={newNeed}
-                      maxLength={40}
-                      placeholder="quelqu'un pour la photo…"
-                      onChange={(e) => setNewNeed(e.target.value)}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter") {
-                          e.preventDefault();
-                          addNeed();
-                        }
-                      }}
-                    />
-                    <Button variant="outline" onClick={addNeed}>
-                      Ajouter
-                    </Button>
-                  </div>
-                )}
-              </Field>
-            </Section>
-          </>
-        )}
-
-        {step === 3 && (
-          <>
-            <Section title="Qui peut venir">
-              <RadioGroup
-                value={access}
-                onValueChange={(value) => setAccess(value as Access)}
-              >
-                {ACCESS_OPTIONS.map((option) => (
-                  <label
-                    key={option.value}
-                    className={
-                      access === option.value
-                        ? "flex cursor-pointer items-start gap-3 rounded-lg border border-ring p-3"
-                        : "flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3"
-                    }
-                  >
-                    <Radio value={option.value} className="mt-1" />
-                    <span>
-                      <span className="block text-body-md font-medium text-foreground">
-                        {option.label}
-                      </span>
-                      <span className="block text-body-sm text-muted-foreground">
-                        {option.description}
-                      </span>
-                    </span>
-                  </label>
-                ))}
-              </RadioGroup>
-            </Section>
-          </>
-        )}
-
-        <div className="flex items-center justify-between gap-3 border-t border-border pt-6">
-          {step > 1 ? (
-            <Button
-              variant="outline"
-              onClick={() => setStep((s) => (s - 1) as Step)}
-            >
-              Précédent
-            </Button>
-          ) : (
-            <div />
-          )}
-
-          <div className="flex gap-3">
-            {step < 3 && (
-              <Button
-                disabled={!canGoNext}
-                onClick={() => setStep((s) => (s + 1) as Step)}
-              >
-                Suivant
-              </Button>
-            )}
-            {step === 3 && (
-              <>
-                <Button
-                  variant="outline"
-                  disabled={title.trim().length < 3 || isSubmitting}
-                  onClick={handleSaveDraft}
-                >
-                  Garder en brouillon
-                </Button>
-                <Button
-                  variant="brand"
-                  disabled={!canPublish || isSubmitting}
-                  onClick={handlePublish}
-                >
-                  Publier le projet
-                </Button>
-              </>
-            )}
-          </div>
-        </div>
-
-        {(createProject.isError || publishProject.isError) && (
-          <p className="text-body-sm text-danger-fg" role="alert">
-            Le projet n'a pas pu être enregistré. Réessaie.
-          </p>
-        )}
+                {answer}
+              </button>
+            </li>
+          ))}
+        </ol>
       </div>
 
+      <section aria-labelledby={headingId} className="mt-5">
+        <h2 id={headingId} className="text-heading-lg text-foreground">
+          {QUESTIONS[step].title}
+        </h2>
+        {QUESTIONS[step].example && (
+          <p className="mt-1.5 text-body-md text-muted-foreground">
+            {QUESTIONS[step].example}
+          </p>
+        )}
+
+        <div className="mt-6">
+          {step === 0 && (
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor={titleId} className="sr-only">
+                Titre
+              </label>
+              <Input
+                id={titleId}
+                autoFocus
+                value={title}
+                maxLength={70}
+                className="h-14 text-heading-md font-semibold"
+                onChange={(e) => setTitle(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") goNext();
+                }}
+              />
+              <span className="self-end text-body-sm text-muted-foreground tabular-nums">
+                {title.length}/70
+              </span>
+            </div>
+          )}
+
+          {step === 1 && (
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor={taglineId} className="sr-only">
+                Accroche
+              </label>
+              <Textarea
+                id={taglineId}
+                autoFocus
+                value={tagline}
+                maxLength={140}
+                rows={3}
+                className="min-h-24 text-body-lg"
+                onChange={(e) => setTagline(e.target.value)}
+              />
+              <span className="self-end text-body-sm text-muted-foreground tabular-nums">
+                {tagline.length}/140
+              </span>
+            </div>
+          )}
+
+          {step === 2 && (
+            <TagPicker
+              selected={tags}
+              onChange={setTags}
+              searchable
+              variant="chips"
+            />
+          )}
+
+          {step === 3 && (
+            <RadioGroup
+              value={access}
+              onValueChange={(value) => setAccess(value as Access)}
+              className="grid gap-2.5 sm:grid-cols-2"
+            >
+              {ACCESS_OPTIONS.map((option) => (
+                <label
+                  key={option.value}
+                  className={cn(
+                    cardVariants(),
+                    "flex cursor-pointer items-start gap-3 p-4 shadow-media transition-colors duration-fast has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ring",
+                    access === option.value
+                      ? "border-foreground ring-1 ring-foreground"
+                      : "hover:border-input",
+                  )}
+                >
+                  <Radio value={option.value} className="mt-0.5" />
+                  <span>
+                    <span className="block text-body-md font-semibold text-foreground">
+                      {option.label}
+                    </span>
+                    <span className="block text-body-sm text-muted-foreground">
+                      {option.description}
+                    </span>
+                  </span>
+                </label>
+              ))}
+            </RadioGroup>
+          )}
+        </div>
+      </section>
+
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
+        {step > 0 ? (
+          <Button
+            variant="ghost"
+            onClick={() => setStep((s) => (s - 1) as Step)}
+          >
+            Précédent
+          </Button>
+        ) : (
+          <Button variant="ghost" onClick={() => navigate(-1)}>
+            Annuler
+          </Button>
+        )}
+
+        <div className="flex flex-wrap gap-3">
+          {step < LAST_STEP ? (
+            <Button disabled={!canGoNext} onClick={goNext}>
+              Continuer
+            </Button>
+          ) : (
+            <>
+              <Button
+                variant="outline"
+                disabled={title.trim().length < 3 || isSubmitting}
+                onClick={handleSaveDraft}
+              >
+                Garder en brouillon
+              </Button>
+              <Button
+                variant="brand"
+                disabled={!canPublish || isSubmitting}
+                onClick={handlePublish}
+              >
+                Publier le projet
+              </Button>
+            </>
+          )}
+        </div>
+      </div>
+
+      {(createProject.isError || publishProject.isError) && (
+        <p className="mt-3 text-body-sm text-danger-fg" role="alert">
+          Le projet n'a pas pu être enregistré. Réessaie.
+        </p>
+      )}
+
       {previewProject && (
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <p className="mb-3 text-body-sm font-semibold text-muted-foreground">
+        <div className="mt-10 flex flex-col gap-3">
+          <p className="text-body-sm font-semibold text-muted-foreground">
             Ta carte, telle qu'elle apparaîtra
           </p>
-          <div className="pointer-events-none">
-            <ProjectCard project={previewProject} />
+          <div inert>
+            <ProjectCard project={previewProject} variant="hero" />
           </div>
-        </aside>
+          <p className="text-body-sm text-muted-foreground">
+            L'image, la description et ce que tu recherches s'ajoutent après la
+            création, depuis « Modifier la fiche ».
+          </p>
+        </div>
       )}
     </div>
   );

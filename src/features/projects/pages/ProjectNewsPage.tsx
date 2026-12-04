@@ -74,7 +74,7 @@ export function ProjectNewsPage() {
           onRetry={() => announcementsQuery.refetch()}
         />
       ) : (
-        <ul className="flex flex-col divide-y divide-border border-t border-border">
+        <ul className="flex flex-col gap-3.5">
           {sorted.map((announcement) => (
             <li key={announcement.id}>
               <AnnouncementCard

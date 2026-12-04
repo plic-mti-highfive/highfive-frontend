@@ -22,6 +22,7 @@ import {
   Field,
   Input,
   Spinner,
+  DialogFooter,
 } from "@shared/ui";
 import { PeoplePicker } from "./PeoplePicker";
 
@@ -93,7 +94,7 @@ export function GroupSettingsDialog({
               {errorMessage(leave.error, "Impossible de quitter le groupe.")}
             </p>
           )}
-          <div className="mt-6 flex justify-end gap-2">
+          <DialogFooter>
             <Button
               variant="outline"
               onClick={() => setConfirmLeave(false)}
@@ -116,7 +117,7 @@ export function GroupSettingsDialog({
               {leave.isPending && <Spinner size="sm" />}
               Quitter
             </Button>
-          </div>
+          </DialogFooter>
         </DialogPopup>
       </Dialog>
     );

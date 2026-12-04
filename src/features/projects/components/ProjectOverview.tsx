@@ -77,7 +77,7 @@ export function ProjectOverview({
     gallery:
       gallery.length > 0 ? (
         <ProjectPanel>
-          <Section title="Galerie" titleSize="lg">
+          <Section title="Galerie" titleSize="lg" count={gallery.length}>
             <ProjectGallery gallery={gallery} projectTitle={project.title} />
           </Section>
         </ProjectPanel>

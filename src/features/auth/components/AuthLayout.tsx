@@ -1,22 +1,24 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import { Logo } from "@/app/layouts/Logo";
+import { cn } from "@shared/lib/cn";
 
 interface AuthLayoutProps {
   title: string;
   description: string;
   children: React.ReactNode;
-  footerText: string;
-  footerLink: { text: string; href: string };
   imageUrl?: string;
   onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
+
+const AUTH_TABS = [
+  { label: "Se connecter", href: "/connexion" },
+  { label: "Créer un compte", href: "/inscription" },
+];
 
 export function AuthLayout({
   title,
   description,
   children,
-  footerText,
-  footerLink,
   imageUrl = "https://images.unsplash.com/photo-1552664730-d307ca884978",
   onSubmit,
 }: AuthLayoutProps) {
@@ -35,19 +37,31 @@ export function AuthLayout({
             <p className="text-body-lg text-muted-foreground">{description}</p>
           </div>
 
+          <nav
+            aria-label="Connexion ou inscription"
+            className="mb-8 flex gap-1 rounded-lg bg-muted p-1"
+          >
+            {AUTH_TABS.map(({ label, href }) => (
+              <NavLink
+                key={href}
+                to={href}
+                className={({ isActive }) =>
+                  cn(
+                    "flex-1 rounded-md px-3 py-1.5 text-center text-body-md font-medium transition-colors duration-fast outline-none focus-visible:ring-2 focus-visible:ring-ring/50",
+                    isActive
+                      ? "bg-card text-foreground shadow-rest"
+                      : "text-muted-foreground hover:text-foreground",
+                  )
+                }
+              >
+                {label}
+              </NavLink>
+            ))}
+          </nav>
+
           <form onSubmit={onSubmit} noValidate className="space-y-5">
             {children}
           </form>
-
-          <p className="mt-8 text-body-md text-muted-foreground">
-            {footerText}{" "}
-            <Link
-              to={footerLink.href}
-              className="font-semibold text-foreground underline-offset-4 hover:underline"
-            >
-              {footerLink.text}
-            </Link>
-          </p>
         </div>
       </div>
 

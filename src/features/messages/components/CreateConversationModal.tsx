@@ -10,6 +10,7 @@ import {
   Field,
   Input,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 import { PeoplePicker } from "./PeoplePicker";
 
@@ -113,7 +114,7 @@ export function CreateConversationModal({
             </p>
           )}
 
-          <div className="flex justify-end gap-2">
+          <DialogFooter>
             <Button
               type="button"
               variant="ghost"
@@ -131,7 +132,7 @@ export function CreateConversationModal({
             >
               {createConversation.isPending ? "Envoi…" : "Envoyer"}
             </Button>
-          </div>
+          </DialogFooter>
         </form>
       </DialogPopup>
     </Dialog>

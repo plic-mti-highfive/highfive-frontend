@@ -8,6 +8,7 @@ import {
   DialogTitle,
   Field,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 
 /**
@@ -52,8 +53,8 @@ export function JoinProjectModal({
           />
         </Field>
 
-        <div className="mt-5 flex justify-end gap-2">
-          <DialogClose render={<Button variant="outline">Annuler</Button>} />
+        <DialogFooter>
+          <DialogClose render={<Button variant="ghost">Annuler</Button>} />
           <Button
             disabled={isSubmitting}
             onClick={() =>
@@ -62,7 +63,7 @@ export function JoinProjectModal({
           >
             Envoyer la demande
           </Button>
-        </div>
+        </DialogFooter>
       </DialogPopup>
     </Dialog>
   );

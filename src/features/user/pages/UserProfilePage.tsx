@@ -5,59 +5,96 @@ import { ApiError } from "@/api/client";
 import { useUser, useUserProjects } from "@/api/queries/users";
 import { useAuth } from "@shared/contexts";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
-import {
-  Button,
-  EmptyState,
-  ErrorState,
-  Skeleton,
-  Tabs,
-  TabsList,
-  TabsPanel,
-  TabsTab,
-} from "@shared/ui";
+import type { ProjectSummary } from "@/domain";
+import { Button, EmptyState, ErrorState, Skeleton } from "@shared/ui";
 import { ProjectCard } from "@shared/components/projects";
 import { EditProfileDialog } from "../components/EditProfileDialog";
 import { ProfileHeader } from "../components/ProfileHeader";
 
+const PROFILE_LAYOUT =
+  "mx-auto grid max-w-content gap-12 px-4 pt-10 pb-16 sm:px-8 lg:grid-cols-[17.5rem_minmax(0,1fr)] lg:items-start";
+const PROJECT_GRID = "grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-3";
+
+function ProjectListSkeleton() {
+  return (
+    <div className={PROJECT_GRID}>
+      {Array.from({ length: 3 }).map((_, i) => (
+        <Skeleton key={i} className="aspect-4/3 rounded-lg" />
+      ))}
+    </div>
+  );
+}
+
 function ProfileSkeleton() {
   return (
-    <div className="mx-auto max-w-content px-6 py-10">
-      <div className="flex flex-col gap-10 lg:flex-row lg:items-start">
-        <div className="flex w-full flex-col gap-5 lg:w-80 lg:shrink-0">
-          <div className="flex items-center gap-4">
-            <Skeleton className="size-14 rounded-full" />
-            <div className="flex flex-col gap-2">
-              <Skeleton className="h-5 w-32" />
-              <Skeleton className="h-4 w-24" />
-            </div>
-          </div>
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-2/3" />
-          <div className="flex gap-1.5">
-            <Skeleton className="h-5 w-16 rounded-pill" />
-            <Skeleton className="h-5 w-16 rounded-pill" />
-          </div>
-        </div>
-        <div className="flex min-w-0 flex-1 flex-col gap-4">
-          <Skeleton className="h-9 w-64 rounded-lg" />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <Skeleton className="h-32 w-full rounded-xl" />
-            <Skeleton className="h-32 w-full rounded-xl" />
-            <Skeleton className="h-32 w-full rounded-xl" />
-          </div>
-        </div>
+    <div className={PROFILE_LAYOUT}>
+      <div className="flex flex-col gap-4">
+        <Skeleton className="size-28 rounded-full" />
+        <Skeleton className="h-7 w-40" />
+        <Skeleton className="h-4 w-24" />
+        <Skeleton className="h-4 w-full" />
+        <Skeleton className="h-10 w-full rounded-full" />
+      </div>
+      <div className="flex flex-col gap-3.5">
+        <Skeleton className="h-6 w-32" />
+        <ProjectListSkeleton />
       </div>
     </div>
   );
 }
 
-function ProjectListSkeleton() {
+/**
+ * Une liste de projets du profil : titre, nombre, grille de cartes ou état
+ * vide. Les deux listes s'affichent l'une sous l'autre, sans onglets.
+ */
+function ProjectSection({
+  title,
+  projects,
+  isLoading,
+  isError,
+  onRetry,
+  emptyTitle,
+  emptyDescription,
+}: {
+  title: string;
+  projects: ProjectSummary[];
+  isLoading: boolean;
+  isError: boolean;
+  onRetry: () => void;
+  emptyTitle: string;
+  emptyDescription: string;
+}) {
   return (
-    <div className="grid gap-4 pt-4 sm:grid-cols-2 lg:grid-cols-3">
-      <Skeleton className="h-32 w-full rounded-xl" />
-      <Skeleton className="h-32 w-full rounded-xl" />
-      <Skeleton className="h-32 w-full rounded-xl" />
-    </div>
+    <section className="flex flex-col gap-3.5">
+      <h2 className="flex items-baseline gap-2.5 text-heading-md font-semibold text-foreground">
+        {title}
+        {!isLoading && !isError && (
+          <span className="text-body-md font-normal text-muted-foreground">
+            {projects.length}
+          </span>
+        )}
+      </h2>
+      {isLoading ? (
+        <ProjectListSkeleton />
+      ) : isError ? (
+        <ErrorState
+          message="Les projets n'ont pas pu être chargés."
+          onRetry={onRetry}
+        />
+      ) : projects.length === 0 ? (
+        <EmptyState
+          icon={PackageOpen}
+          title={emptyTitle}
+          description={emptyDescription}
+        />
+      ) : (
+        <div className={PROJECT_GRID}>
+          {projects.map((project) => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
+        </div>
+      )}
+    </section>
   );
 }
 
@@ -125,86 +162,51 @@ export default function UserProfilePage() {
 
   return (
     <main className="bg-background">
-      <div className="mx-auto max-w-content px-8 pt-12">
-        <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:gap-16">
-          <div className="w-full lg:sticky lg:top-36 lg:w-80 lg:shrink-0">
-            <ProfileHeader
-              user={user}
-              isOwnProfile={isOwnProfile}
-              isSuspended={Boolean(
-                isOwnProfile && currentUser?.accountStatus === "suspended",
-              )}
-              createdCount={created.length}
-              joinedCount={joined.length}
-              privateCount={privateCount}
-              onEdit={() => setEditOpen(true)}
-            />
-          </div>
+      <div className={PROFILE_LAYOUT}>
+        <div className="lg:sticky lg:top-36">
+          <ProfileHeader
+            user={user}
+            isOwnProfile={isOwnProfile}
+            isSuspended={Boolean(
+              isOwnProfile && currentUser?.accountStatus === "suspended",
+            )}
+            canMessage={
+              isAuthenticated && currentUser?.accountStatus !== "suspended"
+            }
+            createdCount={created.length}
+            joinedCount={joined.length}
+            privateCount={privateCount}
+            onEdit={() => setEditOpen(true)}
+          />
+        </div>
 
-          <div className="min-w-0 flex-1">
-            <Tabs defaultValue="created">
-              <div className="border-b border-border">
-                <TabsList>
-                  <TabsTab value="created">Projets créés</TabsTab>
-                  <TabsTab value="joined">Projets rejoints</TabsTab>
-                </TabsList>
-              </div>
-
-              <TabsPanel value="created">
-                {projects.isLoading ? (
-                  <ProjectListSkeleton />
-                ) : projects.isError ? (
-                  <ErrorState
-                    message="Les projets n'ont pas pu être chargés."
-                    onRetry={() => projects.refetch()}
-                  />
-                ) : created.length === 0 ? (
-                  <EmptyState
-                    icon={PackageOpen}
-                    title="Aucun projet public"
-                    description={
-                      isOwnProfile
-                        ? "Tu n'as pas encore de projet public."
-                        : `${displayName} n'a pas encore de projet public.`
-                    }
-                  />
-                ) : (
-                  <div className="grid grid-cols-1 gap-x-5 gap-y-8 pt-8 sm:grid-cols-2 xl:grid-cols-3">
-                    {created.map((project) => (
-                      <ProjectCard key={project.id} project={project} />
-                    ))}
-                  </div>
-                )}
-              </TabsPanel>
-
-              <TabsPanel value="joined">
-                {projects.isLoading ? (
-                  <ProjectListSkeleton />
-                ) : projects.isError ? (
-                  <ErrorState
-                    message="Les projets n'ont pas pu être chargés."
-                    onRetry={() => projects.refetch()}
-                  />
-                ) : joined.length === 0 ? (
-                  <EmptyState
-                    icon={PackageOpen}
-                    title="Aucun projet rejoint"
-                    description={
-                      isOwnProfile
-                        ? "Tu n'as pas encore rejoint de projet public."
-                        : `${displayName} n'a pas encore rejoint de projet public.`
-                    }
-                  />
-                ) : (
-                  <div className="grid grid-cols-1 gap-x-5 gap-y-8 pt-8 sm:grid-cols-2 xl:grid-cols-3">
-                    {joined.map((project) => (
-                      <ProjectCard key={project.id} project={project} />
-                    ))}
-                  </div>
-                )}
-              </TabsPanel>
-            </Tabs>
-          </div>
+        <div className="flex min-w-0 flex-col gap-10">
+          <ProjectSection
+            title={isOwnProfile ? "Tes projets" : "Ses projets"}
+            projects={created}
+            isLoading={projects.isLoading}
+            isError={projects.isError}
+            onRetry={() => void projects.refetch()}
+            emptyTitle="Aucun projet public"
+            emptyDescription={
+              isOwnProfile
+                ? "Tu n'as pas encore de projet public."
+                : `${displayName} n'a pas encore de projet public.`
+            }
+          />
+          <ProjectSection
+            title={isOwnProfile ? "Tu participes à" : "Participe à"}
+            projects={joined}
+            isLoading={projects.isLoading}
+            isError={projects.isError}
+            onRetry={() => void projects.refetch()}
+            emptyTitle="Aucun projet rejoint"
+            emptyDescription={
+              isOwnProfile
+                ? "Tu n'as pas encore rejoint de projet public."
+                : `${displayName} n'a pas encore rejoint de projet public.`
+            }
+          />
         </div>
       </div>
 

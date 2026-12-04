@@ -126,10 +126,12 @@ export function ProjectLayout() {
   const themed = theme !== undefined;
   // `border-[var(--accent-base)]` n'est valide que sous un theme : on ne le
   // passe qu'avec un theme, sinon l'onglet garde `border-foreground`.
-  const accentTabClass = themed
-    ? ({ isActive }: { isActive: boolean }) =>
-        isActive ? "border-[var(--accent-base)]" : undefined
-    : undefined;
+  // Onglets a 18 px, comme ceux de l'accueil.
+  const tabClass = ({ isActive }: { isActive: boolean }) =>
+    cn(
+      "text-heading-md font-semibold",
+      themed && isActive && "border-[var(--accent-base)]",
+    );
 
   return (
     <div
@@ -163,23 +165,17 @@ export function ProjectLayout() {
             className="border-b border-border"
             aria-label="Sections du projet"
           >
-            <div className="flex gap-6">
-              <TabLink to={`/projets/${slug}`} end className={accentTabClass}>
+            <div className="flex gap-7">
+              <TabLink to={`/projets/${slug}`} end className={tabClass}>
                 Aperçu
               </TabLink>
-              <TabLink
-                to={`/projets/${slug}/annonces`}
-                className={accentTabClass}
-              >
+              <TabLink to={`/projets/${slug}/annonces`} className={tabClass}>
                 Annonces
               </TabLink>
-              <TabLink
-                to={`/projets/${slug}/equipe`}
-                className={accentTabClass}
-              >
+              <TabLink to={`/projets/${slug}/equipe`} className={tabClass}>
                 <span className="flex items-center gap-1.5">
                   Équipe
-                  <span className="text-body-sm font-normal text-subtle-foreground">
+                  <span className="text-body-md font-normal text-muted-foreground">
                     {members.length}
                   </span>
                 </span>

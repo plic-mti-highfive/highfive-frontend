@@ -108,6 +108,23 @@ function DialogDescription({
   );
 }
 
+/**
+ * Pied de fenêtre : filet au-dessus, actions alignées à droite (principale en
+ * dernier). Déborde du padding de la fenêtre pour que le filet aille bord à bord.
+ */
+function DialogFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="dialog-footer"
+      className={cn(
+        "-mx-6 -mb-6 mt-6 flex items-center justify-end gap-2 border-t border-border px-6 py-4",
+        className,
+      )}
+      {...props}
+    />
+  );
+}
+
 function DialogClose(
   props: React.ComponentProps<typeof DialogPrimitive.Close>,
 ) {
@@ -122,5 +139,6 @@ export {
   DialogPopup,
   DialogTitle,
   DialogDescription,
+  DialogFooter,
   DialogClose,
 };

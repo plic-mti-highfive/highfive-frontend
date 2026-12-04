@@ -63,8 +63,6 @@ export default function RegisterPage() {
       description="Rejoins la communauté et lance ton premier projet."
       imageUrl="https://images.unsplash.com/photo-1496115965489-21be7e6e59a0"
       onSubmit={handleSubmit}
-      footerText="Tu as déjà un compte ?"
-      footerLink={{ text: "Se connecter", href: "/connexion" }}
     >
       <Field
         label="Pseudo"

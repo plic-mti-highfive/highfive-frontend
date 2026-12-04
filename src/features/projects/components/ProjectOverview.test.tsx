@@ -158,16 +158,16 @@ describe("ProjectOverview", () => {
   it("place les besoins apres l'annonce epinglee par defaut", () => {
     state.announcements = [{ id: "a1", pinned: true, title: "Annonce" }];
     renderOverview(project(undefined, [NEED]));
-    expect(order()).toEqual(["pinned", "L'équipe", "À propos", "comments"]);
+    expect(order()).toEqual(["pinned", "On recherche", "À propos", "comments"]);
     expect(screen.getByText("des velos a preter")).toBeTruthy();
   });
 
   it("place les besoins en tete sans annonce epinglee, et rien sans besoin", () => {
     renderOverview(project(undefined, [NEED]));
-    expect(order()).toEqual(["L'équipe", "À propos", "comments"]);
+    expect(order()).toEqual(["On recherche", "À propos", "comments"]);
     cleanup();
     renderOverview(project());
-    expect(order()).not.toContain("L'équipe");
+    expect(order()).not.toContain("On recherche");
   });
 
   it("suit l'ordre et la visibilite choisis pour les besoins", () => {
@@ -179,7 +179,7 @@ describe("ProjectOverview", () => {
       { id: "comments", visible: true },
     ];
     renderOverview(project({ sections: sections(true), gallery: [] }, [NEED]));
-    expect(order()).toEqual(["À propos", "L'équipe", "comments"]);
+    expect(order()).toEqual(["À propos", "On recherche", "comments"]);
     cleanup();
     renderOverview(project({ sections: sections(false), gallery: [] }, [NEED]));
     expect(order()).toEqual(["À propos", "comments"]);

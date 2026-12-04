@@ -2,7 +2,7 @@ import { useState, type CSSProperties } from "react";
 import { Hand } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import { Avatar, TagPill } from "@shared/ui";
+import { Avatar, TagPill, cardVariants } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
 import { getAccent } from "@shared/lib/accent";
 import { accentAttributes } from "@shared/lib/accentColor";
@@ -24,18 +24,6 @@ function HighfiveCount({ count }: { count: number }) {
       <span className="tabular-nums">{count}</span>
     </span>
   );
-}
-
-const PARTICIPATION_LABEL: Record<ProjectSummary["participation"], string> = {
-  open: "Ouvert à tous",
-  on_request: "Sur demande",
-  on_invite: "Sur invitation",
-};
-
-function participationLabel(project: ProjectSummary): string {
-  return project.visibility === "private"
-    ? "Privé"
-    : PARTICIPATION_LABEL[project.participation];
 }
 
 /**
@@ -81,29 +69,77 @@ function CardCover({
   );
 }
 
+/**
+ * Projet sans bannière : un aplat dans l'accent du projet, à la place de
+ * l'image. Rien n'est écrit dessus en propre : thèmes et textes sont posés
+ * par la carte, au même endroit qu'avec une image.
+ */
+function CardPoster({ className }: { className?: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      data-slot="project-poster"
+      className={cn("bg-[var(--accent-base)]", className)}
+    />
+  );
+}
+
+/** Thèmes du projet, en pastilles posées en haut à gauche de l'image. */
+function MediaTags({ tags, done }: { tags: string[]; done: boolean }) {
+  if (tags.length === 0 && !done) return null;
+  return (
+    <ul className="absolute top-3 left-3 flex flex-wrap gap-1">
+      {done && (
+        <li className="rounded-full bg-card px-2 py-0.5 text-body-sm font-medium text-foreground">
+          Terminé
+        </li>
+      )}
+      {tags.map((label) => (
+        <li
+          key={label}
+          className="rounded-full bg-black/55 px-2 py-0.5 text-body-sm font-medium text-white backdrop-blur-sm"
+        >
+          {label}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Titre souligné au survol de la carte (toutes variantes à image). */
+const TITLE_HOVER =
+  "underline decoration-transparent decoration-1 underline-offset-3 transition-colors group-hover:decoration-current";
+/** L'image ou l'aplat remplit la carte (immobile au survol). */
+const MEDIA_FILL = "absolute inset-0";
+
 export interface ProjectCardProps {
   project: ProjectSummary;
   /**
    * `hero` : "Le projet du moment", une par page. `card` : grille (défaut).
-   * `list` : ligne compacte (ex. "Nouveaux projets"). `top` : ligne classée,
-   * requiert `rank`.
+   * `tile` : tuile de mosaïque qui remplit sa cellule (image ou affiche,
+   * titre posé dessus). `list` : ligne compacte (ex. "Nouveaux projets").
+   * `top` : ligne classée, requiert `rank`.
    */
-  variant?: "card" | "hero" | "list" | "top";
+  variant?: "card" | "hero" | "tile" | "list" | "top";
   /** Position 1-indexée, affichée en grand chiffre pour `variant="top"`. */
   rank?: number;
+  /** `variant="tile"` : grande tuile (titre et accroche plus grands). */
+  featured?: boolean;
   className?: string;
 }
 
 /**
  * Composant le plus important du produit (doc 11 C1) : porte le moment
  * "wow" (doc 01 §5). Un seul lien : la carte entiere (R-NAV5). Refonte :
- * pas de conteneur, l'image (ou l'accroche en citation) porte la carte, puis
- * porteur, compteurs, profils recherches et deux themes.
+ * une seule forme partout (accueil, recherche, profil, 404, projets proches,
+ * apercus) : l'image ou l'aplat de l'accent remplit la carte, deux themes en
+ * pastilles en haut, titre, porteur et premier profil recherche en bas.
  */
 export function ProjectCard({
   project,
   variant = "card",
   rank,
+  featured = false,
   className,
 }: ProjectCardProps) {
   // Couleur choisie par le porteur, sinon teinte hachee depuis l'id du projet.
@@ -229,107 +265,66 @@ export function ProjectCard({
       : undefined;
   const owner = project.owner.displayName ?? project.owner.username;
   const tags = project.tags.map((tagId) => getTagById(tagId)?.label ?? tagId);
-  const shownTags = hero ? tags : tags.slice(0, 2);
+  const shownTags = tags.slice(0, 2);
+
+  const large = featured || hero;
+  const firstNeed = unmetNeeds[0]?.label;
+  // Une seule forme de carte : `tile` remplit sa cellule de grille, `card` et
+  // `hero` tiennent leur propre ratio.
+  const sizing =
+    variant === "tile" ? "min-h-40" : hero ? "aspect-16/9" : "aspect-4/3";
 
   return (
     <article
       {...accent}
-      className={cn("group relative isolate flex min-w-0 flex-col", className)}
+      className={cn(
+        cardVariants({ variant: "media" }),
+        "group min-w-0",
+        sizing,
+        className,
+      )}
     >
       <Link
         to={href}
         aria-label={project.title}
         onMouseEnter={preloadFiche}
         onFocus={preloadFiche}
-        className="absolute inset-0 z-10 rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+        className="absolute inset-0 z-10 rounded-lg outline-none"
       />
-
       {cover ? (
-        <div className="relative aspect-16/10 overflow-hidden rounded-md bg-muted">
-          <CardCover
-            banner={cover}
-            eager={hero}
-            onError={() => setFailedCoverUrl(cover.url)}
-            className="absolute inset-0 transition-transform duration-slow ease-standard group-hover:scale-103"
-          />
-          {/* Accroche révélée au survol : l'image reste muette au repos. */}
-          <p
-            aria-hidden="true"
-            className="absolute inset-x-0 bottom-0 translate-y-1.5 bg-gradient-to-t from-black/75 to-transparent px-3.5 pt-12 pb-3 text-body-sm text-white opacity-0 transition-[opacity,transform] duration-base group-hover:translate-y-0 group-hover:opacity-100"
-          >
-            {project.tagline}
-          </p>
-        </div>
-      ) : (
-        <div className="flex aspect-16/10 items-end rounded-md bg-muted p-5">
-          <q
-            className={cn(
-              "font-medium text-foreground",
-              hero ? "text-heading-lg" : "text-heading-md line-clamp-4",
-            )}
-          >
-            {project.tagline}
-          </q>
-        </div>
-      )}
-
-      <div className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-2.5 gap-y-0.5 pt-3">
-        <Avatar
-          name={owner}
-          src={project.owner.avatar}
-          size="md"
-          className="row-span-3"
+        <CardCover
+          banner={cover}
+          eager={large}
+          onError={() => setFailedCoverUrl(cover.url)}
+          className={MEDIA_FILL}
         />
+      ) : (
+        <CardPoster className={MEDIA_FILL} />
+      )}
+      <MediaTags tags={shownTags} done={project.state === "done"} />
+      {/* Même bloc texte sur image et sur aplat : titre, porteur, besoin. */}
+      <div className="absolute inset-x-0 bottom-0 flex flex-col gap-1 bg-gradient-to-t from-black/75 to-transparent px-4 pt-14 pb-4 text-white">
         <h3
           className={cn(
-            "font-semibold text-foreground underline decoration-transparent decoration-1 underline-offset-3 transition-colors group-hover:decoration-current",
-            hero ? "text-heading-md" : "text-body-lg leading-snug",
+            "text-balance",
+            TITLE_HOVER,
+            large ? "text-heading-lg" : "text-heading-md",
           )}
         >
           {project.title}
         </h3>
-        <p className="text-body-sm text-muted-foreground">
-          {owner} · {participationLabel(project).toLowerCase()}
-        </p>
-        <p className="text-body-sm text-muted-foreground">
-          {project.membersCount}{" "}
-          {project.membersCount > 1 ? "membres" : "membre"} ·{" "}
-          {project.highfiveCount} highfive
-          {project.highfiveCount > 1 ? "s" : ""}
-        </p>
-
-        {hero && cover && (
-          <p className="col-start-2 mt-1.5 text-body-md text-muted-foreground">
+        {large && (
+          <p className="line-clamp-2 text-body-md opacity-85">
             {project.tagline}
           </p>
         )}
-
-        {unmetNeeds.length > 0 && (
-          <p className="col-start-2 mt-1.5 text-body-sm text-muted-foreground">
-            On recherche{" "}
-            {unmetNeeds.slice(0, hero ? 3 : 2).map((need, index, list) => (
-              <span key={need.label}>
-                <span className="font-medium text-foreground">
-                  {need.label}
-                </span>
-                {index < list.length - 1 ? ", " : ""}
-              </span>
-            ))}
-            {unmetNeeds.length > (hero ? 3 : 2) &&
-              ` +${unmetNeeds.length - (hero ? 3 : 2)}`}
-          </p>
-        )}
-
-        {tags.length > 0 && (
-          <div className="col-start-2 mt-2 flex flex-wrap gap-1">
-            {shownTags.map((label) => (
-              <TagPill key={label} label={label} size="xs" />
-            ))}
-            {tags.length > shownTags.length && (
-              <TagPill label={`+${tags.length - shownTags.length}`} size="xs" />
-            )}
-          </div>
-        )}
+        <p className="mt-1 flex items-center gap-2 text-body-sm opacity-85">
+          <Avatar name={owner} src={project.owner.avatar} size="sm" />
+          <span className="truncate">
+            {owner}
+            {firstNeed && ` · cherche ${firstNeed.toLowerCase()}`}
+          </span>
+        </p>
       </div>
     </article>
   );

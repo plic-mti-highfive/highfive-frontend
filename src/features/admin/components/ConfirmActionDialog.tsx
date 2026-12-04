@@ -7,6 +7,7 @@ import {
   DialogPopup,
   DialogTitle,
   Spinner,
+  DialogFooter,
 } from "@shared/ui";
 
 /**
@@ -49,7 +50,7 @@ export function ConfirmActionDialog({
         <DialogTitle>{title}</DialogTitle>
         {description && <DialogDescription>{description}</DialogDescription>}
         {children && <div className="mt-4 flex flex-col gap-3">{children}</div>}
-        <div className="mt-6 flex items-center justify-end gap-2">
+        <DialogFooter>
           <Button
             variant="outline"
             onClick={() => onOpenChange(false)}
@@ -65,7 +66,7 @@ export function ConfirmActionDialog({
             {pending && <Spinner size="sm" />}
             {confirmLabel}
           </Button>
-        </div>
+        </DialogFooter>
       </DialogPopup>
     </Dialog>
   );

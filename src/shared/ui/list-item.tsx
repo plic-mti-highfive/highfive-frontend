@@ -9,7 +9,7 @@ export interface ListItemProps extends React.ComponentProps<"button"> {
   trailing?: React.ReactNode;
   /** Ligne actuellement selectionnee (conversation ouverte...). */
   active?: boolean;
-  /** Fait ressortir la ligne (non lue) via un pastille + un fond teinte. */
+  /** Fait ressortir la ligne (non lue) via une pastille. */
   unread?: boolean;
 }
 
@@ -36,7 +36,6 @@ function ListItem({
       className={cn(
         "flex w-full items-center gap-3 rounded-md px-3 py-2.5 text-left transition-colors duration-fast outline-none cursor-pointer hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring/50",
         active && "bg-muted",
-        unread && !active && "bg-brand-soft/40",
         className,
       )}
       {...props}

@@ -1,4 +1,5 @@
-import { Avatar, IconButton } from "@shared/ui";
+import { Avatar, IconButton, cardVariants } from "@shared/ui";
+import { cn } from "@shared/lib/cn";
 import {
   DropdownMenu,
   DropdownMenuTrigger,
@@ -14,10 +15,19 @@ import type { AnnouncementWithAuthor } from "@/api/announcements";
 const DAY = new Intl.DateTimeFormat("fr-FR", { day: "numeric" });
 const MONTH = new Intl.DateTimeFormat("fr-FR", { month: "short" });
 
+/** Pastille « Épinglée », commune à la liste des annonces et à son rappel. */
+export function PinnedPill() {
+  return (
+    <span className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-0.5 text-body-sm font-medium text-muted-foreground">
+      <Pin aria-hidden className="size-3" />
+      Épinglée
+    </span>
+  );
+}
+
 /**
- * Une annonce (doc 13 E-11), en entree de journal (refonte) : la date en
- * colonne, titre, corps, auteur, actions du porteur+. Pas de cadre : les
- * entrees sont separees par un filet (`ProjectNewsPage`).
+ * Une annonce (doc 13 E-11) : la date en colonne, titre, corps, auteur,
+ * actions du porteur+. Même cadre que les autres cartes du site.
  */
 export function AnnouncementCard({
   announcement,
@@ -41,7 +51,12 @@ export function AnnouncementCard({
     announcement.author.displayName ?? announcement.author.username;
 
   return (
-    <article className="grid grid-cols-[4.5rem_minmax(0,1fr)_auto] gap-x-6 py-6">
+    <article
+      className={cn(
+        cardVariants(),
+        "grid grid-cols-[4.5rem_minmax(0,1fr)_auto] gap-x-6 p-5",
+      )}
+    >
       <time
         dateTime={announcement.publishedAt}
         title={formatExactDateTime(announcement.publishedAt)}
@@ -56,12 +71,7 @@ export function AnnouncementCard({
       <div className="min-w-0">
         <h3 className="flex flex-wrap items-center gap-2 text-heading-md font-semibold text-foreground">
           {announcement.title}
-          {announcement.pinned && (
-            <span className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-0.5 text-body-sm font-medium text-muted-foreground">
-              <Pin aria-hidden className="size-3" />
-              Épinglée
-            </span>
-          )}
+          {announcement.pinned && <PinnedPill />}
         </h3>
         <p className="mt-1.5 max-w-prose whitespace-pre-wrap text-body-md text-foreground">
           {announcement.body}

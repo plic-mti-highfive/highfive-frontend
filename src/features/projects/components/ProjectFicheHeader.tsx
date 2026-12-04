@@ -29,7 +29,7 @@ export function ProjectFicheHeader({
 }) {
   return (
     <div className="@container">
-      <div className="grid grid-cols-1 gap-10 @4xl:grid-cols-[23rem_minmax(0,1fr)] @4xl:gap-16">
+      <div className="grid grid-cols-1 gap-10 @4xl:grid-cols-[19rem_minmax(0,1fr)] @4xl:gap-12">
         <aside className="@4xl:sticky @4xl:top-24 @4xl:self-start">
           <ProjectHeader
             project={project}

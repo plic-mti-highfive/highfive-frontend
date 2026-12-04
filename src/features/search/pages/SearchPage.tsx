@@ -99,8 +99,12 @@ export function SearchPage() {
 
   useDocumentTitle(q ? `Résultats pour « ${q} »` : "Recherche");
 
+  const [extraPages, setExtraPages] = useState(0);
+  const limit = Math.min(20 + extraPages * 20, 100);
+
   const results = useSearch(
     {
+      limit: extraPages > 0 ? limit : undefined,
       q: q || undefined,
       types: [TYPE_TO_DOMAIN[activeType]],
       tags: activeTags.length ? activeTags : undefined,
@@ -113,6 +117,7 @@ export function SearchPage() {
   const trendingTags = useTrendingTags();
 
   function updateParams(patch: Record<string, string | null>) {
+    setExtraPages(0);
     const next = new URLSearchParams(searchParams);
     for (const [key, value] of Object.entries(patch)) {
       if (value === null || value === "") next.delete(key);
@@ -311,11 +316,24 @@ export function SearchPage() {
         <>
           {activeType === "projets" &&
             (projectItems.length > 0 ? (
-              <div className="grid grid-cols-1 gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-                {projectItems.map((project) => (
-                  <ProjectCard key={project.id} project={project} />
-                ))}
-              </div>
+              <>
+                <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {projectItems.map((project) => (
+                    <ProjectCard key={project.id} project={project} />
+                  ))}
+                </div>
+                {results.data?.projects?.nextCursor && limit < 100 && (
+                  <div className="mt-10 flex justify-center">
+                    <Button
+                      variant="outline"
+                      onClick={() => setExtraPages((n) => n + 1)}
+                      disabled={results.isFetching}
+                    >
+                      Afficher plus de projets
+                    </Button>
+                  </div>
+                )}
+              </>
             ) : (
               <EmptyState
                 title="Aucun projet trouvé"

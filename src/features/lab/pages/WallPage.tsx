@@ -40,6 +40,21 @@ const SHAPE_TYPE_LABEL: Record<string, string> = {
   embed: "Contenu intégré",
 };
 
+/** Nombre de personnes présentes sur le Mur (soi compris), suivi via l'awareness Yjs. */
+function usePresenceCount(awareness: WallSync["awareness"]): number {
+  const [count, setCount] = useState(1);
+
+  useEffect(() => {
+    if (!awareness) return;
+    const update = () => setCount(Math.max(1, awareness.getStates().size));
+    update();
+    awareness.on("change", update);
+    return () => awareness.off("change", update);
+  }, [awareness]);
+
+  return count;
+}
+
 function useIsMobile(): boolean {
   const [isMobile, setIsMobile] = useState(
     () =>
@@ -75,8 +90,8 @@ function describeShape(editor: Editor, shape: TLShape): string {
 /**
  * Mur (`/projets/:slug/lab/mur`, doc 04 §10, V2-10) : un seul espace
  * tldraw, partagé en temps réel entre les membres via le service canvas
- * (Yjs/Hocuspocus, `useWallSync`) et persisté côté serveur. Le bandeau reflète
- * l'état réel de la connexion (jamais de faux « synchronisé »).
+ * (Yjs/Hocuspocus, `useWallSync`) et persisté côté serveur. Bandeau et pastille
+ * reflètent l'état réel de la connexion (jamais de faux « synchronisé »).
  *
  * Deux façons de créer des étapes depuis le Mur : convertir la sélection
  * (un élément = une étape, sans IA) ou « Suggérer des tâches (IA) » (le core
@@ -109,6 +124,7 @@ export default function WallPage() {
   }, [editor, readOnly]);
 
   const awareness = sync.awareness;
+  const presenceCount = usePresenceCount(awareness);
   const meId = me?.id;
   const meName = me?.displayName ?? me?.username;
   useEffect(() => {
@@ -214,26 +230,43 @@ export default function WallPage() {
           </div>
         )}
 
-        {!readOnly && sync.status === "ready" && (
-          <div className="pointer-events-none absolute bottom-20 right-3 z-10 flex flex-col items-end gap-2">
-            <Button
-              className="pointer-events-auto shadow-overlay"
-              size="sm"
-              variant="outline"
-              onClick={openSuggestDialog}
-            >
-              Suggérer des étapes (IA)
-            </Button>
-            <Button
-              className="pointer-events-auto shadow-overlay"
-              size="sm"
-              disabled={selectedIds.length === 0}
-              onClick={openConvertDialog}
-            >
-              Convertir la sélection en étapes
-              {selectedIds.length > 0 ? ` (${selectedIds.length})` : ""}
+        {!readOnly && sync.status === "ready" && selectedIds.length > 0 && (
+          <div className="absolute top-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 rounded-xl border border-border bg-card py-1 pr-1 pl-4 text-body-md font-medium text-foreground shadow-overlay">
+            <span>
+              {selectedIds.length === 1
+                ? "1 élément sélectionné"
+                : `${selectedIds.length} éléments sélectionnés`}
+            </span>
+            <Button size="sm" onClick={openConvertDialog}>
+              Convertir en étapes
             </Button>
           </div>
+        )}
+
+        {!readOnly && sync.status === "ready" && (
+          <Button
+            className="absolute right-3 bottom-16 z-10 shadow-overlay"
+            size="sm"
+            variant="outline"
+            onClick={openSuggestDialog}
+          >
+            Suggérer des étapes (IA)
+          </Button>
+        )}
+
+        {sync.status === "ready" && sync.connection !== "offline" && (
+          <p
+            role="status"
+            className="pointer-events-none absolute right-3 bottom-3 z-10 flex h-10 items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-body-sm text-muted-foreground shadow-overlay"
+          >
+            <span
+              aria-hidden
+              className="size-2 rounded-full bg-success-border"
+            />
+            {presenceCount === 1
+              ? "Enregistré · toi seul·e sur le Mur"
+              : `Enregistré · ${presenceCount} personnes sur le Mur`}
+          </p>
         )}
       </div>
 
@@ -294,7 +327,7 @@ function apiMessage(error: unknown): string {
   return "Une erreur est survenue. Réessaie dans un instant.";
 }
 
-/** État honnête de la synchronisation (connexion, hors ligne, erreur). */
+/** État honnête de la synchronisation : bandeau seulement en cas de souci (connexion, hors ligne) ; l'état normal est la pastille du canevas. */
 function SyncBanner({ sync }: { sync: WallSync }) {
   if (sync.status === "loading") {
     return (
@@ -323,12 +356,5 @@ function SyncBanner({ sync }: { sync: WallSync }) {
       </div>
     );
   }
-  return (
-    <p
-      role="status"
-      className="shrink-0 border-b border-success-border/30 bg-success-bg px-4 py-2 text-body-sm text-success-fg"
-    >
-      Mur partagé : les modifications sont synchronisées en temps réel.
-    </p>
-  );
+  return null;
 }

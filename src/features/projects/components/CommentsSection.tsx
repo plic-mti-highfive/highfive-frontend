@@ -1,7 +1,15 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
-import { Button, ErrorState, Section, Skeleton, Textarea } from "@shared/ui";
+import {
+  Button,
+  ErrorState,
+  Section,
+  Skeleton,
+  Textarea,
+  cardVariants,
+} from "@shared/ui";
+import { cn } from "@shared/lib/cn";
 import {
   useComments,
   useCreateComment,
@@ -59,14 +67,18 @@ export function CommentsSection({
   }
 
   return (
-    <Section title={`Commentaires (${visibleCount})`}>
+    <Section title="Commentaires" titleSize="lg" count={visibleCount}>
       {isAuthenticated ? (
-        <div className="flex flex-col gap-2">
+        <div
+          className={cn(cardVariants(), "flex flex-col gap-2 p-3 shadow-media")}
+        >
           <Textarea
             value={body}
             maxLength={1000}
-            rows={3}
-            placeholder="Écrire un commentaire…"
+            rows={2}
+            aria-label="Écrire un commentaire"
+            className="bg-background"
+            placeholder="Écrire un commentaire"
             onChange={(event) => setBody(event.target.value)}
           />
           <div className="flex justify-end">

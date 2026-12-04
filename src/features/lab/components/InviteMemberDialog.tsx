@@ -13,6 +13,7 @@ import {
   Field,
   Input,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 
 /** Rôles proposables par invitation (R-I2) : jamais `owner`, il y en a exactement un (R-M1). */
@@ -180,7 +181,7 @@ export function InviteMemberDialog({
             </p>
           )}
 
-          <div className="flex justify-end gap-2">
+          <DialogFooter>
             <Button
               type="button"
               variant="ghost"
@@ -194,7 +195,7 @@ export function InviteMemberDialog({
             >
               {createInvitation.isPending ? "Envoi…" : "Envoyer l'invitation"}
             </Button>
-          </div>
+          </DialogFooter>
         </form>
       </DialogPopup>
     </Dialog>

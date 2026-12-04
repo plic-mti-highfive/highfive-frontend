@@ -54,6 +54,8 @@ const WORKSPACE_PATHS = [
 export function SiteLayout() {
   const { pathname } = useLocation();
   const showThemes = !WORKSPACE_PATHS.some((re) => re.test(pathname));
+  // La messagerie occupe toute la hauteur sous l'en-tête : pas de pied de page.
+  const showFooter = !/^\/messages/.test(pathname);
 
   useEffect(() => {
     preloadMainPagesWhenIdle();
@@ -72,7 +74,7 @@ export function SiteLayout() {
             <Outlet />
           </Suspense>
         </div>
-        <SiteFooter />
+        {showFooter && <SiteFooter />}
         <SiteMobileTabBar />
       </div>
     </ShellThemeProvider>

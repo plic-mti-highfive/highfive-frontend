@@ -10,6 +10,7 @@ import {
   RadioGroup,
   Spinner,
   Textarea,
+  DialogFooter,
 } from "@shared/ui";
 import { ApiError } from "@/api/client";
 import { useCreateReport } from "@/api/queries/reports";
@@ -109,7 +110,7 @@ export function ReportDialog({
           </p>
         )}
 
-        <div className="mt-6 flex items-center justify-end gap-2">
+        <DialogFooter>
           <Button
             variant="outline"
             onClick={() => onOpenChange(false)}
@@ -121,7 +122,7 @@ export function ReportDialog({
             {createReport.isPending && <Spinner size="sm" />}
             Envoyer le signalement
           </Button>
-        </div>
+        </DialogFooter>
       </DialogPopup>
     </Dialog>
   );

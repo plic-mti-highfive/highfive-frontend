@@ -10,8 +10,9 @@ import {
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import type { NotificationSummary } from "@/domain";
-import { Avatar, ListItem } from "@shared/ui";
-import { formatExactDateTime, formatRelativeDate } from "@shared/lib/dates";
+import { Avatar } from "@shared/ui";
+import { cn } from "@shared/lib/cn";
+import { formatExactDateTime, formatTime } from "@shared/lib/dates";
 import {
   actionPhrase,
   formatActors,
@@ -48,7 +49,6 @@ export function NotificationItem({
 }: NotificationItemProps) {
   const navigate = useNavigate();
   const Icon = ICON_BY_TYPE[notification.type];
-  const primaryActor = notification.actors[0];
   const label = targetLabel(notification.target);
 
   function handleActivate() {
@@ -56,37 +56,61 @@ export function NotificationItem({
     navigate(targetHref(notification.target));
   }
 
+  // Jusqu'a trois visages : le premier acteur devant, les suivants derriere.
+  const faces = notification.actors.slice(0, 3);
+
   return (
-    <ListItem
-      unread={!notification.read}
+    <button
+      type="button"
       onClick={handleActivate}
-      className={compact ? "px-3 py-2" : undefined}
-      leading={
-        <span className="relative shrink-0">
-          <Avatar
-            name={primaryActor?.displayName ?? primaryActor?.username ?? "?"}
-            src={primaryActor?.avatar}
-            size={compact ? "sm" : "md"}
-          />
-          <span className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full border border-border bg-card text-muted-foreground">
-            <Icon size={11} strokeWidth={2.5} />
-          </span>
-        </span>
-      }
+      className={cn(
+        "flex w-full cursor-pointer items-center gap-3.5 text-left transition-colors duration-fast outline-none focus-visible:outline-3 focus-visible:-outline-offset-3 focus-visible:outline-ring",
+        compact ? "px-3 py-2" : "px-4 py-3.5",
+        notification.read
+          ? "hover:bg-muted"
+          : "bg-brand-soft/60 hover:bg-brand-soft",
+      )}
     >
-      <p className="text-body-md text-foreground">
+      <span className="relative flex shrink-0">
+        <span className="flex -space-x-2.5">
+          {faces.map((actor) => (
+            <Avatar
+              key={actor.id}
+              name={actor.displayName ?? actor.username}
+              src={actor.avatar}
+              size={compact ? "sm" : "lg"}
+              className="shrink-0 ring-2 ring-card"
+            />
+          ))}
+        </span>
+        <span className="absolute -right-1 -bottom-1 flex size-5 items-center justify-center rounded-full border border-border bg-card text-muted-foreground">
+          <Icon size={11} strokeWidth={2.5} />
+        </span>
+      </span>
+      <span className="min-w-0 flex-1 text-body-md text-foreground">
         <span className="font-semibold">
           {formatActors(notification.actors)}
         </span>{" "}
         {actionPhrase(notification.type, notification.actors.length > 1)}
-        {label && <> {label}</>}
-      </p>
-      <p
-        className="mt-0.5 text-body-sm text-muted-foreground"
+        {label && (
+          <>
+            {" "}
+            <span className="font-semibold">{label}</span>
+          </>
+        )}
+      </span>
+      <time
+        dateTime={notification.createdAt}
         title={formatExactDateTime(notification.createdAt)}
+        className="shrink-0 text-body-sm text-muted-foreground"
       >
-        {formatRelativeDate(notification.createdAt)}
-      </p>
-    </ListItem>
+        {formatTime(notification.createdAt)}
+      </time>
+      {!notification.read && (
+        <span className="size-2 shrink-0 rounded-full bg-brand">
+          <span className="sr-only">Non lue</span>
+        </span>
+      )}
+    </button>
   );
 }

@@ -8,23 +8,23 @@
 
 /* shadcn semantic tokens */
 :root {
-  --background: #faf7f0;
+  --background: #f5eee1;
   --foreground: #1e1b17;
-  --card: #fffdf8;
+  --card: #fffbf3;
   --card-foreground: #1e1b17;
-  --popover: #fffdf8;
+  --popover: #fffbf3;
   --popover-foreground: #1e1b17;
   --primary: #1e1b17;
   --primary-foreground: #faf7f0;
-  --secondary: #f2ecdf;
+  --secondary: #ebe2d0;
   --secondary-foreground: #1e1b17;
-  --muted: #f2ecdf;
+  --muted: #ebe2d0;
   --muted-foreground: #625c52;
-  --accent: #f2ecdf;
+  --accent: #ebe2d0;
   --accent-foreground: #1e1b17;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: #faf7f0;
-  --border: #e6dfd0;
+  --border: #ddd2bd;
   --input: #908d88;
   --ring: #1e1b17;
   --radius: 0.5rem;
@@ -34,16 +34,16 @@
   --brand-foreground: #ffffff;
   --brand-soft: #fbe3ec;
   --subtle-foreground: #6e675b;
-  --track: #e9e2d3;
-  --sidebar: #f2ecdf;
+  --track: #e2d8c4;
+  --sidebar: #ebe2d0;
   --sidebar-foreground: #1e1b17;
   --sidebar-primary: #1e1b17;
   --sidebar-primary-foreground: #faf7f0;
-  --sidebar-accent: #f2ecdf;
+  --sidebar-accent: #ebe2d0;
   --sidebar-accent-foreground: #1e1b17;
-  --sidebar-border: #e6dfd0;
+  --sidebar-border: #ddd2bd;
   --sidebar-ring: #1e1b17;
-  --chart-1: #e6dfd0;
+  --chart-1: #ddd2bd;
   --chart-2: #908d88;
   --chart-3: #625c52;
   --chart-4: #3b362f;
@@ -58,6 +58,9 @@
     0 4px 16px -4px rgb(0 0 0 / 0.15), 0 0 0 2px var(--card-accent, transparent);
   --elevation-overlay:
     0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  /* Images et affiches de projet : ombre chaude qui les détache du crème. */
+  --elevation-media:
+    0 1px 2px rgb(70 45 20 / 0.1), 0 12px 26px -16px rgb(70 45 20 / 0.4);
 
   /* Statuts (valeurs brutes, aliasées en --color-<statut>-* dans @theme).
      Mappés sur la roue existante : success=apple, warning=orange, info=sky,
@@ -124,6 +127,8 @@
     0 4px 16px -4px rgb(0 0 0 / 0.45), 0 0 0 2px var(--card-accent, transparent);
   --elevation-overlay:
     0 10px 15px -3px rgb(0 0 0 / 0.35), 0 4px 6px -4px rgb(0 0 0 / 0.35);
+  /* En sombre, le contraste suffit : pas d'ombre sous les images. */
+  --elevation-media: none;
 
   /* Statuts : étapes mid/deeper pour rester lisibles sur fond sombre, même
      mécanique que le reste de la roue (cf. DESIGN.md). */
@@ -143,6 +148,11 @@
   --font-sans: "Geist Variable", sans-serif;
 
   /* Tailles de texte */
+  --text-display-hero: 120px;
+  --text-display-hero--line-height: 1;
+  --text-display-hero--letter-spacing: -0.04em;
+  --text-display-hero--font-weight: 900;
+
   --text-display-xl: 52px;
   --text-display-xl--line-height: 1;
   --text-display-xl--letter-spacing: -0.025em;
@@ -279,6 +289,7 @@
   --shadow-lift: var(--elevation-lift);
   --shadow-lift-lg: var(--elevation-lift-lg);
   --shadow-overlay: var(--elevation-overlay);
+  --shadow-media: var(--elevation-media);
 
   /* -- Motion --
      ease-* rejoint l'espace de noms Tailwind (utilitaires ease-standard/emphasized) ;
@@ -409,6 +420,11 @@
   height: calc(100dvh - var(--offset-shell-header));
 }
 
+/* Hauteur de rangée de la mosaïque de Découvrir (une tuile = 13rem). */
+@utility auto-rows-tile {
+  grid-auto-rows: calc(var(--spacing) * 52);
+}
+
 @utility duration-slow {
   transition-duration: var(--duration-slow);
 }
@@ -424,6 +440,12 @@
    --pa-* calculees par `src/shared/lib/accentColor.ts` (contraste garanti
    pour chaque theme). Memes variables que `data-accent`, donc memes
    consommateurs (Card, ProjectCard, liens, puces...). */
+/* Affiche d'un projet sans bannière : fond = accent, texte = accent assombri
+   (même teinte, contraste de grand texte garanti sur les six accents). */
+[data-accent],
+[data-accent-custom] {
+  --accent-poster-ink: color-mix(in oklab, var(--accent-base) 32%, black);
+}
 [data-accent-custom] {
   --accent-base: var(--pa-base);
   --accent-light: var(--pa-surface);

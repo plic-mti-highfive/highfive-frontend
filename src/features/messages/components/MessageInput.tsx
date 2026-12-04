@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { Paperclip, Send, X } from "lucide-react";
 import { ApiError } from "@/api/client";
-import { IconButton, Spinner, Textarea } from "@shared/ui";
+import { Button, IconButton, Spinner, Textarea } from "@shared/ui";
 import { attachmentError, formatFileSize } from "../lib/attachments";
 
 export interface MessageDraft {
@@ -63,7 +63,7 @@ export function MessageInput({
   }
 
   return (
-    <div className="border-t border-border p-3">
+    <div className="shrink-0 border-t border-border bg-card px-4 py-3">
       {disabled && disabledReason && (
         <p className="mb-2 text-body-sm text-muted-foreground">
           {disabledReason}
@@ -106,43 +106,49 @@ export function MessageInput({
             if (next) pickFile(next);
           }}
         />
-        <IconButton
-          aria-label="Joindre un fichier"
-          onClick={() => fileInputRef.current?.click()}
-          disabled={disabled || sending}
-        >
-          <Paperclip size={18} />
-        </IconButton>
-        <Textarea
-          ref={textareaRef}
-          value={body}
-          onChange={(e) => setBody(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" && !e.shiftKey) {
-              e.preventDefault();
-              void submit();
-            }
-          }}
-          onPaste={(e) => {
-            const pasted = e.clipboardData.files[0];
-            if (pasted) {
-              e.preventDefault();
-              pickFile(pasted);
-            }
-          }}
-          placeholder="Écris ton message…"
-          rows={1}
-          maxLength={4000}
-          disabled={disabled}
-          className="max-h-30 flex-1 resize-none"
-        />
-        <IconButton
+        <div className="flex min-h-12 min-w-0 flex-1 items-end gap-1 rounded-md border border-input bg-background pr-1.5 pl-1 transition-shadow focus-within:border-ring focus-within:ring-3 focus-within:ring-brand-soft">
+          <Textarea
+            ref={textareaRef}
+            value={body}
+            onChange={(e) => setBody(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && !e.shiftKey) {
+                e.preventDefault();
+                void submit();
+              }
+            }}
+            onPaste={(e) => {
+              const pasted = e.clipboardData.files[0];
+              if (pasted) {
+                e.preventDefault();
+                pickFile(pasted);
+              }
+            }}
+            placeholder="Écris ton message…"
+            rows={1}
+            maxLength={4000}
+            disabled={disabled}
+            className="max-h-30 min-h-0 flex-1 resize-none border-0 bg-transparent py-3.5 shadow-none focus-visible:ring-0"
+          />
+          <IconButton
+            aria-label="Joindre un fichier"
+            className="mb-1.5"
+            onClick={() => fileInputRef.current?.click()}
+            disabled={disabled || sending}
+          >
+            <Paperclip size={18} />
+          </IconButton>
+        </div>
+        <Button
+          variant="brand"
+          size="icon-lg"
+          className="size-12"
           aria-label="Envoyer"
           onClick={() => void submit()}
           disabled={!canSend}
         >
           {sending ? <Spinner size="sm" /> : <Send size={18} />}
-        </IconButton>
+        </Button>
       </div>
     </div>
   );

@@ -1,17 +1,55 @@
-import { Plus } from "lucide-react";
-
-import { Avatar, Section } from "@shared/ui";
+import { Avatar, Section, cardVariants } from "@shared/ui";
+import { cn } from "@shared/lib/cn";
 import type { TeamMember } from "@/api/memberships";
-import type { Need } from "@/domain";
+import { getTagById, type Need } from "@/domain";
 import { ROLE_LABEL } from "../lib/labels";
 
 const MAX_MEMBERS = 9;
 
+/** « On recherche » : les besoins ouverts en cartes. Rien s'il n'y en a pas. */
+export function OpenNeeds({ needs }: { needs: Need[] }) {
+  const open = needs.filter((need) => !need.fulfilled);
+  if (open.length === 0) return null;
+  return (
+    <Section title="On recherche" titleSize="lg" count={open.length}>
+      <ul className="grid gap-2.5 sm:grid-cols-2">
+        {open.map((need) => {
+          const tag = need.tagId ? getTagById(need.tagId) : undefined;
+          return (
+            <li
+              key={need.id}
+              className={cn(
+                cardVariants(),
+                "flex items-center gap-3 px-4 py-3.5 shadow-media",
+              )}
+            >
+              <span
+                aria-hidden
+                className="size-2.5 shrink-0 rounded-xs bg-brand"
+              />
+              <span className="min-w-0">
+                <span className="block text-body-md font-semibold text-foreground">
+                  {need.label}
+                </span>
+                {tag && (
+                  <span className="block text-body-sm text-muted-foreground">
+                    {tag.label}
+                  </span>
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </Section>
+  );
+}
+
 /**
- * « L'equipe » (refonte, d'apres « Fiche · Equipe ») : ce qui est propre a
- * HighFive, une equipe qui se forme. Membres et profils recherches sont les
- * places d'une meme grille ; les places ouvertes en pointilles. Les besoins
- * pourvus ne sont pas repetes (le membre est deja dans la grille).
+ * « On recherche » puis « L'équipe » : les profils recherchés en cartes
+ * (pastille rose, thème du besoin), l'équipe en petites cartes (avatar, nom,
+ * rôle). Mêmes cartes papier que le reste du site. Les besoins pourvus ne
+ * sont pas répétés (le membre est déjà dans l'équipe).
  */
 export function ProjectNeeds({
   needs,
@@ -22,64 +60,40 @@ export function ProjectNeeds({
 }) {
   const open = needs.filter((need) => !need.fulfilled);
   if (members.length === 0 && open.length === 0) return null;
-
   const shown = members.slice(0, MAX_MEMBERS);
-  const summary = [
-    `${members.length} ${members.length > 1 ? "membres" : "membre"}`,
-    open.length > 0 &&
-      `${open.length} ${open.length > 1 ? "places ouvertes" : "place ouverte"}`,
-  ]
-    .filter(Boolean)
-    .join(", ");
 
   return (
-    <Section
-      title="L'équipe"
-      titleSize="lg"
-      actions={
-        <span className="text-body-md text-muted-foreground">{summary}</span>
-      }
-    >
-      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-        {shown.map((member) => (
-          <li
-            key={member.userId}
-            className="flex min-h-32 flex-col items-center gap-0.5 rounded-xl border border-border bg-card px-3 pt-4 pb-3.5 text-center"
-          >
-            <Avatar
-              name={member.user.displayName ?? member.user.username}
-              src={member.user.avatar}
-              size="xl"
-              className="mb-2"
-            />
-            <span className="text-body-sm font-semibold leading-snug text-foreground">
-              {member.user.displayName ?? member.user.username}
-            </span>
-            <span className="text-body-sm text-muted-foreground">
-              {ROLE_LABEL[member.role].toLowerCase()}
-            </span>
-          </li>
-        ))}
-        {open.map((need) => (
-          <li
-            key={need.id}
-            className="flex min-h-32 flex-col items-center gap-0.5 rounded-xl border-2 border-dashed border-input px-3 pt-4 pb-3.5 text-center"
-          >
-            <span
-              aria-hidden
-              className="mb-2 flex size-14 items-center justify-center rounded-full bg-brand-soft text-brand"
-            >
-              <Plus className="size-5" />
-            </span>
-            <span className="text-body-sm font-medium leading-snug text-foreground">
-              {need.label}
-            </span>
-            <span className="text-body-sm font-medium text-brand">
-              On recherche
-            </span>
-          </li>
-        ))}
-      </ul>
-    </Section>
+    <div className="flex flex-col gap-12">
+      <OpenNeeds needs={needs} />
+
+      {members.length > 0 && (
+        <Section title="L'équipe" titleSize="lg" count={members.length}>
+          <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
+            {shown.map((member) => {
+              const name = member.user.displayName ?? member.user.username;
+              return (
+                <li
+                  key={member.userId}
+                  className={cn(
+                    cardVariants(),
+                    "flex items-center gap-3 px-3.5 py-3 shadow-media",
+                  )}
+                >
+                  <Avatar name={name} src={member.user.avatar} size="lg" />
+                  <span className="min-w-0">
+                    <span className="block truncate text-body-md font-semibold text-foreground">
+                      {name}
+                    </span>
+                    <span className="block text-body-sm text-muted-foreground">
+                      {ROLE_LABEL[member.role].toLowerCase()}
+                    </span>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </Section>
+      )}
+    </div>
   );
 }

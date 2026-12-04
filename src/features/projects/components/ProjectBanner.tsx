@@ -28,7 +28,7 @@ export function ProjectBanner({
   const label = `Agrandir la bannière : ${banner.alt}`;
 
   return (
-    <figure className="overflow-hidden rounded-xl bg-muted">
+    <figure className="overflow-hidden rounded-lg bg-muted shadow-media">
       <button
         type="button"
         aria-label={label}

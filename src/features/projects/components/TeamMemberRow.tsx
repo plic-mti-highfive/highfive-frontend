@@ -7,6 +7,7 @@ import {
   Badge,
   DropdownMenu,
   DropdownMenuItem,
+  DropdownMenuSeparator,
   DropdownMenuPopup,
   DropdownMenuPortal,
   DropdownMenuPositioner,
@@ -65,7 +66,7 @@ export function TeamMemberRow({
   );
 
   return (
-    <li className="flex items-center gap-3 py-3">
+    <li className="flex items-center gap-3 px-4 py-3">
       <Avatar name={name} src={user.avatar} size="lg" />
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
@@ -111,9 +112,7 @@ export function TeamMemberRow({
                   Envoyer un message
                 </DropdownMenuItem>
               )}
-              {hasManagement && (
-                <div role="separator" className="my-1 h-px bg-border" />
-              )}
+              {hasManagement && <DropdownMenuSeparator />}
               {roleChoices.map((role) => (
                 <DropdownMenuItem
                   key={role}

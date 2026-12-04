@@ -20,7 +20,7 @@ export function ProjectGallery({
 
   return (
     <>
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <ul className="grid grid-cols-2 gap-3.5 sm:grid-cols-3">
         {gallery.map((item, index) => {
           const label = item.caption || item.alt;
           return (
@@ -30,14 +30,14 @@ export function ProjectGallery({
                   type="button"
                   aria-label={`Agrandir l'image : ${label}`}
                   onClick={() => setOpenIndex(index)}
-                  className="block overflow-hidden rounded-lg border border-border bg-muted outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--accent-base,var(--ring))]"
+                  className="block w-full cursor-zoom-in overflow-hidden rounded-lg bg-muted shadow-media outline-none focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-ring"
                 >
                   <img
                     src={item.url}
                     alt={item.alt}
                     loading="lazy"
                     decoding="async"
-                    className="aspect-[3/2] w-full object-cover"
+                    className="aspect-4/3 w-full object-cover"
                   />
                 </button>
                 {item.caption && (

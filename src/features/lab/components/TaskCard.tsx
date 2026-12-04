@@ -77,7 +77,7 @@ export function TaskCard({
         if (e.target === e.currentTarget && e.key === "Enter") onOpen();
       }}
       className={cn(
-        "group select-none px-4 py-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "group select-none px-4 py-3.5",
         isDragging && "opacity-40",
       )}
     >

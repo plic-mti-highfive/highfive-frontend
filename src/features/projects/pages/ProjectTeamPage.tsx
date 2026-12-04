@@ -1,6 +1,13 @@
 import { useOutletContext } from "react-router-dom";
 
-import { EmptyState, ErrorState, Section, Skeleton } from "@shared/ui";
+import {
+  EmptyState,
+  ErrorState,
+  Section,
+  Skeleton,
+  cardVariants,
+} from "@shared/ui";
+import { cn } from "@shared/lib/cn";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
 import {
   useAcceptJoinRequest,
@@ -14,6 +21,7 @@ import type { TeamMember } from "@/api/memberships";
 import type { MembershipRole } from "@/domain";
 import type { ProjectOutletContext } from "../components/ProjectLayout";
 import { JoinRequestCard } from "../components/JoinRequestCard";
+import { OpenNeeds } from "../components/ProjectNeeds";
 import {
   TeamMemberRow,
   type TeamMemberActions,
@@ -119,7 +127,12 @@ export function ProjectTeamPage() {
               Aucune demande en attente.
             </p>
           ) : (
-            <ul className="flex flex-col divide-y divide-border rounded-xl border border-border bg-card">
+            <ul
+              className={cn(
+                cardVariants(),
+                "flex flex-col divide-y divide-border overflow-hidden shadow-media",
+              )}
+            >
               {pendingRequests.map((request) => (
                 <JoinRequestCard
                   key={request.id}
@@ -134,28 +147,25 @@ export function ProjectTeamPage() {
         </Section>
       )}
 
-      <Section
-        title="L'équipe"
-        titleSize="lg"
-        actions={
-          <span className="text-body-md text-muted-foreground">
-            {members.length} {members.length > 1 ? "personnes" : "personne"}
-          </span>
-        }
-      >
+      <Section title="L'équipe" titleSize="lg" count={members.length}>
         {grouped.length === 0 ? (
           <EmptyState title="Aucun membre pour l'instant." />
         ) : (
           <div className="flex flex-col gap-7">
             {grouped.map((group) => (
-              <div key={group.role} className="flex flex-col">
+              <div key={group.role} className="flex flex-col gap-2">
                 <h3 className="text-body-sm font-semibold text-muted-foreground">
                   {group.members.length > 1
                     ? ROLE_LABEL_PLURAL[group.role]
                     : ROLE_LABEL[group.role]}{" "}
                   · {group.members.length}
                 </h3>
-                <ul className="mt-1 flex flex-col divide-y divide-border border-y border-border">
+                <ul
+                  className={cn(
+                    cardVariants(),
+                    "flex flex-col divide-y divide-border shadow-media",
+                  )}
+                >
                   {group.members.map((member) => (
                     <TeamMemberRow
                       key={member.userId}
@@ -169,6 +179,8 @@ export function ProjectTeamPage() {
           </div>
         )}
       </Section>
+
+      <OpenNeeds needs={project.needs} />
     </div>
   );
 }

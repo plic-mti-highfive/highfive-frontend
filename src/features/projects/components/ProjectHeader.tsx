@@ -72,13 +72,9 @@ export function ProjectHeader({
         </p>
       )}
 
-      <h1 className="mt-4 text-display-lg font-semibold tracking-tight text-foreground">
-        {project.title}
-      </h1>
+      <h1 className="mt-4 text-heading-lg text-foreground">{project.title}</h1>
 
-      <p className="mt-3 text-body-lg text-muted-foreground">
-        {project.tagline}
-      </p>
+      <p className="mt-2 text-body-lg text-foreground">{project.tagline}</p>
 
       {project.tags.length > 0 && (
         <div className="mt-4 flex flex-wrap gap-1.5">
@@ -88,31 +84,13 @@ export function ProjectHeader({
         </div>
       )}
 
-      <div className="mt-4 flex flex-col gap-1 text-body-sm text-muted-foreground">
-        <p className="flex items-center gap-1.5">
-          <span aria-hidden className="size-2 rounded-full bg-foreground" />
-          <span className="font-medium text-foreground">
-            {STATE_LABEL[project.state]}
-          </span>
-          · {PARTICIPATION_LABEL[project.participation].toLowerCase()}
-        </p>
-        <p>
-          Créé le{" "}
-          <time
-            dateTime={project.createdAt}
-            title={formatExactDateTime(project.createdAt)}
-          >
-            {formatAbsoluteDate(project.createdAt)}
-          </time>{" "}
-          · actif{" "}
-          <time
-            dateTime={project.lastActivityAt}
-            title={formatExactDateTime(project.lastActivityAt)}
-          >
-            {formatRelativeDate(project.lastActivityAt)}
-          </time>
-        </p>
-      </div>
+      <p className="mt-4 flex items-center gap-2 text-body-md text-muted-foreground">
+        <span aria-hidden className="size-2 rounded-full bg-foreground" />
+        <span className="font-medium text-foreground">
+          {STATE_LABEL[project.state]}
+        </span>
+        · {PARTICIPATION_LABEL[project.participation].toLowerCase()}
+      </p>
 
       <div className="mt-6 flex flex-col gap-2">
         <JoinAction
@@ -163,6 +141,24 @@ export function ProjectHeader({
           </span>
         )}
       </div>
+
+      <p className="mt-6 border-t border-border pt-4 text-body-sm text-muted-foreground">
+        Créé le{" "}
+        <time
+          dateTime={project.createdAt}
+          title={formatExactDateTime(project.createdAt)}
+        >
+          {formatAbsoluteDate(project.createdAt)}
+        </time>
+        <br />
+        Actif{" "}
+        <time
+          dateTime={project.lastActivityAt}
+          title={formatExactDateTime(project.lastActivityAt)}
+        >
+          {formatRelativeDate(project.lastActivityAt)}
+        </time>
+      </p>
     </header>
   );
 }

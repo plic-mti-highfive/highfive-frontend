@@ -49,8 +49,6 @@ export default function LoginPage() {
       description="Retrouve tes projets et ton équipe."
       imageUrl="https://images.unsplash.com/photo-1552664730-d307ca884978"
       onSubmit={handleSubmit}
-      footerText="Tu n'as pas encore de compte ?"
-      footerLink={{ text: "Créer un compte", href: "/inscription" }}
     >
       <Field label="Adresse e-mail" htmlFor="email">
         <Input
