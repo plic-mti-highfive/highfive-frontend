@@ -87,7 +87,7 @@ export function HighfiveButton({
   return (
     <Button
       type="button"
-      variant={given ? "secondary" : "outline"}
+      variant="outline"
       size={size === "sm" ? "sm" : "default"}
       disabled={isOwner}
       title={
@@ -99,7 +99,11 @@ export function HighfiveButton({
       }
       aria-pressed={given}
       onClick={handleClick}
-      className={cn("gap-1.5", className)}
+      className={cn(
+        "gap-1.5",
+        given && "border-brand bg-brand-soft hover:bg-brand-soft",
+        className,
+      )}
     >
       <Hand size={size === "sm" ? 14 : 16}>
         {given && (

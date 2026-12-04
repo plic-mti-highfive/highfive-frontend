@@ -49,10 +49,10 @@ export function SearchBar({ navigate }: SearchBarProps) {
   }
 
   return (
-    <div className="relative w-96">
+    <div className="relative w-full">
       <Search
         size={16}
-        className="pointer-events-none absolute left-3 top-1/2 z-10 -translate-y-1/2 text-muted-foreground"
+        className="pointer-events-none absolute left-3.5 top-1/2 z-10 -translate-y-1/2 text-muted-foreground"
       />
       <Popover.Root open={showResults} onOpenChange={setOpen}>
         <Input
@@ -73,8 +73,8 @@ export function SearchBar({ navigate }: SearchBarProps) {
               setOpen(false);
             }
           }}
-          placeholder="Rechercher des projets, des personnes…"
-          className="pl-9 pr-8"
+          placeholder="Rechercher des projets, des personnes ou des thèmes"
+          className="h-11 pl-10 pr-8"
           aria-label="Rechercher"
           aria-expanded={showResults}
           aria-controls={RESULTS_ID}

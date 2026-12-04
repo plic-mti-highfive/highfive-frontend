@@ -28,7 +28,7 @@ function DialogBackdrop({
     <DialogPrimitive.Backdrop
       data-slot="dialog-backdrop"
       className={cn(
-        "fixed inset-0 z-overlay bg-black/40 transition-opacity duration-base data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
+        "fixed inset-0 z-overlay bg-black/45 transition-opacity duration-base data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
         className,
       )}
       {...props}
@@ -57,7 +57,7 @@ function DialogPopup({
       <DialogPrimitive.Popup
         data-slot="dialog-popup"
         className={cn(
-          "fixed top-1/2 left-1/2 z-modal w-full max-w-md -translate-x-1/2 -translate-y-1/2 rounded-xl border border-border bg-card p-6 shadow-overlay outline-none transition-all duration-base data-[starting-style]:scale-95 data-[starting-style]:opacity-0 data-[ending-style]:scale-95 data-[ending-style]:opacity-0",
+          "fixed top-1/2 left-1/2 z-modal w-full max-w-md -translate-x-1/2 -translate-y-1/2 rounded-2xl bg-card p-6 shadow-overlay outline-none transition-all duration-base data-[starting-style]:scale-95 data-[starting-style]:opacity-0 data-[ending-style]:scale-95 data-[ending-style]:opacity-0",
           !animated &&
             "transition-none data-[starting-style]:scale-100 data-[starting-style]:opacity-100 data-[ending-style]:scale-100 data-[ending-style]:opacity-100",
           className,
@@ -86,7 +86,10 @@ function DialogTitle({
   return (
     <DialogPrimitive.Title
       data-slot="dialog-title"
-      className={cn("text-heading-md font-semibold text-foreground", className)}
+      className={cn(
+        "pr-8 text-heading-lg font-semibold tracking-tight text-foreground",
+        className,
+      )}
       {...props}
     />
   );
@@ -99,7 +102,24 @@ function DialogDescription({
   return (
     <DialogPrimitive.Description
       data-slot="dialog-description"
-      className={cn("mt-1 text-body-sm text-muted-foreground", className)}
+      className={cn("mt-1.5 text-body-md text-muted-foreground", className)}
+      {...props}
+    />
+  );
+}
+
+/**
+ * Pied de fenêtre : filet au-dessus, actions alignées à droite (principale en
+ * dernier). Déborde du padding de la fenêtre pour que le filet aille bord à bord.
+ */
+function DialogFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="dialog-footer"
+      className={cn(
+        "-mx-6 -mb-6 mt-6 flex items-center justify-end gap-2 border-t border-border px-6 py-4",
+        className,
+      )}
       {...props}
     />
   );
@@ -119,5 +139,6 @@ export {
   DialogPopup,
   DialogTitle,
   DialogDescription,
+  DialogFooter,
   DialogClose,
 };

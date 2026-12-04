@@ -16,11 +16,18 @@ function DropdownMenuPortal(props: React.ComponentProps<typeof Menu.Portal>) {
   return <Menu.Portal {...props} />;
 }
 
-function DropdownMenuPositioner(
-  props: React.ComponentProps<typeof Menu.Positioner>,
-) {
+function DropdownMenuPositioner({
+  className,
+  ...props
+}: React.ComponentProps<typeof Menu.Positioner>) {
   return (
-    <Menu.Positioner side="bottom" align="end" sideOffset={4} {...props} />
+    <Menu.Positioner
+      side="bottom"
+      align="end"
+      sideOffset={4}
+      className={cn("z-dropdown", className)}
+      {...props}
+    />
   );
 }
 
@@ -31,7 +38,7 @@ function DropdownMenuPopup({
   return (
     <Menu.Popup
       className={cn(
-        "z-dropdown min-w-36 rounded-lg border border-border bg-popover py-1 shadow-overlay outline-none",
+        "z-dropdown min-w-44 origin-[var(--transform-origin)] rounded-xl border border-border bg-popover p-1.5 shadow-overlay outline-none",
         "transition-all duration-fast data-[starting-style]:scale-95 data-[starting-style]:opacity-0 data-[ending-style]:scale-95 data-[ending-style]:opacity-0",
         className,
       )}
@@ -47,10 +54,22 @@ function DropdownMenuItem({
   return (
     <Menu.Item
       className={cn(
-        "flex w-full cursor-default items-center gap-2 px-3 py-1.5 text-body-sm text-foreground outline-none",
+        "flex w-full cursor-pointer select-none items-center gap-3 rounded-lg px-3 py-2 text-body-md text-foreground outline-none",
         "transition-colors duration-fast data-[highlighted]:bg-muted",
         className,
       )}
+      {...props}
+    />
+  );
+}
+
+function DropdownMenuSeparator({
+  className,
+  ...props
+}: React.ComponentProps<typeof Menu.Separator>) {
+  return (
+    <Menu.Separator
+      className={cn("my-1.5 border-t border-border", className)}
       {...props}
     />
   );
@@ -71,7 +90,7 @@ function DropdownMenuRadioItem({
     <Menu.RadioItem
       closeOnClick
       className={cn(
-        "flex w-full cursor-default items-center gap-2 px-3 py-1.5 text-body-sm text-foreground outline-none",
+        "flex w-full cursor-pointer select-none items-center gap-3 rounded-lg px-3 py-2 text-body-md text-foreground outline-none",
         "transition-colors duration-fast data-[highlighted]:bg-muted",
         className,
       )}
@@ -94,6 +113,7 @@ export {
   DropdownMenuPositioner,
   DropdownMenuPopup,
   DropdownMenuItem,
+  DropdownMenuSeparator,
   DropdownMenuRadioGroup,
   DropdownMenuRadioItem,
 };

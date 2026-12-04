@@ -76,7 +76,9 @@ describe("CustomizePreview — carte du projet", () => {
     const { container } = renderPreview(draftWith(BANNER));
     expect(screen.getByText("Carte du projet")).toBeTruthy();
     expect(screen.getByText("Fiche du projet")).toBeTruthy();
-    expect(screen.getByText("Fresque murale")).toBeTruthy();
+    expect(
+      screen.getByRole("heading", { name: "Fresque murale" }),
+    ).toBeTruthy();
     expect(coverIn(container)?.style.getPropertyValue("--focal")).toBe(
       "25% 75%",
     );
@@ -108,7 +110,9 @@ describe("CustomizePreview — carte du projet", () => {
       </MemoryRouter>,
     );
     expect(coverIn(container)).toBeNull();
-    expect(screen.getByText("Fresque murale")).toBeTruthy();
+    expect(
+      screen.getByRole("heading", { name: "Fresque murale" }),
+    ).toBeTruthy();
   });
 
   it("pas de section carte tant que l'équipe n'est pas chargée", () => {

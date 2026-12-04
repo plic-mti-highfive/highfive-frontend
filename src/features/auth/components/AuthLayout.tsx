@@ -1,71 +1,77 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import { Logo } from "@/app/layouts/Logo";
+import { cn } from "@shared/lib/cn";
 
 interface AuthLayoutProps {
   title: string;
   description: string;
   children: React.ReactNode;
-  footerText: string;
-  footerLink: { text: string; href: string };
   imageUrl?: string;
   onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
+
+const AUTH_TABS = [
+  { label: "Se connecter", href: "/connexion" },
+  { label: "Créer un compte", href: "/inscription" },
+];
 
 export function AuthLayout({
   title,
   description,
   children,
-  footerText,
-  footerLink,
   imageUrl = "https://images.unsplash.com/photo-1552664730-d307ca884978",
   onSubmit,
 }: AuthLayoutProps) {
   return (
-    <div className="min-h-screen bg-background flex p-6 gap-6">
-      {/* Gauche : image */}
-      <div className="hidden md:block relative w-1/2 rounded-xl overflow-hidden">
-        <img
-          src={imageUrl}
-          alt="Background"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-      </div>
-
-      {/* Droite : formulaire */}
-      <div className="w-full md:w-1/2 flex flex-col items-center px-4">
-        {/* Logo */}
-        <div className="flex pt-4 w-full max-w-md justify-center">
-          <Logo className="text-3xl" />
-        </div>
+    <div className="flex min-h-screen gap-4 bg-background p-4">
+      {/* Gauche : formulaire */}
+      <div className="flex w-full flex-col px-4 py-4 sm:px-8 md:w-1/2">
+        <Logo className="justify-self-start self-start text-3xl" />
 
         {/* Formulaire centré verticalement */}
-        <div className="flex-1 flex flex-col justify-center w-full max-w-md">
-          {/* En-tête */}
-          <div className="mb-10 text-center">
-            <h1 className="font-heading text-display-lg text-foreground mb-3">
+        <div className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center py-10">
+          <div className="mb-8">
+            <h1 className="mb-2 text-display-lg font-semibold tracking-tight text-foreground">
               {title}
             </h1>
             <p className="text-body-lg text-muted-foreground">{description}</p>
           </div>
 
-          {/* Form */}
-          <form onSubmit={onSubmit} noValidate className="space-y-6">
+          <nav
+            aria-label="Connexion ou inscription"
+            className="mb-8 flex gap-1 rounded-lg bg-muted p-1"
+          >
+            {AUTH_TABS.map(({ label, href }) => (
+              <NavLink
+                key={href}
+                to={href}
+                className={({ isActive }) =>
+                  cn(
+                    "flex-1 rounded-md px-3 py-1.5 text-center text-body-md font-medium transition-colors duration-fast outline-none focus-visible:ring-2 focus-visible:ring-ring/50",
+                    isActive
+                      ? "bg-card text-foreground shadow-rest"
+                      : "text-muted-foreground hover:text-foreground",
+                  )
+                }
+              >
+                {label}
+              </NavLink>
+            ))}
+          </nav>
+
+          <form onSubmit={onSubmit} noValidate className="space-y-5">
             {children}
           </form>
         </div>
+      </div>
 
-        {/* Bas : lien */}
-        <div className="pb-4 text-center">
-          <p className="text-body-md text-muted-foreground">
-            {footerText}{" "}
-            <Link
-              to={footerLink.href}
-              className="text-foreground font-semibold underline-offset-4 hover:underline"
-            >
-              {footerLink.text}
-            </Link>
-          </p>
-        </div>
+      {/* Droite : image */}
+      <div className="relative hidden w-1/2 overflow-hidden rounded-2xl bg-muted md:block">
+        <img
+          src={imageUrl}
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover"
+        />
       </div>
     </div>
   );

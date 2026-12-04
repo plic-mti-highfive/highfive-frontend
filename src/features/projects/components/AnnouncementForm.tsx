@@ -1,18 +1,11 @@
 import { useId, useState } from "react";
 
-import {
-  Button,
-  Card,
-  CardBody,
-  Checkbox,
-  Field,
-  Input,
-  Textarea,
-} from "@shared/ui";
+import { Button, Checkbox } from "@shared/ui";
 import type { AnnouncementCreateInput } from "@/domain";
 
 /**
- * Panneau "Écrire une annonce" (doc 13 E-11), reserve porteur/co-porteur
+ * Bloc "Écrire une annonce" (doc 13 E-11 ; refonte : titre et message sans
+ * cadre de champ, options et publication dans le pied), reserve porteur/co-porteur
  * (R-A1, verifie par l'appelant). La phrase de portee reprend le nombre
  * de membres — le nombre de highfivers n'est pas expose par ce composant
  * (pas de requete supplementaire pour un texte secondaire).
@@ -44,41 +37,59 @@ export function AnnouncementForm({
   }
 
   return (
-    <Card>
-      <CardBody>
-        <Field label="Titre" htmlFor={titleId} required>
-          <Input
-            id={titleId}
-            value={title}
-            maxLength={80}
-            onChange={(event) => setTitle(event.target.value)}
-          />
-        </Field>
-        <Field label="Message" htmlFor={bodyId} required>
-          <Textarea
-            id={bodyId}
-            value={body}
-            maxLength={2000}
-            rows={4}
-            onChange={(event) => setBody(event.target.value)}
-          />
-        </Field>
+    <form
+      className="rounded-xl border border-border bg-card"
+      onSubmit={(event) => {
+        event.preventDefault();
+        handleSubmit();
+      }}
+    >
+      <div className="flex flex-col gap-2 px-5 pt-5 pb-1">
+        <label htmlFor={titleId} className="sr-only">
+          Titre
+        </label>
+        <input
+          id={titleId}
+          value={title}
+          maxLength={80}
+          required
+          placeholder="Titre de l'annonce"
+          onChange={(event) => setTitle(event.target.value)}
+          className="w-full bg-transparent text-heading-md font-semibold text-foreground outline-none placeholder:text-subtle-foreground"
+        />
+        <label htmlFor={bodyId} className="sr-only">
+          Message
+        </label>
+        <textarea
+          id={bodyId}
+          value={body}
+          maxLength={2000}
+          rows={3}
+          required
+          placeholder="Ce que l'équipe et les curieux doivent savoir…"
+          onChange={(event) => setBody(event.target.value)}
+          className="min-h-20 w-full resize-none bg-transparent text-body-md leading-relaxed text-foreground outline-none placeholder:text-subtle-foreground"
+        />
+      </div>
+      <div className="flex flex-wrap items-center gap-4 border-t border-border px-5 py-3">
         <label
           htmlFor={pinId}
           className="flex items-center gap-2 text-body-sm text-foreground"
         >
           <Checkbox id={pinId} checked={pinned} onCheckedChange={setPinned} />
-          Épingler
+          Épingler en tête de la fiche
         </label>
-        <p className="text-body-sm text-muted-foreground">
-          Les {membersCount} membres de l'équipe recevront une notification.
+        <p className="ml-auto text-body-sm text-muted-foreground">
+          Les {membersCount} membres recevront une notification.
         </p>
-        <div>
-          <Button disabled={!canSubmit || isSubmitting} onClick={handleSubmit}>
-            Publier l'annonce
-          </Button>
-        </div>
-      </CardBody>
-    </Card>
+        <Button
+          type="submit"
+          variant="brand"
+          disabled={!canSubmit || isSubmitting}
+        >
+          Publier l'annonce
+        </Button>
+      </div>
+    </form>
   );
 }

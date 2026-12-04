@@ -20,7 +20,7 @@ const THEME_ICONS = {
   system: Monitor,
 } as const;
 
-function ThemeSwitcher() {
+export function ThemeSwitcher() {
   const { theme, setTheme } = useTheme();
   const ThemeIcon = THEME_ICONS[theme];
 
@@ -28,7 +28,7 @@ function ThemeSwitcher() {
     <DropdownMenu>
       <DropdownMenuTrigger
         render={
-          <IconButton aria-label="Changer de thème" size="sm">
+          <IconButton aria-label="Changer de thème" size="lg">
             <ThemeIcon size={18} />
           </IconButton>
         }
@@ -77,28 +77,25 @@ const LINKS = [
  */
 export function SiteFooter() {
   return (
-    <footer className="w-full border-t border-sidebar-border bg-sidebar">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 py-6 sm:flex-row">
-        <Logo className="text-xl" />
+    <footer className="mt-18 w-full border-t border-border">
+      <div className="mx-auto flex max-w-content flex-col items-center gap-6 px-8 py-6 sm:flex-row">
+        <Logo className="text-xl sm:mr-auto" />
 
         <nav className="flex items-center gap-6">
           {LINKS.map(({ label, to }) => (
             <Link
               key={label}
               to={to}
-              className="text-body-md text-foreground transition-colors hover:text-muted-foreground"
+              className="text-body-md text-muted-foreground transition-colors hover:text-foreground"
             >
               {label}
             </Link>
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <ThemeSwitcher />
-          <p className="text-body-md text-muted-foreground">
-            HighFive! {new Date().getFullYear()}
-          </p>
-        </div>
+        <p className="text-body-md text-muted-foreground">
+          {new Date().getFullYear()}
+        </p>
       </div>
     </footer>
   );

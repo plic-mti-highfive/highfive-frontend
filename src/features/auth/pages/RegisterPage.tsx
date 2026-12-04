@@ -63,8 +63,6 @@ export default function RegisterPage() {
       description="Rejoins la communauté et lance ton premier projet."
       imageUrl="https://images.unsplash.com/photo-1496115965489-21be7e6e59a0"
       onSubmit={handleSubmit}
-      footerText="Tu as déjà un compte ?"
-      footerLink={{ text: "Se connecter", href: "/connexion" }}
     >
       <Field
         label="Pseudo"
@@ -79,7 +77,7 @@ export default function RegisterPage() {
           onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
             setUsername(e.target.value)
           }
-          className="h-13 text-body-md"
+          className="h-11 text-body-md"
         />
       </Field>
 
@@ -92,7 +90,7 @@ export default function RegisterPage() {
           onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
             setEmail(e.target.value)
           }
-          className="h-13 text-body-md"
+          className="h-11 text-body-md"
         />
       </Field>
 
@@ -119,7 +117,8 @@ export default function RegisterPage() {
       <Button
         type="submit"
         disabled={register.isPending}
-        className="w-full h-13 text-body-lg font-semibold rounded-lg mt-2"
+        variant="brand"
+        className="mt-2 h-12 w-full text-body-lg font-semibold"
       >
         {register.isPending ? "Création…" : "Créer mon compte"}
       </Button>

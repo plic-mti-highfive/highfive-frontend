@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Plus, X } from "lucide-react";
 
 import {
@@ -37,6 +37,7 @@ export function InfoEditor({
   showIssues: boolean;
 }) {
   const [newNeedLabel, setNewNeedLabel] = useState("");
+  const descriptionId = useId();
   const issues = showIssues ? getInfoIssues(value) : [];
   const issueFor = (inputId: string) =>
     issues.find((issue) => issue.inputId === inputId)?.message;
@@ -55,8 +56,8 @@ export function InfoEditor({
   }
 
   return (
-    <div className="flex flex-col gap-8">
-      <Section title="Présentation">
+    <div className="flex flex-col gap-10">
+      <Section title="Présentation" titleSize="lg">
         <p className="text-body-sm text-muted-foreground">
           Le titre et l'accroche ouvrent la fiche et figurent sur la carte du
           projet.
@@ -88,22 +89,28 @@ export function InfoEditor({
             onChange={(e) => onChange({ ...value, tagline: e.target.value })}
           />
         </Field>
+        <Field
+          label="Description"
+          htmlFor={descriptionId}
+          description="Affichée dans le bloc « À propos » de la fiche. Facultative."
+        >
+          <Textarea
+            id={descriptionId}
+            value={value.description}
+            maxLength={5000}
+            rows={8}
+            onChange={(e) =>
+              onChange({ ...value, description: e.target.value })
+            }
+          />
+        </Field>
       </Section>
 
-      <Section title="Description">
-        <p className="text-body-sm text-muted-foreground">
-          Affichée dans le bloc « À propos » de la fiche. Facultative.
-        </p>
-        <Textarea
-          aria-label="Description"
-          value={value.description}
-          maxLength={5000}
-          rows={8}
-          onChange={(e) => onChange({ ...value, description: e.target.value })}
-        />
-      </Section>
-
-      <Section title="Thèmes">
+      <Section
+        title="Thèmes"
+        titleSize="lg"
+        className="border-t border-border pt-10"
+      >
         <p className="text-body-sm text-muted-foreground">
           De 1 à 5 thèmes : ils aident les gens à trouver le projet.
         </p>
@@ -124,7 +131,11 @@ export function InfoEditor({
         </Field>
       </Section>
 
-      <Section title="On recherche">
+      <Section
+        title="On recherche"
+        titleSize="lg"
+        className="border-t border-border pt-10"
+      >
         <p className="text-body-sm text-muted-foreground">
           Les profils que tu cherches, affichés en tête de la fiche. Facultatif,{" "}
           {INFO_NEEDS_MAX} au plus ({value.needs.length}/{INFO_NEEDS_MAX}).

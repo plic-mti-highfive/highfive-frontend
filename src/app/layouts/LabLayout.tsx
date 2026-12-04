@@ -1,8 +1,11 @@
 import { ArrowLeft, Lock, UserPlus } from "lucide-react";
 import { useState } from "react";
-import { Link, Outlet, useParams } from "react-router-dom";
+import { Link, NavLink, Outlet, useParams } from "react-router-dom";
+import { LayoutGrid, StickyNote } from "lucide-react";
 
-import { Button, EmptyState, ErrorState, Spinner, TabLink } from "@shared/ui";
+import { Button, EmptyState, ErrorState, Spinner } from "@shared/ui";
+import { cn } from "@shared/lib/cn";
+import { SiteHeader } from "./SiteHeader";
 import { useProject } from "@/api/queries/projects";
 import { useMembers } from "@/api/queries/memberships";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
@@ -13,9 +16,9 @@ import type { LabContext } from "../../features/lab/lib/context";
 /**
  * Coquille atelier (doc 06 §4, V2 item 3) : hauteur d'écran fixe, aucun
  * défilement de page — seul l'espace de travail (Outlet) défile selon ses
- * propres règles. Barre de projet 52px avec retour nommé vers la fiche
- * (R-NAV2), état + nombre de membres, onglets routés Mur / Étapes et
- * bouton Inviter (porteur/co-porteur).
+ * propres règles. Refonte : en-tête du site commun, puis barre de travail
+ * 56px — retour nommé vers la fiche (R-NAV2), Mur / Étapes en segments au
+ * centre, Inviter (porteur/co-porteur) à droite.
  *
  * Accès : sans appartenance -> état permission (l'atelier est un espace
  * d'équipe, doc 06 §4) ; observateur -> lecture seule (R-W1) ; projet
@@ -55,40 +58,67 @@ export function LabLayout() {
   const readOnly =
     myMembership?.role === "observer" || project?.state === "done";
 
+  const segmentCls = ({ isActive }: { isActive: boolean }) =>
+    cn(
+      "flex h-8 items-center gap-1.5 rounded-md px-3 text-body-md font-medium outline-none transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-ring/50",
+      isActive
+        ? "bg-card text-foreground shadow-rest"
+        : "text-muted-foreground hover:text-foreground",
+    );
+
   return (
     <div className="flex h-screen flex-col bg-background">
-      <header className="flex h-13 shrink-0 items-center gap-4 border-b border-border px-4">
+      <SiteHeader />
+      <div className="grid h-14 shrink-0 grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-4 border-y border-border px-8">
         <Link
           to={`/projets/${slug}`}
-          className="flex items-center gap-2 text-body-md font-semibold text-foreground transition-colors hover:text-muted-foreground"
+          className="flex min-w-0 items-center gap-2 text-body-md text-muted-foreground transition-colors hover:text-foreground"
         >
-          <ArrowLeft size={18} className="shrink-0 text-muted-foreground" />
+          <ArrowLeft size={18} className="shrink-0" />
           {isProjectLoading ? (
             <Spinner size="sm" />
           ) : (
-            (project?.title ?? "Projet")
+            <span className="truncate">
+              <span className="font-semibold text-foreground">
+                {project?.title ?? "Projet"}
+              </span>{" "}
+              · Le Lab
+            </span>
           )}
         </Link>
 
-        {isMember && (
-          <nav className="flex h-full items-center gap-1" aria-label="Le Lab">
-            <TabLink to="mur">Mur</TabLink>
-            <TabLink to="etapes">Étapes</TabLink>
+        {isMember ? (
+          <nav
+            className="flex items-center gap-0.5 rounded-lg bg-muted p-0.5"
+            aria-label="Le Lab"
+          >
+            <NavLink to="mur" className={segmentCls}>
+              <StickyNote size={16} aria-hidden />
+              Mur
+            </NavLink>
+            <NavLink to="etapes" className={segmentCls}>
+              <LayoutGrid size={16} aria-hidden />
+              Étapes
+            </NavLink>
           </nav>
+        ) : (
+          <span />
         )}
 
-        {canInvite && (
-          <Button
-            variant="outline"
-            size="sm"
-            className="ml-auto shrink-0"
-            onClick={() => setInviteOpen(true)}
-          >
-            <UserPlus size={14} />
-            Inviter
-          </Button>
-        )}
-      </header>
+        <div className="flex justify-end">
+          {canInvite && (
+            <Button
+              variant="outline"
+              size="sm"
+              className="shrink-0"
+              onClick={() => setInviteOpen(true)}
+            >
+              <UserPlus size={14} />
+              Inviter
+            </Button>
+          )}
+        </div>
+      </div>
 
       <main className="min-h-0 flex-1">
         {isLoading ? (

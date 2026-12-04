@@ -1,4 +1,5 @@
 import type { NotificationSummary, NotificationType } from "@/domain";
+import { formatDayLabel } from "@shared/lib/dates";
 
 /**
  * Categories de filtre de la page notifications : regroupent les 13 types
@@ -41,13 +42,13 @@ export const NOTIFICATION_CATEGORIES: NotificationCategory[] = [
 ];
 
 const CATEGORY_LABEL: Record<NotificationCategory, string> = {
-  request: "Demande",
-  mention: "Mention",
-  comment: "Commentaire",
-  highfive: "Highfive",
-  task: "Étape",
-  announcement: "Annonce",
-  message: "Message",
+  request: "Demandes",
+  mention: "Mentions",
+  comment: "Commentaires",
+  highfive: "Highfives",
+  task: "Étapes",
+  announcement: "Annonces",
+  message: "Messages",
 };
 
 export function notificationCategory(
@@ -67,14 +68,6 @@ export interface NotificationDateGroup {
   items: NotificationSummary[];
 }
 
-const DATE_BUCKETS = [
-  { key: "today", label: "Aujourd'hui" },
-  { key: "yesterday", label: "Hier" },
-  { key: "week", label: "Cette semaine" },
-  { key: "month", label: "Ce mois-ci" },
-  { key: "older", label: "Plus ancien" },
-] as const;
-
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function startOfDay(date: Date): number {
@@ -85,20 +78,18 @@ function startOfDay(date: Date): number {
   ).getTime();
 }
 
-function bucketKey(iso: string, now: Date): string {
-  const diffDays = Math.floor(
+function dayLabel(iso: string, now: Date): string {
+  const diffDays = Math.round(
     (startOfDay(now) - startOfDay(new Date(iso))) / DAY_MS,
   );
-  if (diffDays <= 0) return "today";
-  if (diffDays === 1) return "yesterday";
-  if (diffDays < 7) return "week";
-  if (diffDays < 30) return "month";
-  return "older";
+  if (diffDays <= 0) return "Aujourd'hui";
+  if (diffDays === 1) return "Hier";
+  return formatDayLabel(iso, now);
 }
 
 /**
- * Repartit les notifications (les plus recentes d'abord) dans les sections
- * temporelles, en ne gardant que les sections non vides.
+ * Repartit les notifications (les plus recentes d'abord) par jour :
+ * « Aujourd'hui », « Hier », puis « Jeudi 10 septembre ».
  */
 export function groupNotificationsByDate(
   notifications: NotificationSummary[],
@@ -107,9 +98,17 @@ export function groupNotificationsByDate(
   const sorted = [...notifications].sort(
     (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime(),
   );
-  return DATE_BUCKETS.map(({ key, label }) => ({
-    key,
-    label,
-    items: sorted.filter((n) => bucketKey(n.createdAt, now) === key),
-  })).filter((group) => group.items.length > 0);
+  const groups: NotificationDateGroup[] = [];
+  for (const notification of sorted) {
+    const key = String(startOfDay(new Date(notification.createdAt)));
+    const last = groups.at(-1);
+    if (last?.key === key) last.items.push(notification);
+    else
+      groups.push({
+        key,
+        label: dayLabel(notification.createdAt, now),
+        items: [notification],
+      });
+  }
+  return groups;
 }

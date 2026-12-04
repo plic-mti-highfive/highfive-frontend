@@ -1,20 +1,14 @@
-import { Card, Skeleton } from "@shared/ui";
+import { Skeleton } from "@shared/ui";
 
-/** Squelette de la grille de resultats (doc 12 E-02). Aucun balayage anime. */
+/**
+ * Squelette de la grille de resultats (doc 12 E-02), a la forme des cartes
+ * projet (ratio 4/3, coins arrondis). Aucun balayage anime.
+ */
 export function SearchResultsSkeleton() {
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
       {Array.from({ length: 6 }).map((_, i) => (
-        <Card key={i} className="flex flex-col gap-3 p-5">
-          <Skeleton className="h-5 w-24 rounded-pill" />
-          <Skeleton className="h-5 w-3/4" />
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-2/3" />
-          <div className="mt-2 flex items-center justify-between">
-            <Skeleton className="h-6 w-16 rounded-pill" />
-            <Skeleton className="h-8 w-20 rounded-md" />
-          </div>
-        </Card>
+        <Skeleton key={i} className="aspect-4/3 rounded-lg" />
       ))}
     </div>
   );

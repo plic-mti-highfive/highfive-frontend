@@ -11,6 +11,7 @@ import {
 import { Spinner } from "@shared/ui";
 import { AdminRoute, ProtectedRoute } from "./guards";
 import { LabLayout, SiteLayout } from "./layouts";
+import { WorkspaceShell } from "./layouts/WorkspaceShell";
 import { NavigationPendingProvider } from "./navigation-pending";
 import {
   preloadCreateProject,
@@ -223,7 +224,9 @@ export function AppRouter() {
           path="/projets/:slug/modifier"
           element={
             <ProtectedRoute>
-              {withSuspense(<ProjectCustomizePage />)}
+              <WorkspaceShell>
+                {withSuspense(<ProjectCustomizePage />)}
+              </WorkspaceShell>
             </ProtectedRoute>
           }
         />

@@ -49,8 +49,6 @@ export default function LoginPage() {
       description="Retrouve tes projets et ton équipe."
       imageUrl="https://images.unsplash.com/photo-1552664730-d307ca884978"
       onSubmit={handleSubmit}
-      footerText="Tu n'as pas encore de compte ?"
-      footerLink={{ text: "Créer un compte", href: "/inscription" }}
     >
       <Field label="Adresse e-mail" htmlFor="email">
         <Input
@@ -61,7 +59,7 @@ export default function LoginPage() {
           onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
             setEmail(e.target.value)
           }
-          className="h-13 text-body-md"
+          className="h-11 text-body-md"
         />
       </Field>
 
@@ -81,7 +79,8 @@ export default function LoginPage() {
       <Button
         type="submit"
         disabled={login.isPending}
-        className="w-full h-13 text-body-lg font-semibold rounded-lg mt-2"
+        variant="brand"
+        className="mt-2 h-12 w-full text-body-lg font-semibold"
       >
         {login.isPending ? "Connexion…" : "Se connecter"}
       </Button>

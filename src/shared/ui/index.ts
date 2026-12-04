@@ -16,6 +16,7 @@ export {
 } from "./avatar";
 
 export { Tabs, TabsList, TabsTab, TabsPanel, TabLink } from "./tabs";
+export { sideTabClass } from "./tab-variants";
 
 export {
   Dialog,
@@ -23,6 +24,7 @@ export {
   DialogPortal,
   DialogBackdrop,
   DialogPopup,
+  DialogFooter,
   DialogTitle,
   DialogDescription,
   DialogClose,
@@ -64,6 +66,7 @@ export {
   DropdownMenuPositioner,
   DropdownMenuPopup,
   DropdownMenuItem,
+  DropdownMenuSeparator,
   DropdownMenuRadioGroup,
   DropdownMenuRadioItem,
 } from "./dropdown-menu";

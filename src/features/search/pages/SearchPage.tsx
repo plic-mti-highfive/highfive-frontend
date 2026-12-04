@@ -56,12 +56,23 @@ const SORTS: { value: UrlSort; label: string }[] = [
   { value: "actifs", label: "Les plus actifs" },
 ];
 
+/** Tri : segment actif sur fond carte, dans un rail `bg-muted`. */
 function toggleCls(active: boolean) {
   return cn(
-    "shrink-0 whitespace-nowrap rounded-pill px-3 py-1.5 text-ui-md font-semibold transition-colors duration-fast outline-none cursor-pointer focus-visible:ring-2 focus-visible:ring-ring/50",
+    "shrink-0 whitespace-nowrap rounded-md px-3 py-1.5 text-body-md font-medium transition-colors duration-fast outline-none cursor-pointer focus-visible:ring-2 focus-visible:ring-ring/50",
     active
-      ? "bg-foreground text-background"
-      : "bg-muted text-muted-foreground hover:text-foreground",
+      ? "bg-card text-foreground shadow-rest"
+      : "text-muted-foreground hover:text-foreground",
+  );
+}
+
+/** Type de résultat : onglet souligné, comme les onglets de la fiche. */
+function typeTabCls(active: boolean) {
+  return cn(
+    "-mb-px flex items-center gap-1.5 border-b-2 py-3 text-body-lg font-medium transition-colors duration-fast outline-none cursor-pointer focus-visible:ring-2 focus-visible:ring-ring/50",
+    active
+      ? "border-foreground text-foreground"
+      : "border-transparent text-muted-foreground hover:text-foreground",
   );
 }
 
@@ -88,8 +99,12 @@ export function SearchPage() {
 
   useDocumentTitle(q ? `Résultats pour « ${q} »` : "Recherche");
 
+  const [extraPages, setExtraPages] = useState(0);
+  const limit = Math.min(20 + extraPages * 20, 100);
+
   const results = useSearch(
     {
+      limit: extraPages > 0 ? limit : undefined,
       q: q || undefined,
       types: [TYPE_TO_DOMAIN[activeType]],
       tags: activeTags.length ? activeTags : undefined,
@@ -102,6 +117,7 @@ export function SearchPage() {
   const trendingTags = useTrendingTags();
 
   function updateParams(patch: Record<string, string | null>) {
+    setExtraPages(0);
     const next = new URLSearchParams(searchParams);
     for (const [key, value] of Object.entries(patch)) {
       if (value === null || value === "") next.delete(key);
@@ -146,9 +162,9 @@ export function SearchPage() {
         : (results.data?.tags?.total ?? 0);
 
   return (
-    <div className="mx-auto max-w-content px-6 py-8">
-      <div className="mb-6 flex flex-col gap-2">
-        <h1 className="text-heading-lg font-semibold text-foreground">
+    <div className="mx-auto max-w-content px-8 pt-10">
+      <div className="mb-6 flex flex-wrap items-end gap-x-4 gap-y-1">
+        <h1 className="text-display-lg font-semibold tracking-tight text-foreground">
           {q ? (
             <>
               Résultats pour{" "}
@@ -165,18 +181,15 @@ export function SearchPage() {
         )}
       </div>
 
-      <div className="mb-6 flex flex-col gap-4">
-        <div className="flex flex-wrap items-center gap-2">
+      <div className="mb-8 flex flex-col gap-4">
+        <div className="flex flex-wrap items-center gap-6 border-b border-border">
           {TABS.map(({ value, label, icon: Icon }) => (
             <button
               key={value}
               type="button"
               aria-pressed={activeType === value}
               onClick={() => updateParams({ type: value })}
-              className={cn(
-                toggleCls(activeType === value),
-                "flex items-center gap-1.5",
-              )}
+              className={typeTabCls(activeType === value)}
             >
               <Icon size={16} />
               {label}
@@ -184,7 +197,7 @@ export function SearchPage() {
           ))}
 
           {activeType === "projets" && (
-            <div className="ml-auto flex flex-wrap items-center gap-1.5">
+            <div className="ml-auto mb-1.5 flex flex-wrap items-center gap-0.5 rounded-lg bg-muted p-0.5">
               {SORTS.map(({ value, label }) => (
                 <button
                   key={value}
@@ -203,7 +216,9 @@ export function SearchPage() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-body-sm text-muted-foreground">Thèmes :</span>
+          <span className="mr-1 text-body-md text-muted-foreground">
+            Thèmes
+          </span>
           {activeTags.map((tagId) => {
             const tag = getTagById(tagId);
             const label = tag?.label ?? tagId;
@@ -213,16 +228,10 @@ export function SearchPage() {
                 type="button"
                 aria-label={`Retirer le thème ${label}`}
                 onClick={() => removeTag(tagId)}
-                data-accent={tag?.accent}
-                className="group inline-flex items-center gap-1 rounded-pill bg-[var(--accent-light)] py-0.5 pl-2 pr-1.5 text-body-sm font-medium text-[var(--accent-dark)] transition-opacity duration-fast hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+                className="inline-flex h-8 items-center gap-1.5 rounded-pill bg-foreground pl-3.5 pr-2.5 text-body-md text-background transition-opacity duration-fast hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
               >
                 {label}
-                <span
-                  aria-hidden
-                  className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[var(--accent-dark)]/10 text-[var(--accent-dark)] transition-colors group-hover:bg-[var(--accent-dark)]/20"
-                >
-                  <X size={10} />
-                </span>
+                <X aria-hidden size={14} />
               </button>
             );
           })}
@@ -231,9 +240,9 @@ export function SearchPage() {
               type="button"
               aria-expanded={tagPickerOpen}
               onClick={() => setTagPickerOpen((v) => !v)}
-              className="inline-flex items-center gap-1 rounded-pill border border-dashed border-border px-2.5 py-0.5 text-body-sm text-muted-foreground transition-colors duration-fast hover:border-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+              className="inline-flex h-8 items-center gap-1.5 rounded-pill border border-dashed border-input px-3.5 text-body-md text-muted-foreground transition-colors duration-fast hover:border-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
             >
-              <Plus size={12} />
+              <Plus size={14} />
               Ajouter un thème
               <ChevronDown
                 size={12}
@@ -252,7 +261,7 @@ export function SearchPage() {
         </div>
 
         {tagPickerOpen && availableTags.length > 0 && (
-          <div className="rounded-xl border border-border bg-muted/40 p-3">
+          <div className="rounded-xl border border-border bg-card p-3">
             <div className="flex flex-wrap gap-1.5">
               {availableTags.map((tag) => (
                 <button
@@ -261,7 +270,7 @@ export function SearchPage() {
                   onClick={() => addTag(tag.id)}
                   className="transition-transform duration-fast hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 rounded-pill"
                 >
-                  <TagPill label={tag.label} accent={tag.accent} size="sm" />
+                  <TagPill label={tag.label} size="sm" />
                 </button>
               ))}
             </div>
@@ -280,9 +289,9 @@ export function SearchPage() {
                   key={tag.id}
                   type="button"
                   onClick={() => addTag(tag.id, { type: "projets" })}
-                  className="flex items-center gap-1.5 rounded-pill bg-muted px-3 py-1.5 text-ui-md text-foreground transition-colors duration-fast hover:bg-muted/70"
+                  className="flex items-center gap-2 rounded-pill border border-input bg-card px-3.5 py-1.5 text-body-md text-foreground transition-colors duration-fast hover:border-foreground"
                 >
-                  <TagPill label={tag.label} accent={tag.accent} size="sm" />
+                  <span className="font-medium">{tag.label}</span>
                   <span className="text-body-sm text-muted-foreground">
                     {projectsCount} projet{projectsCount > 1 ? "s" : ""}
                   </span>
@@ -307,13 +316,24 @@ export function SearchPage() {
         <>
           {activeType === "projets" &&
             (projectItems.length > 0 ? (
-              <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
-                {projectItems.map((project) => (
-                  <div key={project.id} className="mb-4 break-inside-avoid">
-                    <ProjectCard project={project} variant="card" />
+              <>
+                <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {projectItems.map((project) => (
+                    <ProjectCard key={project.id} project={project} />
+                  ))}
+                </div>
+                {results.data?.projects?.nextCursor && limit < 100 && (
+                  <div className="mt-10 flex justify-center">
+                    <Button
+                      variant="outline"
+                      onClick={() => setExtraPages((n) => n + 1)}
+                      disabled={results.isFetching}
+                    >
+                      Afficher plus de projets
+                    </Button>
                   </div>
-                ))}
-              </div>
+                )}
+              </>
             ) : (
               <EmptyState
                 title="Aucun projet trouvé"
@@ -376,7 +396,9 @@ export function SearchPage() {
                     type="button"
                     onClick={() => addTag(tag.id, { type: "projets" })}
                   >
-                    <TagPill label={tag.label} accent={tag.accent} size="sm" />
+                    <span className="inline-flex h-8 items-center rounded-pill border border-input bg-card px-3.5 text-body-md font-medium text-foreground transition-colors duration-fast hover:border-foreground">
+                      {tag.label}
+                    </span>
                   </button>
                 ))}
               </div>

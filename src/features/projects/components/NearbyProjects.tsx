@@ -21,13 +21,12 @@ export function NearbyProjects({ project }: { project: Project }) {
   return (
     <Section
       title="Dans le même esprit"
+      titleSize="lg"
       className="border-t border-border pt-10"
     >
-      <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
         {nearby.map((item) => (
-          <div key={item.id} className="mb-4 break-inside-avoid">
-            <ProjectCard project={item} />
-          </div>
+          <ProjectCard key={item.id} project={item} />
         ))}
       </div>
     </Section>

@@ -1,432 +1,428 @@
-# Graph Report - highfive-frontend (2026-12-03)
+# Graph Report - highfive-frontend (2026-12-04)
 
 ## Corpus Check
 
-- 469 files · ~179,585 words
+- 469 files · ~181,878 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 8 file(s) not represented in the graph (top: (none) 6, .example 1, .conf 1)
+- Unclassified: 9 file(s) not represented in the graph (top: (none) 6, .example 1, .conf 1)
 
 ## Summary
 
-- 5314 nodes · 10133 edges · 388 communities (385 shown, 3 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 43 edges (avg confidence: 0.78)
+- 5495 nodes · 10615 edges · 378 communities (374 shown, 4 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 60 edges (avg confidence: 0.81)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+
+- Built from commit: `86ca4596`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 
-- UI Primitives & Site Tab Bar
-- Customization Editor UI
-- API Client Hooks & Errors
-- Domain Schemas & MSW Boot
-- MSW Mock Server
-- Conversation Queries
-- Search & Routing
-- Admin Queries
-- Schema ProjectUpdateInput
-- Schema Task
-- Footer, Theme & Tasks UI
-- Schema AdminProjectMedia
-- Schema AdminStats
-- package.json Dependencies
-- Schema ProjectCreateInput
-- Schema Message
-- Admin API
-- Schema Invitation
-- Schema Notification
-- Schema Report
-- Schema Conversation
-- Schema ReportTargetPreview
-- ESLint & Dev Deps
-- Schema User
-- Schema PaginatedUserSummary
-- Notifications API
-- Memberships API
-- Statistics Dashboard
-- Conversation Mock Data
-- Schema Comment
-- Schema ProjectFile
-- Test Cahier & Conventions
-- API Routes Contract v2
-- Schema Announcement
-- Schema PaginatedTag
-- Schema AdminAction
-- Schema DiscoverFeed
-- Schema ProjectBanner
-- Customization Domain
-- Schema TrendingTag
-- Test Tooling
-- Schema JoinRequest
-- Tasks API
-- Conversation Domain
-- Accent Color Theme
-- Schema AcceptSuggestedTasksInput
-- Schema TaskCreateInput
-- Schema WallSuggestions
-- Demo Data & Project Theme
-- Auth Guards
-- Schema Column
-- Schema SearchParams
-- Core Enums & Tags
-- Router & Lazy Pages
-- Schema Membership
-- Schema Fragment 55
-- Wall Session (Hocuspocus)
-- Highfives API
-- Wall Queries
-- tsconfig App
-- Schema RegisterInput
-- Header & Notifications Bell
-- Design System Rules
-- Schema ConversationCreateInput
-- Schema UserSummary
-- Schema WallSession
-- Comments API
-- Project Gallery
-- Mock Users
-- Customization Handlers
-- shadcn components.json
-- Notifications Queries
-- Task Board Queries
-- Reports
-- Schema GalleryItem
-- Schema Fragment 75
-- Schema Tag
-- Schema TaskUpdateInput
-- Files & React Query
-- Projects API
-- Search API
-- Moderation Entities
-- Comment & AdminAction Domain
-- Schema Need
-- Schema Fragment 84
-- Schema ProposedTask
-- Schema ReportCreateInput
-- Community 87
-- tldraw & yjs
-- Token Check Script
-- tsconfig Node
-- Schema Highfive
-- Schema MessageUpload
-- Schema ProjectTheme
-- Schema WallToTasksInput
-- Auth Hooks
-- Test Coverage Notes
-- Schema Fragment 97
-- Schema Fragment 98
-- Schema Fragment 99
-- Schema UserProfileUpdateInput
-- Schema Wall
-- Docker Build Cache
-- Wall API
-- Banner Editor & Gallery Limits
-- Theme Editor
-- Schema Fragment 106
-- Schema InvitationCreateInput
-- Schema Fragment 108
-- Schema Fragment 109
-- Portfolio Metadata
-- Customization API
-- Nearby Projects
-- Schema AnnouncementCreateInput
-- Schema Fragment 114
-- Schema NotificationPreferencesUpdateInput
-- Schema Fragment 116
-- API Client Core
-- Project & Member Hooks
-- Customization Lib
-- Glossary & Capabilities
-- Schema BannerFocal
-- Schema CommentCreateInput
-- Schema ConversationParticipantsAddInput
-- Schema LoginInput
-- Schema NotificationPreference
-- Schema Fragment 126
-- Schema TaskMoveInput
-- Auth API
+- ui/index.ts
+- api/admin.ts
+- Button
+- data/index.ts
+- getDb
+- ConversationDetail.tsx
+- ProjectCard.test.tsx
+- data/conversations.ts
+- properties
+- properties
+- lucide-react
+- AdminProjectMedia.json
+- properties
+- dependencies
+- properties
+- properties
+- package.json
+- properties
+- properties
+- properties
+- properties
+- ReportTargetPreview.json
+- devDependencies
+- properties
+- PaginatedUserSummary.json
+- zod
+- react
+- lib/customization.ts
+- apiFetch
+- properties
+- properties
+- Conventions de refonte v2
+- API-ROUTES contrat v2
+- properties
+- PaginatedTag.json
+- properties
+- properties
+- ProjectBanner.json
+- project.ts
+- TrendingTag.json
+- WallPage.tsx
+- properties
+- api/tasks.ts
+- api/conversations.ts
+- accentColor.ts
+- AcceptSuggestedTasksInput.json
+- TaskCreateInput.json
+- WallSuggestions.json
+- Personnalisation de la fiche projet scope v1
+- @tanstack/react-query
+- Column.json
+- properties
+- CreateProjectPage.tsx
+- router.tsx
+- Membership.json
+- properties
+- useWallSync.ts
+- yjsStoreSync.ts
+- SearchPage.tsx
+- compilerOptions
+- RegisterInput.json
+- handlers/customization.test.ts
+- DESIGN.md Design System HighFive!
+- ConversationCreateInput.json
+- UserSummary.json
+- WallSession.json
+- imageCompression.ts
+- GalleryEditor.test.tsx
+- handlers/search.ts
+- data/users.ts
+- components.json
+- NotificationsPage.tsx
+- queries.test.tsx
+- api/projects.ts
+- GalleryItem.json
+- properties
+- Tag.json
+- TaskUpdateInput.json
+- ProjectNewsPage.tsx
+- ProjectCustomizePage.tsx
+- api/search.ts
+- db.ts
+- domain/index.ts
+- Need.json
+- properties
+- ProposedTask.json
+- ReportCreateInput.json
+- properties
+- cn
+- export-schemas.mjs
+- compilerOptions
+- Highfive.json
+- MessageUpload.json
+- ProjectTheme.json
+- WallToTasksInput.json
+- projectInfo.ts
+- Cahier de tests highfive-frontend
+- properties
+- author
+- id
+- UserProfileUpdateInput.json
+- Wall.json
+- with
+- api/wall.ts
+- ProjectCard.tsx
+- requests.ts
+- properties
+- InvitationCreateInput.json
+- theme
+- theme
+- .portfolio.yml
+- api/customization.ts
+- ProjectOverview.tsx
+- AnnouncementCreateInput.json
+- properties
+- items
+- properties
+- TaskDetailDialog.tsx
+- src_domain_index_project
+- queries/projects.ts
+- PRODUCT.md
+- BannerFocal.json
+- CommentCreateInput.json
+- ConversationParticipantsAddInput.json
+- LoginInput.json
+- NotificationPreference.json
+- properties
+- TaskMoveInput.json
+- api/auth.ts
 - Changelog
-- Schema ColumnCreateInput
-- Schema CustomizationImageUpload
-- Schema PaginatedProjectSummary
-- Schema Fragment 133
-- Schema Fragment 134
-- Announcements API
-- Session Queries
-- Customize Preview
-- Notification Items
-- Conversation Handlers
-- Schema Fragment 140
-- Schema Fragment 141
-- Schema PasswordResetInput
-- Schema Fragment 143
-- Schema Fragment 144
-- Schema Fragment 145
-- npm Scripts
-- Demo Dataset
-- Theme Context
-- Contrast & OKLCH
-- Schema ApiErrorBody
-- Schema Fragment 151
-- Schema Fragment 152
-- Schema CursorPagination
-- Schema CustomizationSection
-- Community 155
-- Schema Fragment 156
-- Schema Fragment 157
-- Schema Fragment 158
-- Schema Fragment 159
-- Schema Fragment 160
-- Schema Fragment 161
-- Schema Fragment 162
-- E2E Workflow
-- Layouts & Navigation
-- Image Viewer Zoom
-- Schema ConversationUpdateInput
-- Schema MessageBodyUpdateInput
-- Schema MessageCreateInput
-- Schema Fragment 169
-- Schema Fragment 170
-- Schema Fragment 171
-- Schema PasswordResetRequestInput
-- Schema Fragment 173
-- Schema Fragment 174
-- Schema DiscoverSection
-- Schema Fragment 176
-- Schema Fragment 177
-- Schema SearchResults
-- Schema Fragment 179
-- MSW Service Worker
-- Task Board Types
-- App Root
-- Project Banner
-- In-memory DB Table
-- Schema JoinRequestCreateInput
-- Community 186
-- CI Pipeline
-- Test Render Helpers
-- Community 189
-- Community 190
-- Community 191
-- Community 192
-- Schema Fragment 193
-- Schema Fragment 194
-- Schema Fragment 195
-- Schema Fragment 196
-- Schema Fragment 197
-- Community 198
-- Schema Fragment 199
-- Community 200
-- Community 201
-- Community 202
-- Community 203
-- Schema tsconfig
-- Schema Fragment 205
-- Schema Fragment 206
-- Schema Fragment 207
-- Community 208
-- Community 209
-- Community 210
-- Community 211
-- Community 212
-- Community 213
-- Schema Slug
-- Schema Username
-- Community 216
-- Community 217
-- Community 218
-- Schema ConversationDetail
-- Schema ConversationSummary
-- Schema CurrentUser
-- Community 222
-- Schema Id
-- Schema IsoDateTime
-- Schema MessageWithAuthor
-- Schema NotificationSummary
-- Community 227
-- Schema PaginatedCurrentUser
-- Schema PaginatedMessageWithAuthor
-- Community 230
-- Schema PaginatedNotificationSummary
-- Community 232
-- Schema Fragment 233
-- Schema PaginatedReportSummary
-- Schema Project
-- Schema ProjectCustomization
-- Schema ProjectSummary
-- Schema ReportSummary
-- Schema Session
-- Community 240
-- Community 241
-- Community 242
-- Community 243
-- Community 244
-- Schema AccentColor
-- Schema AccountStatus
-- Schema AdminActionType
-- Schema Fragment 248
-- Schema Fragment 249
-- Community 250
-- Schema Fragment 251
-- Community 252
-- Schema ConversationType
-- Community 254
-- Schema CustomizationSectionId
-- Community 256
-- Schema DiscoverSectionId
-- Schema HexColor
-- Schema InvitationStatus
-- Schema JoinRequestStatus
-- Schema MembershipRole
-- Schema MessageAttachmentKind
-- Community 263
-- Schema NotificationChannel
-- Community 265
-- Schema NotificationTargetType
-- Schema NotificationType
-- Community 268
-- Schema Fragment 269
-- Community 270
-- Schema Fragment 271
-- Community 272
-- Schema Fragment 273
-- Schema Participation
-- Schema PlatformRole
-- Schema Fragment 276
-- Community 277
-- Community 278
-- Schema Fragment 279
-- Schema ProjectState
-- Community 281
-- Schema ProjectTransition
-- Schema ReportReason
-- Schema ReportStatus
-- Schema ReportTargetType
-- Schema SearchEntityType
-- Schema Fragment 287
-- Schema Fragment 288
-- Schema SearchSort
-- Community 290
-- Schema TagAccent
-- Schema TagFamily
-- Schema Visibility
-- Schema WallRole
-- Community 295
-- Community 296
-- Community 297
-- Schema Fragment 298
-- Schema Fragment 299
-- Schema Fragment 300
-- Community 301
-- Schema Fragment 302
-- Schema Fragment 303
-- Community 304
-- Community 305
-- Community 306
-- Schema Fragment 307
-- Schema Fragment 308
-- Schema Fragment 309
-- Schema Fragment 310
-- Schema Fragment 311
-- Schema Fragment 312
-- Community 313
-- Schema Fragment 314
-- Community 315
-- Community 316
-- Schema MessageAttachment
-- Schema MessageAttachmentPreview
-- Schema Fragment 319
-- Schema Fragment 320
-- Schema Fragment 321
-- Schema Fragment 322
-- Schema Fragment 323
-- Community 324
-- Schema Fragment 325
-- Schema Fragment 326
-- Community 327
-- Community 328
-- Schema NotificationTarget
-- Schema Fragment 330
-- Schema Fragment 331
-- Schema Fragment 332
-- Schema Fragment 333
-- Schema Fragment 334
-- Schema Fragment 335
-- Schema Fragment 336
-- Community 337
-- Schema Fragment 338
-- Schema Fragment 339
-- Community 340
-- Community 341
-- Schema Fragment 342
-- Schema Fragment 343
-- Community 344
-- Community 345
-- Community 346
-- Schema Fragment 347
-- Schema Fragment 348
-- Community 349
-- Community 350
-- Schema Fragment 351
-- Schema Fragment 352
-- Schema Fragment 353
-- Schema Fragment 354
-- Community 355
-- Schema Fragment 356
-- Schema Fragment 357
-- Community 358
-- Community 359
-- Schema Fragment 360
-- Schema Fragment 361
-- Community 362
-- Community 363
-- Community 364
-- Community 365
-- Community 366
-- Schema Fragment 367
-- Schema Fragment 368
-- Schema Fragment 369
-- Schema Fragment 370
-- Schema Fragment 371
-- Community 372
-- Community 373
-- Community 374
-- Community 375
-- Community 376
-- Community 377
-- Community 378
-- Community 379
-- Community 380
-- Community 381
-- Schema Fragment 382
-- Community 383
-- Community 384
-- Community 385
-- Community 386
+- ColumnCreateInput.json
+- CustomizationImageUpload.json
+- PaginatedProjectSummary.json
+- properties
+- items
+- @testing-library/react
+- ProjectCustomizePage.test.tsx
+- parcours.test.tsx
+- presence.ts
+- handlers/conversations.ts
+- properties
+- id
+- PasswordResetInput.json
+- focal
+- focal
+- properties
+- scripts
+- ImageViewer
+- vite.config.ts
+- HighFive! — frontend
+- ApiErrorBody.json
+- properties
+- items
+- CursorPagination.json
+- CustomizationSection.json
+- properties
+- properties
+- properties
+- id
+- id
+- properties
+- properties
+- properties
+- e2e
+- queries/files.ts
+- ViewerBody
+- ConversationUpdateInput.json
+- MessageBodyUpdateInput.json
+- MessageCreateInput.json
+- properties
+- items
+- properties
+- PasswordResetRequestInput.json
+- properties
+- properties
+- DiscoverSection.json
+- properties
+- items
+- SearchResults.json
+- properties
+- mockServiceWorker.js
+- providers.tsx
+- markdown.ts
+- @testing-library/user-event
+- Table
+- JoinRequestCreateInput.json
+- properties
+- test
+- vitest
+- frontend
+- Tableau blanc (tldraw, temps reel)
+- properties
+- properties
+- properties
+- properties
+- properties
+- properties
+- properties
+- total
+- icons.svg (SVG symbol sprite of social/docs icons)
+- tsconfig.json
+- items
+- properties
+- readBy
+- items
+- properties
+- properties
+- properties
+- properties
+- user
+- Slug.json
+- Username.json
+- steps
+- ConversationDetail.json
+- ConversationSummary.json
+- CurrentUser.json
+- interests
+- Id.json
+- IsoDateTime.json
+- MessageWithAuthor.json
+- NotificationSummary.json
+- items
+- PaginatedCurrentUser.json
+- PaginatedMessageWithAuthor.json
+- readBy
+- PaginatedNotificationSummary.json
+- items
+- items
+- PaginatedReportSummary.json
+- Project.json
+- ProjectCustomization.json
+- ProjectSummary.json
+- ReportSummary.json
+- Session.json
+- interests
+- permissions
+- AccentColor.json
+- AccountStatus.json
+- AdminActionType.json
+- items
+- projectSlug
+- username
+- projectSlug
+- username
+- ConversationType.json
+- username
+- CustomizationSectionId.json
+- slug
+- DiscoverSectionId.json
+- HexColor.json
+- InvitationStatus.json
+- JoinRequestStatus.json
+- MembershipRole.json
+- MessageAttachmentKind.json
+- username
+- NotificationChannel.json
+- username
+- NotificationTargetType.json
+- NotificationType.json
+- interests
+- items
+- username
+- items
+- slug
+- items
+- Participation.json
+- PlatformRole.json
+- focal
+- slug
+- tags
+- id
+- ProjectState.json
+- slug
+- ProjectTransition.json
+- ReportReason.json
+- ReportStatus.json
+- ReportTargetType.json
+- SearchEntityType.json
+- items
+- projects
+- SearchSort.json
+- username
+- TagAccent.json
+- TagFamily.json
+- Visibility.json
+- WallRole.json
+- build-and-push
+- on
+- adminId
+- id
+- projectId
+- title
+- adminId
+- createdAt
+- sentAt
+- title
+- unreadCount
+- createdAt
+- displayName
+- email
+- id
+- lastVisitAt
+- highfiveCount
+- types
+- membersCount
+- tagline
+- title
+- MessageAttachment.json
+- MessageAttachmentPreview.json
+- author
+- authorId
+- conversationId
+- editedAt
+- id
+- sentAt
+- createdAt
+- id
+- recipientId
+- targetId
+- NotificationTarget.json
+- createdAt
+- displayName
+- email
+- id
+- lastVisitAt
+- authorId
+- conversationId
+- sentAt
+- createdAt
+- id
+- recipientId
+- targetId
+- highfiveCount
+- membersCount
+- needs
+- teamPreview
+- title
+- createdAt
+- handledBy
+- similarReportsCount
+- targetId
+- createdAt
+- highfiveCount
+- label
+- ownerId
+- updatedAt
+- highfiveCount
+- id
+- tags
+- title
+- createdAt
+- handledBy
+- reporter
+- reporterId
+- similarReportsCount
+- targetId
+- tags
+- createdAt
+- displayName
+- email
+- id
+- lastVisitAt
+- pnpm-workspace.yaml
+- avatar
+- platformRole
+- accent
+- participation
+- state
+- visibility
+- platformRole
+- deleted
+- targetType
+- type
+- visibility
+- reason
+- targetType
+- platformRole
 
 ## God Nodes (most connected - your core abstractions)
 
-1. `cn()` - 133 edges
+1. `cn()` - 166 edges
 2. `apiFetch()` - 124 edges
-3. `react` - 111 edges
-4. `Button()` - 108 edges
-5. `lucide-react` - 56 edges
-6. `react-router-dom` - 55 edges
+3. `react` - 115 edges
+4. `Button()` - 114 edges
+5. `lucide-react` - 53 edges
+6. `react-router-dom` - 53 edges
 7. `Avatar()` - 50 edges
-8. `Input()` - 49 edges
-9. `vitest` - 48 edges
+8. `vitest` - 48 edges
+9. `Input()` - 47 edges
 10. `getDb()` - 44 edges
 
 ## Surprising Connections (you probably didn't know these)
 
-- `The Deterministic Tint Rule` --semantically_similar_to--> `Palette de quatre couleurs + presets` [INFERRED] [semantically similar]
-  DESIGN.md → docs/v2/customization-scope.md
+- `Carte du code` --references--> `ApiError` [INFERRED]
+  CLAUDE.md → src/api/client.ts
+- `Économie de tokens` --references--> `offset()` [INFERRED]
+  CLAUDE.md → src/mocks/data/ids.ts
+- `Vérification` --references--> `setupMswServer()` [INFERRED]
+  CLAUDE.md → src/test/msw.ts
 - `Don't invent what isn't real` --semantically_similar_to--> `Texte alternatif obligatoire` [INFERRED] [semantically similar]
   PRODUCT.md → docs/v2/customization-scope.md
-- `Regle : tokens uniquement` --semantically_similar_to--> `V2-2 Zero valeur visuelle en dur` [INFERRED] [semantically similar]
-  README.md → docs/v2/CONVENTIONS.md
-- `V2-6 Handlers MSW = spec backend` --semantically_similar_to--> `Regle : MSW = spec backend` [INFERRED] [semantically similar]
-  docs/v2/CONVENTIONS.md → README.md
-- `Polling messagerie et notifications` --references--> `Regles Messagerie R-MSG1..R-MSG9` [INFERRED]
-  CHANGELOG.md → docs/v2/backend/SPEC.md
+- `The Deterministic Tint Rule` --semantically_similar_to--> `Palette de quatre couleurs + presets` [INFERRED] [semantically similar]
+  DESIGN.md → docs/v2/customization-scope.md
 
 ## Import Cycles
 
@@ -434,1958 +430,1903 @@
 
 ## Hyperedges (group relationships)
 
-- **Personnalisation de la fiche projet (scope, contrat, routes, editeur)** — docs_v2_customization_scope_doc, docs_v2_customization_scope_data_contract, docs_v2_customization_scope_api_routes, docs_v2_customization_scope_editor, docs_v2_customization_scope_moderation [INFERRED 0.85]
 - **Regles d'identite visuelle HighFive!** — design_deterministic_tint_rule, design_accent_not_action_rule, design_wordmark_only_serif_rule, design_tinted_lift_rule [EXTRACTED 0.95]
 - **MSW comme spec backend (V2-5, V2-6, API-ROUTES, SPEC)** — docs_v2_conventions_v2_5, docs_v2_conventions_v2_6, docs_v2_api_routes_doc, docs_v2_backend_spec_doc [INFERRED 0.85]
+- **Personnalisation de la fiche projet (scope, contrat, routes, editeur)** — docs_v2_customization_scope_doc, docs_v2_customization_scope_data_contract, docs_v2_customization_scope_api_routes, docs_v2_customization_scope_editor, docs_v2_customization_scope_moderation [INFERRED 0.85]
 
-## Communities (388 total, 3 thin omitted)
+## Communities (378 total, 4 thin omitted)
 
-### Community 0 - "UI Primitives & Site Tab Bar"
+### Community 0 - "ui/index.ts"
 
-Cohesion: 0.06
-Nodes (58): @base-ui/react, class-variance-authority, itemClass(), TaskColumn(), hashChar(), HERO_PATTERNS, heroPatternStyle(), PARTICIPATION_LABEL (+50 more)
+Cohesion: 0.04
+Nodes (76): class-variance-authority, recharts, useAdminProjectsInfinite(), useAdminStats(), useAdminUsersInfinite(), useDeleteProjectAsAdmin(), useDeleteReportedComment(), useHideReportedComment() (+68 more)
 
-### Community 1 - "Customization Editor UI"
-
-Cohesion: 0.06
-Nodes (54): lucide-react, react, useUploadCustomizationImage(), useUpdateProject(), Need, BannerEditor(), handleFiles(), handleImageClick() (+46 more)
-
-### Community 2 - "API Client Hooks & Errors"
-
-Cohesion: 0.09
-Nodes (53): ApiError, useAdminProjectMedia(), useAdminRemoveProjectMedia(), useCreateConversation(), useUploadAvatar(), useCreateInvitation(), useUpdateCurrentUser(), ConfirmActionDialog() (+45 more)
-
-### Community 3 - "Domain Schemas & MSW Boot"
-
-Cohesion: 0.06
-Nodes (58): membershipSchema, enableMocking(), PATTERN, SIGNUPS_LAST_30_DAYS, announcement(), ANNOUNCEMENTS, comment(), COMMENTS (+50 more)
-
-### Community 4 - "MSW Mock Server"
-
-Cohesion: 0.10
-Nodes (49): msw, worker, getDb(), adminHandlers, buildTargetPreview(), requireAdmin(), announcementHandlers, roleOf() (+41 more)
-
-### Community 5 - "Conversation Queries"
+### Community 1 - "api/admin.ts"
 
 Cohesion: 0.07
-Nodes (47): invalidateConversationList(), invalidateNotifications(), useAddConversationParticipants(), useConversation(), useConversations(), useDeleteMessage(), useEditMessage(), useGroupDetailMutation() (+39 more)
+Nodes (26): adminDeleteProject(), getAdminProjectMedia(), getAdminStats(), listAdminTags(), reactivateUser(), rejectReport(), resolveReport(), suspendUser() (+18 more)
 
-### Community 6 - "Search & Routing"
+### Community 2 - "Button"
 
-Cohesion: 0.08
-Nodes (42): react-router-dom, useDiscoverFeed(), useSearch(), useTrendingTags(), NotFoundPage(), DiscoverSection, DiscoverSectionId, getTagById() (+34 more)
+Cohesion: 0.10
+Nodes (50): useAdminProjectMedia(), useAdminRemoveProjectMedia(), useCreateConversation(), useCreateInvitation(), ConfirmActionDialog(), ConfirmActionDialogProps, MediaEntry, ProjectMediaDialog() (+42 more)
 
-### Community 7 - "Admin Queries"
+### Community 3 - "data/index.ts"
+
+Cohesion: 0.05
+Nodes (52): react-dom, projectFileSchema, wallSchema, enableMocking(), worker, PATTERN, SIGNUPS_LAST_30_DAYS, announcement() (+44 more)
+
+### Community 4 - "getDb"
+
+Cohesion: 0.07
+Nodes (47): msw, invitationCreateInputSchema, membershipRoleSchema, currentUserSchema, getDb(), adminHandlers, buildTargetPreview(), requireAdmin() (+39 more)
+
+### Community 5 - "ConversationDetail.tsx"
 
 Cohesion: 0.09
-Nodes (45): useAdminProjectsInfinite(), useAdminUsersInfinite(), useDeleteProjectAsAdmin(), useDeleteReportedComment(), useHideReportedComment(), useReactivateUser(), useRejectReport(), useReportsInfinite() (+37 more)
+Nodes (39): ApiError, invalidateConversationList(), invalidateNotifications(), useAddConversationParticipants(), useConversation(), useConversations(), useDeleteMessage(), useEditMessage() (+31 more)
 
-### Community 8 - "Schema ProjectUpdateInput"
+### Community 6 - "ProjectCard.test.tsx"
+
+Cohesion: 0.13
+Nodes (11): ProjectBanner, BANNER, png, setup(), Harness(), UPLOADED, ProjectBanner(), banner (+3 more)
+
+### Community 7 - "data/conversations.ts"
+
+Cohesion: 0.07
+Nodes (26): MessageAttachment, notificationSchema, canalFresque, canalMaree, CHANNEL_TALK, create(), direct(), directAnnick (+18 more)
+
+### Community 8 - "properties"
 
 Cohesion: 0.04
 Nodes (48): additionalProperties, maxLength, type, default, type, format, pattern, type (+40 more)
 
-### Community 9 - "Schema Task"
+### Community 9 - "properties"
 
 Cohesion: 0.04
 Nodes (46): additionalProperties, default, items, type, format, pattern, type, format (+38 more)
 
-### Community 10 - "Footer, Theme & Tasks UI"
+### Community 10 - "lucide-react"
 
-Cohesion: 0.16
-Nodes (34): AnnouncementWithAuthor, LINKS, THEME_ICONS, ThemeSwitcher(), TaskCard(), ConversationListItem(), AttachmentPreview(), MessageBubble() (+26 more)
+Cohesion: 0.08
+Nodes (59): @base-ui/react, lucide-react, react-router-dom, AnnouncementWithAuthor, useCreateJoinRequest(), Logo(), LogoProps, LINKS (+51 more)
 
-### Community 11 - "Schema AdminProjectMedia"
+### Community 11 - "AdminProjectMedia.json"
 
 Cohesion: 0.05
 Nodes (45): additionalProperties, maxLength, minLength, type, additionalProperties, properties, required, type (+37 more)
 
-### Community 12 - "Schema AdminStats"
+### Community 12 - "properties"
 
 Cohesion: 0.04
 Nodes (45): maximum, minimum, type, additionalProperties, maximum, minimum, type, maximum (+37 more)
 
-### Community 13 - "package.json Dependencies"
+### Community 13 - "dependencies"
 
-Cohesion: 0.06
-Nodes (43): dependencies, @base-ui/react@^1.4.1, class-variance-authority@^0.7.1, clsx@^2.1.1, date-fns@^4.1.0, @dnd-kit/core@^6.3.1, @dnd-kit/sortable@^10.0.0, @fontsource-variable/fraunces@^5.2.9 (+35 more)
+Cohesion: 0.08
+Nodes (26): dependencies, @base-ui/react, class-variance-authority, clsx, date-fns, @dnd-kit/core, @dnd-kit/sortable, @fontsource-variable/fraunces (+18 more)
 
-### Community 14 - "Schema ProjectCreateInput"
+### Community 14 - "properties"
 
 Cohesion: 0.05
 Nodes (42): additionalProperties, maxLength, type, additionalProperties, properties, required, type, maxLength (+34 more)
 
-### Community 15 - "Schema Message"
+### Community 15 - "properties"
 
 Cohesion: 0.05
 Nodes (41): additionalProperties, oneOf, format, pattern, type, maxLength, type, format (+33 more)
 
-### Community 16 - "Admin API"
+### Community 16 - "package.json"
 
-Cohesion: 0.09
-Nodes (36): adminDeleteProject(), getAdminProjectMedia(), getAdminStats(), listAdminProjects(), listAdminTags(), listAdminUsers(), listReports(), reactivateUser() (+28 more)
+Cohesion: 0.07
+Nodes (30): msw, workerDirectory, name, private, type, version, clsx, @dnd-kit/sortable (+22 more)
 
-### Community 17 - "Schema Invitation"
+### Community 17 - "properties"
 
 Cohesion: 0.05
 Nodes (39): additionalProperties, format, pattern, type, format, pattern, type, format (+31 more)
 
-### Community 18 - "Schema Notification"
+### Community 18 - "properties"
 
 Cohesion: 0.05
 Nodes (38): items, minItems, type, additionalProperties, format, pattern, type, format (+30 more)
 
-### Community 19 - "Schema Report"
+### Community 19 - "properties"
 
 Cohesion: 0.05
 Nodes (38): additionalProperties, format, pattern, type, maxLength, type, format, pattern (+30 more)
 
-### Community 20 - "Schema Conversation"
+### Community 20 - "properties"
 
 Cohesion: 0.05
 Nodes (36): additionalProperties, format, pattern, type, format, pattern, type, format (+28 more)
 
-### Community 21 - "Schema ReportTargetPreview"
+### Community 21 - "ReportTargetPreview.json"
 
 Cohesion: 0.05
 Nodes (36): additionalProperties, additionalProperties, properties, required, type, format, type, maxLength (+28 more)
 
-### Community 22 - "ESLint & Dev Deps"
+### Community 22 - "devDependencies"
 
-Cohesion: 0.06
-Nodes (36): devDependencies, eslint@^10.3.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.2, globals@^17.6.0, husky@^9.1.7, jsdom@^30.1.2 (+28 more)
+Cohesion: 0.09
+Nodes (22): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, husky, jsdom (+14 more)
 
-### Community 23 - "Schema User"
+### Community 23 - "properties"
 
 Cohesion: 0.06
 Nodes (35): additionalProperties, format, type, maxLength, type, format, pattern, type (+27 more)
 
-### Community 24 - "Schema PaginatedUserSummary"
+### Community 24 - "PaginatedUserSummary.json"
 
 Cohesion: 0.06
 Nodes (34): additionalProperties, format, type, maxLength, minLength, type, format, pattern (+26 more)
 
-### Community 25 - "Notifications API"
+### Community 25 - "zod"
 
 Cohesion: 0.09
-Nodes (29): zod, getNotificationPreferences(), markAllNotificationsRead(), markNotificationRead(), updateNotificationPreferences(), useUpdateNotificationPreferences(), announcementCreateInputSchema, announcementSchema (+21 more)
+Nodes (28): zod, announcementCreateInputSchema, commentCreateInputSchema, ApiErrorBody, apiErrorBodySchema, CursorPagination, cursorPaginationSchema, idSchema (+20 more)
 
-### Community 26 - "Memberships API"
+### Community 26 - "react"
 
-Cohesion: 0.10
-Nodes (31): acceptInvitation(), acceptJoinRequest(), blockMember(), createInvitation(), createJoinRequest(), JoinRequestWithUser, joinRequestWithUserSchema, leaveProject() (+23 more)
+Cohesion: 0.15
+Nodes (17): react, BannerEditor(), handleFiles(), handleImageClick(), setFocal(), clampPercent(), DEFAULT_FOCAL, GalleryEditor() (+9 more)
 
-### Community 27 - "Statistics Dashboard"
+### Community 27 - "lib/customization.ts"
 
-Cohesion: 0.13
-Nodes (25): useAdminStats(), useUser(), useUserProjects(), ChartCard(), NoDataYet(), StatisticsSection(), tooltipStyle, AdminDashboardPage() (+17 more)
+Cohesion: 0.06
+Nodes (38): @dnd-kit/core, CustomizationSection, DEFAULT_SECTIONS, ProjectCustomization, BANNER, OWNER, PROJECT, renderPreview() (+30 more)
 
-### Community 28 - "Conversation Mock Data"
+### Community 28 - "apiFetch"
 
-Cohesion: 0.07
-Nodes (29): MessageAttachment, canalFresque, canalMaree, CHANNEL_TALK, CONVERSATIONS, create(), direct(), directAnnick (+21 more)
+Cohesion: 0.06
+Nodes (49): announcementWithAuthorSchema, createAnnouncement(), deleteAnnouncement(), listAnnouncements(), pinAnnouncement(), apiFetch(), ApiFetchOptions, ApiFetchOptionsNoSchema (+41 more)
 
-### Community 29 - "Schema Comment"
+### Community 29 - "properties"
 
 Cohesion: 0.06
 Nodes (33): additionalProperties, format, pattern, type, maxLength, minLength, type, default (+25 more)
 
-### Community 30 - "Schema ProjectFile"
+### Community 30 - "properties"
 
 Cohesion: 0.06
 Nodes (33): additionalProperties, format, pattern, type, minLength, type, maxLength, minLength (+25 more)
 
-### Community 31 - "Test Cahier & Conventions"
+### Community 31 - "Conventions de refonte v2"
 
 Cohesion: 0.09
 Nodes (33): Fix 2.0.1 : VITE_API_URL vide = meme origine, Tests Domaine (schemas zod), Tests hooks TanStack Query, Compte de demonstration alex.rivera, Format d'erreur ApiErrorBody, Ordre de precedence des sources, Validation par schemas zod partages (package contracts), Criteres d'acceptation globaux (+25 more)
 
-### Community 32 - "API Routes Contract v2"
+### Community 32 - "API-ROUTES contrat v2"
 
 Cohesion: 0.09
 Nodes (33): Fix 2.0.1 : bundle schemas wallToTasksInput, Routes Administration, Routes Annonces, Routes Commentaires, Sections /feed/discover (for_you, starting, ...), API-ROUTES contrat v2, Routes Fichiers, Routes Highfive (+25 more)
 
-### Community 33 - "Schema Announcement"
+### Community 33 - "properties"
 
 Cohesion: 0.06
 Nodes (32): additionalProperties, format, pattern, type, maxLength, type, format, pattern (+24 more)
 
-### Community 34 - "Schema PaginatedTag"
+### Community 34 - "PaginatedTag.json"
 
 Cohesion: 0.06
 Nodes (32): enum, type, additionalProperties, enum, type, maxLength, minLength, type (+24 more)
 
-### Community 35 - "Schema AdminAction"
+### Community 35 - "properties"
 
 Cohesion: 0.06
 Nodes (31): additionalProperties, format, pattern, type, format, pattern, type, format (+23 more)
 
-### Community 36 - "Schema DiscoverFeed"
+### Community 36 - "properties"
 
 Cohesion: 0.08
 Nodes (30): additionalProperties, enum, type, additionalProperties, items, properties, required, type (+22 more)
 
-### Community 37 - "Schema ProjectBanner"
+### Community 37 - "ProjectBanner.json"
 
 Cohesion: 0.06
 Nodes (30): additionalProperties, maxLength, minLength, type, additionalProperties, properties, required, type (+22 more)
 
-### Community 38 - "Customization Domain"
+### Community 38 - "project.ts"
 
-Cohesion: 0.08
-Nodes (26): AccentColor, accentColorSchema, BannerFocal, bannerFocalSchema, CustomizationSectionId, customizationSectionIdSchema, customizationSectionSchema, galleryItemSchema (+18 more)
+Cohesion: 0.09
+Nodes (23): AccentColor, accentColorSchema, BannerFocal, bannerFocalSchema, CustomizationSectionId, customizationSectionIdSchema, customizationSectionSchema, galleryItemSchema (+15 more)
 
-### Community 39 - "Schema TrendingTag"
+### Community 39 - "TrendingTag.json"
 
 Cohesion: 0.07
 Nodes (29): enum, type, additionalProperties, enum, type, maxLength, minLength, type (+21 more)
 
-### Community 40 - "Test Tooling"
+### Community 40 - "WallPage.tsx"
 
-Cohesion: 0.12
-Nodes (20): @testing-library/react, @testing-library/user-event, vitest, CustomizationSection, ProposedTask, DraftProposal, SuggestTasksDialogProps, PROPOSALS (+12 more)
+Cohesion: 0.13
+Nodes (15): useSession(), useAcceptSuggestedTasks(), useConvertWallSelectionToTasks(), useSuggestWallTasks(), WallSelectionItem, SuggestTasksPhase, useLabContext(), apiMessage() (+7 more)
 
-### Community 41 - "Schema JoinRequest"
+### Community 41 - "properties"
 
 Cohesion: 0.07
 Nodes (28): additionalProperties, format, pattern, type, format, pattern, type, maxLength (+20 more)
 
-### Community 42 - "Tasks API"
+### Community 42 - "api/tasks.ts"
 
-Cohesion: 0.08
+Cohesion: 0.07
 Nodes (26): createColumn(), createTask(), deleteColumn(), deleteTask(), listColumns(), listTasks(), moveTask(), updateTask() (+18 more)
 
-### Community 43 - "Conversation Domain"
+### Community 43 - "api/conversations.ts"
 
-Cohesion: 0.08
-Nodes (27): conversationBase, ConversationCreateInput, conversationCreateInputSchema, conversationDetailSchema, ConversationParticipantsAddInput, conversationParticipantsAddInputSchema, conversationSchema, conversationSummarySchema (+19 more)
+Cohesion: 0.05
+Nodes (36): addConversationParticipants(), createConversation(), deleteMessage(), editMessage(), getConversation(), leaveConversation(), listConversations(), markConversationRead() (+28 more)
 
-### Community 44 - "Accent Color Theme"
+### Community 44 - "accentColor.ts"
 
-Cohesion: 0.12
-Nodes (27): commit(), ACCENT_THEME_SURFACES, accentAttributes(), accentStyle(), AccentThemeTokens, AccentTokens, cache, deriveAccentOn() (+19 more)
+Cohesion: 0.07
+Nodes (49): ProjectTheme, commit(), PaletteButton(), swatchStyle(), Harness(), SetShellTheme, ShellThemeContext, ACCENT_NAMES (+41 more)
 
-### Community 45 - "Schema AcceptSuggestedTasksInput"
+### Community 45 - "AcceptSuggestedTasksInput.json"
 
 Cohesion: 0.07
 Nodes (27): additionalProperties, default, maxLength, type, additionalProperties, properties, required, type (+19 more)
 
-### Community 46 - "Schema TaskCreateInput"
+### Community 46 - "TaskCreateInput.json"
 
 Cohesion: 0.07
 Nodes (27): additionalProperties, items, type, format, pattern, type, maxLength, type (+19 more)
 
-### Community 47 - "Schema WallSuggestions"
+### Community 47 - "WallSuggestions.json"
 
 Cohesion: 0.07
 Nodes (27): additionalProperties, default, maxLength, type, type, additionalProperties, properties, required (+19 more)
 
-### Community 48 - "Demo Data & Project Theme"
+### Community 48 - "Personnalisation de la fiche projet scope v1"
 
 Cohesion: 0.12
 Nodes (27): Jeu de demo MSW etoffe (23 comptes), Exception : theme de projet choisi par le porteur, projectTheme.ts (derivation OKLCH, contraste), Tests jeu de demo et handlers MSW, Tests Projets et editeur de personnalisation, Tests partages (ImageViewer, accentColor, projectTheme, ProjectCard), Routes de personnalisation, Ecarts vs modele de domaine (doc 04) (+19 more)
 
-### Community 49 - "Auth Guards"
+### Community 49 - "@tanstack/react-query"
 
-Cohesion: 0.12
-Nodes (14): logout(), useLogout(), AdminRoute(), AuthPending(), loginRedirect(), ProtectedRoute(), AppProviders(), queryClient (+6 more)
+Cohesion: 0.18
+Nodes (8): @tanstack/react-query, invalidateProjectCards(), useDeleteCustomizationImage(), useUpdateCustomization(), queryKeys, useUpdateCurrentUser(), CommentCreateInput, UserProfileUpdateInput
 
-### Community 50 - "Schema Column"
+### Community 50 - "Column.json"
 
 Cohesion: 0.08
 Nodes (25): additionalProperties, enum, type, format, pattern, type, maxLength, minLength (+17 more)
 
-### Community 51 - "Schema SearchParams"
+### Community 51 - "properties"
 
 Cohesion: 0.08
 Nodes (25): additionalProperties, type, enum, type, maximum, minimum, type, properties (+17 more)
 
-### Community 52 - "Core Enums & Tags"
+### Community 52 - "CreateProjectPage.tsx"
 
-Cohesion: 0.12
-Nodes (20): useTags(), Participation, ProjectState, Visibility, TagPicker(), PARTICIPATION_LABEL, ROLE_LABEL, STATE_LABEL (+12 more)
+Cohesion: 0.16
+Nodes (15): transitionProject(), useCreateProject(), Participation, ProjectState, Visibility, Access, ACCESS_OPTIONS, accessToFields() (+7 more)
 
-### Community 53 - "Router & Lazy Pages"
+### Community 53 - "router.tsx"
 
-Cohesion: 0.15
-Nodes (25): NavigationPendingProvider, preloadCustomizeProject(), AdminDashboardPage, AppRouter(), CreateProjectPage, HomePage, LabTasksPage, LabWallPage (+17 more)
+Cohesion: 0.06
+Nodes (57): useLogin(), useLogout(), App(), AdminRoute(), AuthPending(), loginRedirect(), ProtectedRoute(), NavigationProgress() (+49 more)
 
-### Community 54 - "Schema Membership"
+### Community 54 - "Membership.json"
 
 Cohesion: 0.08
 Nodes (24): additionalProperties, default, type, format, pattern, type, format, pattern (+16 more)
 
-### Community 55 - "Schema Fragment 55"
+### Community 55 - "properties"
 
 Cohesion: 0.08
 Nodes (25): maxLength, type, format, pattern, type, enum, type, properties (+17 more)
 
-### Community 56 - "Wall Session (Hocuspocus)"
+### Community 56 - "useWallSync.ts"
 
-Cohesion: 0.12
-Nodes (21): @hocuspocus/provider@3.4.4, @hocuspocus/provider, useWallSession(), getWallSession(), WallRole, Awareness, bindRemotePresence(), apply() (+13 more)
+Cohesion: 0.19
+Nodes (14): useWallSession(), getWallSession(), WallRole, bindRemotePresence(), Awareness, emptyLive(), FIRST_SYNC_TIMEOUT_MS, idle() (+6 more)
 
-### Community 57 - "Highfives API"
+### Community 57 - "yjsStoreSync.ts"
 
-Cohesion: 0.09
-Nodes (22): giveHighfive(), HighfiveToggleResponse, highfiveToggleResponseSchema, listProjectHighfivers(), withdrawHighfive(), useToggleHighfive(), getUserByUsername(), getUserProjects() (+14 more)
+Cohesion: 0.21
+Nodes (12): tldraw, yjs, bindStoreToYjs(), isSharedRecord(), LOCAL_ORIGIN, pullYjsEventIntoStore(), pushChangesToYjs(), putRemoteRecords() (+4 more)
 
-### Community 58 - "Wall Queries"
+### Community 58 - "SearchPage.tsx"
 
-Cohesion: 0.13
-Nodes (18): useAcceptSuggestedTasks(), useConvertWallSelectionToTasks(), useSuggestWallTasks(), WallSelectionItem, SuggestTasksPhase, useLabContext(), apiMessage(), describeShape() (+10 more)
+Cohesion: 0.08
+Nodes (27): useSearch(), useTrendingTags(), preloadSearch(), SearchParams, SearchSort, getTagById(), TagFilterBar(), useScrollDirection() (+19 more)
 
-### Community 59 - "tsconfig App"
+### Community 59 - "compilerOptions"
 
 Cohesion: 0.08
 Nodes (24): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, jsx, lib, module, moduleDetection, moduleResolution (+16 more)
 
-### Community 60 - "Schema RegisterInput"
+### Community 60 - "RegisterInput.json"
 
 Cohesion: 0.08
 Nodes (23): additionalProperties, maxLength, minLength, type, format, pattern, type, maxLength (+15 more)
 
-### Community 61 - "Header & Notifications Bell"
+### Community 61 - "handlers/customization.test.ts"
 
-Cohesion: 0.17
-Nodes (17): useUnreadNotificationsCount(), AccountMenu(), NotificationsBell(), SiteHeader(), useUnreadMessagesCount(), preloadCreateProject(), preloadHome(), run() (+9 more)
+Cohesion: 0.07
+Nodes (28): apiConfig, projectSchema, BASE, DEFAULT, IMAGE, NEED, renderOverview(), state (+20 more)
 
-### Community 62 - "Design System Rules"
+### Community 62 - "DESIGN.md Design System HighFive!"
 
 Cohesion: 0.13
 Nodes (23): DESIGN.md : exception Deterministic Tint Rule, The Accent-Not-Action Rule, Roue d'accent six teintes (rose, orange, yellow, apple, sky, purple), Composant Avatar (initiales accent deterministes), Buttons : primaire near-black, destructive discret, Composant Card (bandes, cover image banniere), Creative North Star : The Community Corkboard, Attribut data-accent / [data-accent] dans index.css (+15 more)
 
-### Community 63 - "Schema ConversationCreateInput"
+### Community 63 - "ConversationCreateInput.json"
 
 Cohesion: 0.09
 Nodes (22): additionalProperties, format, pattern, type, maxLength, minLength, type, items (+14 more)
 
-### Community 64 - "Schema UserSummary"
+### Community 64 - "UserSummary.json"
 
 Cohesion: 0.09
 Nodes (22): additionalProperties, format, type, maxLength, minLength, type, format, pattern (+14 more)
 
-### Community 65 - "Schema WallSession"
+### Community 65 - "WallSession.json"
 
 Cohesion: 0.09
 Nodes (22): additionalProperties, minLength, type, format, pattern, type, properties, canvasId (+14 more)
 
-### Community 66 - "Comments API"
+### Community 66 - "imageCompression.ts"
+
+Cohesion: 0.21
+Nodes (12): ACCEPTED_IMAGE_ATTRIBUTE, ACCEPTED_IMAGE_TYPES, BANNER_MAX_WIDTH, canvasToBlob(), compressImage(), computeTargetSize(), GALLERY_MAX_WIDTH, ImageError (+4 more)
+
+### Community 67 - "GalleryEditor.test.tsx"
 
 Cohesion: 0.15
-Nodes (15): CommentWithAuthor, commentWithAuthorSchema, createComment(), hideComment(), listComments(), useComments(), useCreateComment(), useHideComment() (+7 more)
+Nodes (7): GalleryItem, MAX_GALLERY_IMAGES, setup(), Harness(), ProjectGallery(), GALLERY, setup()
 
-### Community 67 - "Project Gallery"
+### Community 68 - "handlers/search.ts"
 
-Cohesion: 0.11
-Nodes (12): GalleryItem, MediaEntry, ProjectGallery(), GALLERY, setup(), ImageViewer(), Closed(), Harness() (+4 more)
+Cohesion: 0.22
+Nodes (10): demoDataset, PROJECT_OF_THE_MOMENT, alexRivera, isDiscoverable(), buildDiscoverSections(), byCreatedAtDesc(), byHighfivesDesc(), byLastActivityDesc() (+2 more)
 
-### Community 68 - "Mock Users"
+### Community 69 - "data/users.ts"
 
 Cohesion: 0.09
 Nodes (22): amelieVasseur, avatarFor(), baptisteN, cedricP, claraMartinez, compteSupprime, enzoB, fabriceV (+14 more)
 
-### Community 69 - "Customization Handlers"
-
-Cohesion: 0.12
-Nodes (17): annickR, camillePetit, ALLOWED_IMAGE_TYPES, canCustomize(), customizationHandlers, findProjectBySlug(), MAX_IMAGE_SIZE, deleteImage() (+9 more)
-
-### Community 70 - "shadcn components.json"
+### Community 70 - "components.json"
 
 Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
-### Community 71 - "Notifications Queries"
+### Community 71 - "NotificationsPage.tsx"
 
-Cohesion: 0.17
-Nodes (18): listNotifications(), useMarkAllNotificationsRead(), useMarkNotificationRead(), useNotifications(), useNotificationsInfinite(), bucketKey(), CATEGORY_BY_TYPE, CATEGORY_LABEL (+10 more)
+Cohesion: 0.08
+Nodes (29): date-fns, useMarkAllNotificationsRead(), useMarkNotificationRead(), useNotifications(), useNotificationsInfinite(), useUnreadNotificationsCount(), NotificationPreferencesUpdateInput, NotificationSummary (+21 more)
 
-### Community 72 - "Task Board Queries"
+### Community 72 - "queries.test.tsx"
 
-Cohesion: 0.20
-Nodes (15): loadBoard(), useColumns(), useCreateColumn(), useCreateTask(), useDeleteColumn(), useDeleteTask(), useMoveTask(), useTasks() (+7 more)
+Cohesion: 0.27
+Nodes (12): loadBoard(), useColumns(), useCreateColumn(), useCreateTask(), useDeleteColumn(), useDeleteTask(), useMoveTask(), useTasks() (+4 more)
 
-### Community 73 - "Reports"
+### Community 73 - "api/projects.ts"
 
-Cohesion: 0.10
-Nodes (19): useCreateReport(), createReport(), AdminActionType, adminActionTypeSchema, adminProjectMediaSchema, AdminStats, adminStatsSchema, ReportCreateInput (+11 more)
+Cohesion: 0.07
+Nodes (26): listAdminProjects(), listAdminUsers(), listReports(), QueryValue, listMessages(), giveHighfive(), HighfiveToggleResponse, highfiveToggleResponseSchema (+18 more)
 
-### Community 74 - "Schema GalleryItem"
+### Community 74 - "GalleryItem.json"
 
 Cohesion: 0.10
 Nodes (20): additionalProperties, maxLength, minLength, type, maxLength, type, format, pattern (+12 more)
 
-### Community 75 - "Schema Fragment 75"
+### Community 75 - "properties"
 
 Cohesion: 0.10
 Nodes (21): pattern, type, maximum, minimum, type, enum, type, properties (+13 more)
 
-### Community 76 - "Schema Tag"
+### Community 76 - "Tag.json"
 
 Cohesion: 0.10
 Nodes (20): enum, type, additionalProperties, enum, type, maxLength, minLength, type (+12 more)
 
-### Community 77 - "Schema TaskUpdateInput"
+### Community 77 - "TaskUpdateInput.json"
 
 Cohesion: 0.10
 Nodes (20): additionalProperties, items, type, maxLength, type, anyOf, format, pattern (+12 more)
 
-### Community 78 - "Files & React Query"
+### Community 78 - "ProjectNewsPage.tsx"
+
+Cohesion: 0.32
+Nodes (7): useAnnouncements(), useCreateAnnouncement(), useDeleteAnnouncement(), usePinAnnouncement(), AnnouncementCreateInput, AnnouncementForm(), ProjectNewsPage()
+
+### Community 79 - "ProjectCustomizePage.tsx"
+
+Cohesion: 0.06
+Nodes (51): Règles non négociables, useUploadCustomizationImage(), useProjectHighfivers(), useAcceptJoinRequest(), useBlockMember(), useJoinRequests(), useMembers(), useRejectJoinRequest() (+43 more)
+
+### Community 80 - "api/search.ts"
+
+Cohesion: 0.08
+Nodes (18): getDiscoverFeed(), getTrendingTags(), search(), projectCustomizationSchema, projectSummarySchema, DiscoverFeed, discoverFeedSchema, DiscoverSection (+10 more)
+
+### Community 81 - "db.ts"
 
 Cohesion: 0.15
-Nodes (13): @tanstack/react-query, deleteComment(), avatarResponseSchema, deleteFile(), listFiles(), uploadAvatar(), uploadFile(), useDeleteComment() (+5 more)
+Nodes (23): AdminAction, Report, Announcement, Comment, Conversation, Message, ProjectFile, Highfive (+15 more)
 
-### Community 79 - "Projects API"
+### Community 82 - "domain/index.ts"
 
-Cohesion: 0.13
-Nodes (18): QueryValue, createProject(), deleteProject(), getProject(), listMyProjects(), listProjects(), ListProjectsQuery, projectsResponseSchema (+10 more)
+Cohesion: 0.09
+Nodes (19): adminActionSchema, ReportCreateInput, reportSchema, announcementSchema, commentSchema, highfiveSchema, comment(), comment() (+11 more)
 
-### Community 80 - "Search API"
-
-Cohesion: 0.12
-Nodes (18): getDiscoverFeed(), getTrendingTags(), search(), DiscoverFeed, discoverFeedSchema, discoverSectionIdSchema, discoverSectionSchema, SearchEntityType (+10 more)
-
-### Community 81 - "Moderation Entities"
-
-Cohesion: 0.24
-Nodes (20): AdminAction, Report, Announcement, Comment, Conversation, Message, ProjectFile, Highfive (+12 more)
-
-### Community 82 - "Comment & AdminAction Domain"
-
-Cohesion: 0.10
-Nodes (18): adminActionSchema, CommentCreateInput, commentCreateInputSchema, commentSchema, messageSchema, InvitationCreateInput, invitationCreateInputSchema, invitationSchema (+10 more)
-
-### Community 83 - "Schema Need"
+### Community 83 - "Need.json"
 
 Cohesion: 0.10
 Nodes (19): additionalProperties, default, type, format, pattern, type, maxLength, minLength (+11 more)
 
-### Community 84 - "Schema Fragment 84"
+### Community 84 - "properties"
 
 Cohesion: 0.11
 Nodes (20): maxLength, minLength, type, properties, default, type, format, pattern (+12 more)
 
-### Community 85 - "Schema ProposedTask"
+### Community 85 - "ProposedTask.json"
 
 Cohesion: 0.10
 Nodes (19): additionalProperties, default, maxLength, type, type, properties, description, sourceHints (+11 more)
 
-### Community 86 - "Schema ReportCreateInput"
+### Community 86 - "ReportCreateInput.json"
 
 Cohesion: 0.10
 Nodes (19): additionalProperties, maxLength, type, properties, detail, reason, targetId, targetType (+11 more)
 
-### Community 87 - "Community 87"
+### Community 87 - "properties"
 
 Cohesion: 0.10
 Nodes (20): properties, accent, avatar, banner, displayName, family, highfiveCount, id (+12 more)
 
-### Community 88 - "tldraw & yjs"
+### Community 88 - "cn"
 
-Cohesion: 0.17
-Nodes (15): @tldraw/editor@5.0.0, yjs@^13.6.33, @tldraw/editor, yjs, bindStoreToYjs(), observer(), isSharedRecord(), LOCAL_ORIGIN (+7 more)
+Cohesion: 0.05
+Nodes (51): useRegister(), useTags(), ConversationSummary, AUTH_TABS, AuthLayout(), AuthLayoutProps, LoginPage(), handleSubmit() (+43 more)
 
-### Community 89 - "Token Check Script"
+### Community 89 - "export-schemas.mjs"
 
 Cohesion: 0.14
 Nodes (15): checkFile(), EXEMPT_FILES, listSourceFiles(), main(), ROOT, RULES, stripComments(), \_\_dirname (+7 more)
 
-### Community 90 - "tsconfig Node"
+### Community 90 - "compilerOptions"
 
 Cohesion: 0.10
 Nodes (19): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, moduleResolution, noEmit (+11 more)
 
-### Community 91 - "Schema Highfive"
+### Community 91 - "Highfive.json"
 
 Cohesion: 0.11
 Nodes (18): additionalProperties, format, pattern, type, format, pattern, type, properties (+10 more)
 
-### Community 92 - "Schema MessageUpload"
+### Community 92 - "MessageUpload.json"
 
 Cohesion: 0.11
 Nodes (18): additionalProperties, type, maximum, minimum, type, format, pattern, type (+10 more)
 
-### Community 93 - "Schema ProjectTheme"
+### Community 93 - "ProjectTheme.json"
 
 Cohesion: 0.11
 Nodes (18): pattern, type, additionalProperties, pattern, type, pattern, type, properties (+10 more)
 
-### Community 94 - "Schema WallToTasksInput"
+### Community 94 - "WallToTasksInput.json"
 
 Cohesion: 0.11
 Nodes (18): additionalProperties, items, minItems, type, type, additionalProperties, properties, required (+10 more)
 
-### Community 95 - "Auth Hooks"
+### Community 95 - "projectInfo.ts"
 
-Cohesion: 0.17
-Nodes (14): login(), register(), useLogin(), useRegister(), Logo(), LogoProps, AuthLayout(), AuthLayoutProps (+6 more)
+Cohesion: 0.16
+Nodes (9): Need, ProjectUpdateInput, Harness(), INFO_FIELD_IDS, INFO_NEED_MIN, INFO_NEEDS_MAX, INFO_TITLE_MIN, InfoIssue (+1 more)
 
-### Community 96 - "Test Coverage Notes"
+### Community 96 - "Cahier de tests highfive-frontend"
 
 Cohesion: 0.14
 Nodes (18): Couverture par module (31 % -> 49 %), Cahier de tests highfive-frontend, Setup MSW de test (src/test/msw.ts, seedDb, loginAs), Non couvert / a faire, Observations (401 non centralise, message inscription), Tests Administration (ProjectMediaDialog), Tests Client API apiFetch, Tests Authentification (+10 more)
 
-### Community 97 - "Schema Fragment 97"
+### Community 97 - "properties"
 
 Cohesion: 0.11
 Nodes (18): type, maximum, minimum, type, cursor, limit, q, sort (+10 more)
 
-### Community 98 - "Schema Fragment 98"
+### Community 98 - "author"
 
 Cohesion: 0.11
 Nodes (18): additionalProperties, required, type, maxLength, type, maxLength, minLength, pattern (+10 more)
 
-### Community 99 - "Schema Fragment 99"
+### Community 99 - "id"
 
 Cohesion: 0.13
 Nodes (18): properties, format, type, maxLength, minLength, type, format, pattern (+10 more)
 
-### Community 100 - "Schema UserProfileUpdateInput"
+### Community 100 - "UserProfileUpdateInput.json"
 
 Cohesion: 0.11
 Nodes (17): additionalProperties, maxLength, type, maxLength, minLength, type, items, maxItems (+9 more)
 
-### Community 101 - "Schema Wall"
+### Community 101 - "Wall.json"
 
 Cohesion: 0.11
 Nodes (17): additionalProperties, format, pattern, type, properties, projectId, snapshotUrl, updatedAt (+9 more)
 
-### Community 102 - "Docker Build Cache"
+### Community 102 - "with"
 
 Cohesion: 0.11
 Nodes (18): with, cache, cache-from, cache-to, context, images, labels, name (+10 more)
 
-### Community 103 - "Wall API"
+### Community 103 - "api/wall.ts"
 
-Cohesion: 0.17
-Nodes (15): useWall(), acceptSuggestedTasks(), convertWallSelectionToTasks(), getWall(), suggestWallTasks(), AcceptSuggestedTasksInput, acceptSuggestedTasksInputSchema, proposedTaskSchema (+7 more)
+Cohesion: 0.13
+Nodes (14): acceptSuggestedTasks(), convertWallSelectionToTasks(), getWall(), suggestWallTasks(), AcceptSuggestedTasksInput, acceptSuggestedTasksInputSchema, proposedTaskSchema, wallRoleSchema (+6 more)
 
-### Community 104 - "Banner Editor & Gallery Limits"
+### Community 104 - "ProjectCard.tsx"
+
+Cohesion: 0.08
+Nodes (36): useToggleHighfive(), useDiscoverFeed(), NotFoundPage(), ProjectSummary, DiscoverSectionId, PROJECTS, setup(), CreateProjectCta() (+28 more)
+
+### Community 105 - "requests.ts"
 
 Cohesion: 0.11
-Nodes (9): MAX_GALLERY_IMAGES, BANNER, png, setup(), Harness(), UPLOADED, setup(), Harness() (+1 more)
+Nodes (14): InvitationCreateInput, invitationSchema, InvitationStatus, invitationStatusSchema, JoinRequestCreateInput, joinRequestCreateInputSchema, joinRequestSchema, JoinRequestStatus (+6 more)
 
-### Community 105 - "Theme Editor"
-
-Cohesion: 0.25
-Nodes (10): ProjectTheme, ColorField(), PaletteButton(), swatchStyle(), Harness(), ThemeEditor(), DEFAULT_PROJECT_THEME, matchPreset() (+2 more)
-
-### Community 106 - "Schema Fragment 106"
+### Community 106 - "properties"
 
 Cohesion: 0.12
 Nodes (17): enum, type, format, pattern, type, type, default, type (+9 more)
 
-### Community 107 - "Schema InvitationCreateInput"
+### Community 107 - "InvitationCreateInput.json"
 
 Cohesion: 0.12
 Nodes (16): additionalProperties, maxLength, type, properties, message, proposedRole, recipientId, enum (+8 more)
 
-### Community 108 - "Schema Fragment 108"
+### Community 108 - "theme"
 
 Cohesion: 0.12
 Nodes (17): pattern, type, pattern, type, pattern, type, accent, background (+9 more)
 
-### Community 109 - "Schema Fragment 109"
+### Community 109 - "theme"
 
 Cohesion: 0.12
 Nodes (17): pattern, type, pattern, type, pattern, type, accent, background (+9 more)
 
-### Community 110 - "Portfolio Metadata"
+### Community 110 - ".portfolio.yml"
 
 Cohesion: 0.12
 Nodes (16): authorship, contribution, course, dates, description, highlight, languages, repo (+8 more)
 
-### Community 111 - "Customization API"
+### Community 111 - "api/customization.ts"
 
 Cohesion: 0.21
-Nodes (12): CUSTOMIZATION_UNAVAILABLE_CODE, deleteCustomizationImage(), isRouteMissing(), input, updateCustomization(), uploadCustomizationImage(), whenAvailable(), invalidateProjectCards() (+4 more)
+Nodes (9): CUSTOMIZATION_UNAVAILABLE_CODE, deleteCustomizationImage(), isRouteMissing(), input, updateCustomization(), uploadCustomizationImage(), whenAvailable(), CustomizationImageUpload (+1 more)
 
-### Community 112 - "Nearby Projects"
+### Community 112 - "ProjectOverview.tsx"
 
-Cohesion: 0.32
-Nodes (11): useProjects(), NearbyProjects(), ProjectNeeds(), ProjectOverview(), ProjectOverviewSidebar(), ProjectPanel(), escapeHtml(), isSafeUrl() (+3 more)
+Cohesion: 0.12
+Nodes (22): CommentWithAuthor, useComments(), useCreateComment(), useHideComment(), useProjects(), copyLink(), CommentsSection(), CommentThread() (+14 more)
 
-### Community 113 - "Schema AnnouncementCreateInput"
+### Community 113 - "AnnouncementCreateInput.json"
 
 Cohesion: 0.12
 Nodes (15): additionalProperties, maxLength, type, type, properties, body, pinned, title (+7 more)
 
-### Community 114 - "Schema Fragment 114"
+### Community 114 - "properties"
 
 Cohesion: 0.20
 Nodes (16): additionalProperties, items, properties, required, type, default, items, maxItems (+8 more)
 
-### Community 115 - "Schema NotificationPreferencesUpdateInput"
+### Community 115 - "items"
 
 Cohesion: 0.13
 Nodes (15): items, type, items, additionalProperties, enum, properties, required, type (+7 more)
 
-### Community 116 - "Schema Fragment 116"
+### Community 116 - "properties"
 
 Cohesion: 0.12
 Nodes (16): additionalProperties, required, type, additionalProperties, properties, required, type, maxItems (+8 more)
 
-### Community 117 - "API Client Core"
+### Community 117 - "TaskDetailDialog.tsx"
 
-Cohesion: 0.16
-Nodes (12): ApiFetchOptions, ApiFetchOptionsNoSchema, buildHeaders(), buildUrl(), isFormData(), looksLikeApiErrorBody(), Method, parseBody() (+4 more)
+Cohesion: 0.39
+Nodes (8): TeamMember, Column, Task, DeleteColumnDialogProps, TaskCardProps, TaskColumnProps, TaskDetailDialogProps, TaskDetailFormProps
 
-### Community 118 - "Project & Member Hooks"
+### Community 118 - "src_domain_index_project"
 
-Cohesion: 0.29
-Nodes (12): useProjectHighfivers(), useMembers(), useProject(), useCurrentUser(), ProjectDetailSkeleton(), ProjectLayout(), ProjectOutletContext, getMembershipRole() (+4 more)
+Cohesion: 0.38
+Nodes (3): MembershipRole, LabContext, ROLE_RANK
 
-### Community 119 - "Customization Lib"
-
-Cohesion: 0.21
-Nodes (12): DEFAULT_SECTIONS, ALT_REQUIRED_MESSAGE, DraftIssue, DraftIssues, getDraftIssues(), add(), isDraftDirty(), missingAlt() (+4 more)
-
-### Community 120 - "Glossary & Capabilities"
+### Community 120 - "PRODUCT.md"
 
 Cohesion: 0.17
 Nodes (14): Legende auth/role, V2-8 Vocabulaire du glossaire, Capacite canCustomize (porteur seul), index.html point d'entree Vite, Accessibilite : pas de standard formel, Decouvrir : feed, recherche, tags, Don't invent what isn't real, Etapes (kanban) (+6 more)
 
-### Community 121 - "Schema BannerFocal"
+### Community 121 - "BannerFocal.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, properties, x, y, required, $schema, title, type (+6 more)
 
-### Community 122 - "Schema CommentCreateInput"
+### Community 122 - "CommentCreateInput.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, maxLength, minLength, type, format, pattern, type, properties (+6 more)
 
-### Community 123 - "Schema ConversationParticipantsAddInput"
+### Community 123 - "ConversationParticipantsAddInput.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, format, pattern, type, items, maxItems, minItems, type (+6 more)
 
-### Community 124 - "Schema LoginInput"
+### Community 124 - "LoginInput.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, format, pattern, type, maxLength, minLength, type, properties (+6 more)
 
-### Community 125 - "Schema NotificationPreference"
+### Community 125 - "NotificationPreference.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, items, type, enum, type, properties, channels, type (+6 more)
 
-### Community 126 - "Schema Fragment 126"
+### Community 126 - "properties"
 
 Cohesion: 0.13
 Nodes (15): default, type, properties, maxLength, minLength, type, fulfilled, label (+7 more)
 
-### Community 127 - "Schema TaskMoveInput"
+### Community 127 - "TaskMoveInput.json"
 
 Cohesion: 0.13
 Nodes (14): additionalProperties, format, pattern, type, maximum, minimum, type, properties (+6 more)
 
-### Community 128 - "Auth API"
+### Community 128 - "api/auth.ts"
 
-Cohesion: 0.18
-Nodes (13): getCurrentUser(), requestPasswordReset(), resetPassword(), LoginInput, loginInputSchema, PasswordResetInput, passwordResetInputSchema, PasswordResetRequestInput (+5 more)
+Cohesion: 0.11
+Nodes (16): getCurrentUser(), login(), logout(), register(), requestPasswordReset(), resetPassword(), LoginInput, loginInputSchema (+8 more)
 
 ### Community 129 - "Changelog"
 
 Cohesion: 0.20
 Nodes (14): Fix libelle notification admin_decision, Backend core 2.2.0 applique la personnalisation, Banniere sur les cartes projet, Changelog, 2.0.0 : Dockerfile et pipeline GitHub Actions, Contrat messagerie R-MSG8 / R-MSG9 (backend 2.1.0), Polling messagerie et notifications, Personnalisation de la fiche projet (added) (+6 more)
 
-### Community 130 - "Schema ColumnCreateInput"
+### Community 130 - "ColumnCreateInput.json"
 
 Cohesion: 0.14
 Nodes (13): additionalProperties, enum, type, maxLength, minLength, type, properties, color (+5 more)
 
-### Community 131 - "Schema CustomizationImageUpload"
+### Community 131 - "CustomizationImageUpload.json"
 
 Cohesion: 0.14
 Nodes (13): additionalProperties, format, pattern, type, properties, id, url, required (+5 more)
 
-### Community 132 - "Schema PaginatedProjectSummary"
+### Community 132 - "PaginatedProjectSummary.json"
 
 Cohesion: 0.14
 Nodes (13): additionalProperties, type, properties, items, nextCursor, total, required, $schema (+5 more)
 
-### Community 133 - "Schema Fragment 133"
+### Community 133 - "properties"
 
 Cohesion: 0.14
 Nodes (14): pattern, type, properties, enum, type, accent, participation, state (+6 more)
 
-### Community 134 - "Schema Fragment 134"
+### Community 134 - "items"
 
 Cohesion: 0.16
 Nodes (14): additionalProperties, required, type, default, items, maxItems, type, needs (+6 more)
 
-### Community 135 - "Announcements API"
-
-Cohesion: 0.29
-Nodes (11): announcementWithAuthorSchema, createAnnouncement(), deleteAnnouncement(), listAnnouncements(), pinAnnouncement(), useAnnouncements(), useCreateAnnouncement(), useDeleteAnnouncement() (+3 more)
-
-### Community 136 - "Session Queries"
-
-Cohesion: 0.25
-Nodes (4): useSession(), TokenStorage, tokenStorage, recordRequests()
-
-### Community 137 - "Customize Preview"
-
-Cohesion: 0.22
-Nodes (9): ProjectCustomization, CustomizePreview(), BANNER, OWNER, PROJECT, renderPreview(), ProjectBanner(), ProjectFicheHeader() (+1 more)
-
-### Community 138 - "Notification Items"
-
-Cohesion: 0.31
-Nodes (10): NotificationSummary, NotificationTarget, ICON_BY_TYPE, NotificationItem(), handleActivate(), NotificationItemProps, actionPhrase(), formatActors() (+2 more)
-
-### Community 139 - "Conversation Handlers"
-
-Cohesion: 0.23
-Nodes (12): conversationHandlers, DbConversation, FORBIDDEN_MIME, isMessageRequest(), messagesOf(), ownGroup(), participantsOf(), projectInfoOf() (+4 more)
-
-### Community 140 - "Schema Fragment 140"
+### Community 135 - "@testing-library/react"
 
 Cohesion: 0.15
-Nodes (13): default, type, format, pattern, type, type, properties, isMessageRequest (+5 more)
+Nodes (7): @testing-library/react, COMMENT, Props, setup(), mocks, setup(), useUnsavedChangesGuard()
 
-### Community 141 - "Schema Fragment 141"
-
-Cohesion: 0.15
-Nodes (13): additionalProperties, properties, required, type, enum, format, pattern, type (+5 more)
-
-### Community 142 - "Schema PasswordResetInput"
-
-Cohesion: 0.15
-Nodes (12): additionalProperties, maxLength, minLength, type, properties, password, token, required (+4 more)
-
-### Community 143 - "Schema Fragment 143"
-
-Cohesion: 0.15
-Nodes (13): additionalProperties, properties, required, type, focal, x, y, maximum (+5 more)
-
-### Community 144 - "Schema Fragment 144"
-
-Cohesion: 0.15
-Nodes (13): additionalProperties, properties, required, type, focal, x, y, maximum (+5 more)
-
-### Community 145 - "Schema Fragment 145"
-
-Cohesion: 0.15
-Nodes (13): maxLength, type, properties, detail, reason, status, targetType, enum (+5 more)
-
-### Community 146 - "npm Scripts"
-
-Cohesion: 0.15
-Nodes (13): scripts, build, check, check:tokens, dev, export:schemas, format, lint (+5 more)
-
-### Community 147 - "Demo Dataset"
-
-Cohesion: 0.24
-Nodes (10): demoDataset, PROJECT_OF_THE_MOMENT, alexRivera, isDiscoverable(), buildDiscoverSections(), byCreatedAtDesc(), byHighfivesDesc(), byLastActivityDesc() (+2 more)
-
-### Community 148 - "Theme Context"
-
-Cohesion: 0.22
-Nodes (9): getStoredTheme(), getSystemTheme(), ResolvedTheme, resolveTheme(), Theme, ThemeContext, ThemeContextType, ThemeProvider() (+1 more)
-
-### Community 149 - "Contrast & OKLCH"
-
-Cohesion: 0.28
-Nodes (11): contrastRatio(), ensureContrast(), ok(), hexToOklch(), isLightColor(), mixColors(), cache, deriveProjectTheme() (+3 more)
-
-### Community 150 - "Schema ApiErrorBody"
-
-Cohesion: 0.17
-Nodes (11): additionalProperties, type, type, properties, code, details, message, required (+3 more)
-
-### Community 151 - "Schema Fragment 151"
-
-Cohesion: 0.17
-Nodes (12): format, type, maxLength, minLength, type, format, pattern, type (+4 more)
-
-### Community 152 - "Schema Fragment 152"
-
-Cohesion: 0.17
-Nodes (12): additionalProperties, format, pattern, required, type, items, minItems, type (+4 more)
-
-### Community 153 - "Schema CursorPagination"
-
-Cohesion: 0.17
-Nodes (11): additionalProperties, type, maximum, minimum, type, properties, cursor, limit (+3 more)
-
-### Community 154 - "Schema CustomizationSection"
-
-Cohesion: 0.17
-Nodes (11): additionalProperties, enum, type, properties, id, visible, required, $schema (+3 more)
-
-### Community 155 - "Community 155"
-
-Cohesion: 0.17
-Nodes (12): properties, read, target, targetType, type, default, type, oneOf (+4 more)
-
-### Community 156 - "Schema Fragment 156"
-
-Cohesion: 0.17
-Nodes (12): oneOf, oneOf, maxLength, type, format, pattern, type, properties (+4 more)
-
-### Community 157 - "Schema Fragment 157"
-
-Cohesion: 0.17
-Nodes (12): additionalProperties, properties, required, type, format, pattern, type, author (+4 more)
-
-### Community 158 - "Schema Fragment 158"
-
-Cohesion: 0.17
-Nodes (12): additionalProperties, properties, required, type, format, pattern, type, alt (+4 more)
-
-### Community 159 - "Schema Fragment 159"
-
-Cohesion: 0.17
-Nodes (12): format, pattern, type, avatar, displayName, id, reporter, username (+4 more)
-
-### Community 160 - "Schema Fragment 160"
-
-Cohesion: 0.17
-Nodes (12): additionalProperties, required, type, maxItems, type, properties, banner, gallery (+4 more)
-
-### Community 161 - "Schema Fragment 161"
-
-Cohesion: 0.17
-Nodes (12): maxLength, minLength, type, additionalProperties, properties, required, type, alt (+4 more)
-
-### Community 162 - "Schema Fragment 162"
-
-Cohesion: 0.17
-Nodes (12): format, type, maxLength, minLength, type, additionalProperties, properties, required (+4 more)
-
-### Community 163 - "E2E Workflow"
-
-Cohesion: 0.17
-Nodes (11): secrets, uses, with, jobs, e2e, name, on, push (+3 more)
-
-### Community 164 - "Layouts & Navigation"
-
-Cohesion: 0.30
-Nodes (8): NavigationProgress(), SiteFooter(), OutletFallback(), SiteLayout(), SiteMobileTabBar(), NavigationPendingContext, useNavigationPending(), preloadMainPagesWhenIdle()
-
-### Community 165 - "Image Viewer Zoom"
-
-Cohesion: 0.36
-Nodes (11): clamp(), ViewerBody(), applyZoom(), handleClick(), handleKeyDown(), handlePointerDown(), handlePointerMove(), handleWheel() (+3 more)
-
-### Community 166 - "Schema ConversationUpdateInput"
-
-Cohesion: 0.18
-Nodes (10): additionalProperties, properties, title, required, $schema, title, maxLength, minLength (+2 more)
-
-### Community 167 - "Schema MessageBodyUpdateInput"
-
-Cohesion: 0.18
-Nodes (10): additionalProperties, maxLength, minLength, type, properties, body, required, $schema (+2 more)
-
-### Community 168 - "Schema MessageCreateInput"
-
-Cohesion: 0.18
-Nodes (10): additionalProperties, oneOf, maxLength, type, properties, attachment, body, $schema (+2 more)
-
-### Community 169 - "Schema Fragment 169"
-
-Cohesion: 0.18
-Nodes (11): oneOf, oneOf, maxLength, type, default, type, properties, attachment (+3 more)
-
-### Community 170 - "Schema Fragment 170"
-
-Cohesion: 0.25
-Nodes (11): additionalProperties, items, required, type, items, tags, items, maxItems (+3 more)
-
-### Community 171 - "Schema Fragment 171"
-
-Cohesion: 0.18
-Nodes (11): maxLength, type, properties, detail, reporterId, status, format, pattern (+3 more)
-
-### Community 172 - "Schema PasswordResetRequestInput"
-
-Cohesion: 0.18
-Nodes (10): additionalProperties, format, pattern, type, properties, email, required, $schema (+2 more)
-
-### Community 173 - "Schema Fragment 173"
-
-Cohesion: 0.24
-Nodes (11): maxLength, type, items, additionalProperties, properties, required, type, caption (+3 more)
-
-### Community 174 - "Schema Fragment 174"
-
-Cohesion: 0.20
-Nodes (10): format, pattern, type, type, properties, createdAt, projectTitle, type (+2 more)
-
-### Community 175 - "Schema DiscoverSection"
-
-Cohesion: 0.20
-Nodes (9): additionalProperties, properties, seeAll, required, $schema, additionalProperties, type, title (+1 more)
-
-### Community 176 - "Schema Fragment 176"
-
-Cohesion: 0.20
-Nodes (10): enum, type, format, type, maxLength, type, properties, accountStatus (+2 more)
-
-### Community 177 - "Schema Fragment 177"
-
-Cohesion: 0.29
-Nodes (10): items, additionalProperties, required, type, default, items, maxItems, type (+2 more)
-
-### Community 178 - "Schema SearchResults"
-
-Cohesion: 0.20
-Nodes (9): additionalProperties, properties, users, $schema, title, type, additionalProperties, required (+1 more)
-
-### Community 179 - "Schema Fragment 179"
-
-Cohesion: 0.20
-Nodes (10): enum, type, format, type, maxLength, type, accountStatus, avatar (+2 more)
-
-### Community 180 - "MSW Service Worker"
-
-Cohesion: 0.36
-Nodes (8): activeClientIds, getResponse(), handleRequest(), IS_MOCKED_RESPONSE, resolveMainClient(), respondWithMock(), sendToClient(), serializeRequest()
-
-### Community 181 - "Task Board Types"
-
-Cohesion: 0.33
-Nodes (9): TeamMember, Column, Task, DeleteColumnDialogProps, TaskCardProps, TaskColumnProps, TaskDetailDialogProps, toggleAssignee() (+1 more)
-
-### Community 182 - "App Root"
-
-Cohesion: 0.36
-Nodes (4): App(), ScrollToTop(), ScrollToTopButton(), scrollScope()
-
-### Community 183 - "Project Banner"
-
-Cohesion: 0.22
-Nodes (5): ProjectBanner, banner, BANNER, PROJECT, renderCard()
-
-### Community 185 - "Schema JoinRequestCreateInput"
-
-Cohesion: 0.22
-Nodes (8): additionalProperties, maxLength, type, properties, message, $schema, title, type
-
-### Community 186 - "Community 186"
-
-Cohesion: 0.22
-Nodes (9): minItems, type, properties, actors, read, target, default, type (+1 more)
-
-### Community 187 - "CI Pipeline"
-
-Cohesion: 0.22
-Nodes (8): env, IMAGE_NAME, REGISTRY, jobs, test, name, name, runs-on
-
-### Community 188 - "Test Render Helpers"
-
-Cohesion: 0.36
-Nodes (7): setup(), joinAction(), createTestQueryClient(), LocationProbe(), Providers(), renderRoutes(), renderWithProviders()
-
-### Community 189 - "Community 189"
-
-Cohesion: 0.22
-Nodes (6): BASE, DEFAULT, IMAGE, NEED, renderOverview(), state
-
-### Community 190 - "Community 190"
-
-Cohesion: 0.22
-Nodes (6): buildCustomizationImages(), CUSTOMIZATIONS, FixtureImage, IMAGES, sections(), DbCustomizationImage
-
-### Community 191 - "Community 191"
-
-Cohesion: 0.25
-Nodes (7): context, build, container_name, ports, restart, services, frontend
-
-### Community 192 - "Community 192"
-
-Cohesion: 0.25
-Nodes (8): Tests Lab : Mur et Etapes, Routes Tableau blanc, Suggestion de taches IA du Mur, Frontiere api -> ai (U1-U4, R-IA), Temps reel hors perimetre (Yjs/Hocuspocus), Regles Tableau blanc R-W1..R-W3, V2-10 Mur remplace Canvas + Moodboard, Tableau blanc (tldraw, temps reel)
-
-### Community 193 - "Schema Fragment 193"
-
-Cohesion: 0.25
-Nodes (8): format, type, maxLength, minLength, type, properties, avatar, displayName
-
-### Community 194 - "Schema Fragment 194"
-
-Cohesion: 0.25
-Nodes (8): additionalProperties, properties, required, type, avatar, displayName, owner, username
-
-### Community 195 - "Schema Fragment 195"
-
-Cohesion: 0.25
-Nodes (8): properties, format, type, maxLength, minLength, type, avatar, displayName
-
-### Community 196 - "Schema Fragment 196"
-
-Cohesion: 0.25
-Nodes (8): format, type, maxLength, minLength, type, properties, avatar, displayName
-
-### Community 197 - "Schema Fragment 197"
-
-Cohesion: 0.25
-Nodes (8): additionalProperties, properties, required, type, avatar, displayName, owner, username
-
-### Community 198 - "Community 198"
-
-Cohesion: 0.25
-Nodes (8): author, excerpt, projectSlug, projectTitle, target, additionalProperties, properties, type
-
-### Community 199 - "Schema Fragment 199"
-
-Cohesion: 0.25
-Nodes (8): maxLength, minLength, type, properties, alt, url, pattern, type
-
-### Community 200 - "Community 200"
-
-Cohesion: 0.29
-Nodes (8): type, nextCursor, total, properties, maximum, minimum, type, properties
-
-### Community 201 - "Community 201"
-
-Cohesion: 0.25
-Nodes (8): favicon.svg (purple lightning-bolt favicon with blurred gradient glows), bluesky-icon symbol, discord-icon symbol, documentation-icon symbol, github-icon symbol, icons.svg (SVG symbol sprite of social/docs icons), social-icon symbol, x-icon symbol
-
-### Community 202 - "Community 202"
-
-Cohesion: 0.25
-Nodes (6): AdminProjectMedia, IMAGE_BASE, MEDIA, mocks, PROJECT, setup()
-
-### Community 203 - "Community 203"
-
-Cohesion: 0.29
-Nodes (6): captured, drop(), Harness(), props(), Row, ROWS
-
-### Community 204 - "Schema tsconfig"
-
-Cohesion: 0.25
-Nodes (7): compilerOptions, baseUrl, paths, files, @features/_, @shared/_, references
-
-### Community 205 - "Schema Fragment 205"
-
-Cohesion: 0.29
-Nodes (7): format, pattern, type, items, minItems, type, participantIds
-
-### Community 206 - "Schema Fragment 206"
-
-Cohesion: 0.29
-Nodes (7): enum, type, maxLength, type, properties, accountStatus, bio
-
-### Community 207 - "Schema Fragment 207"
-
-Cohesion: 0.29
-Nodes (7): format, pattern, type, readBy, default, items, type
-
-### Community 208 - "Community 208"
-
-Cohesion: 0.29
-Nodes (7): items, minItems, type, format, pattern, type, actorIds
-
-### Community 209 - "Community 209"
-
-Cohesion: 0.29
-Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
-
-### Community 210 - "Community 210"
-
-Cohesion: 0.29
-Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
-
-### Community 211 - "Community 211"
-
-Cohesion: 0.29
-Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
-
-### Community 212 - "Community 212"
-
-Cohesion: 0.29
-Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
-
-### Community 213 - "Community 213"
-
-Cohesion: 0.29
-Nodes (7): properties, token, user, type, additionalProperties, required, type
-
-### Community 214 - "Schema Slug"
-
-Cohesion: 0.29
-Nodes (6): maxLength, minLength, pattern, $schema, title, type
-
-### Community 215 - "Schema Username"
-
-Cohesion: 0.29
-Nodes (6): maxLength, minLength, pattern, $schema, title, type
-
-### Community 216 - "Community 216"
-
-Cohesion: 0.43
-Nodes (7): steps, id, if, name, run, uses, steps
-
-### Community 217 - "Community 217"
+### Community 136 - "ProjectCustomizePage.test.tsx"
 
 Cohesion: 0.29
 Nodes (3): mocks, png, renderPage()
 
-### Community 218 - "Community 218"
+### Community 137 - "parcours.test.tsx"
+
+Cohesion: 0.17
+Nodes (18): Vérification, setup(), joinAction(), labRoutes(), teamRoutes(), getStoredTheme(), getSystemTheme(), ResolvedTheme (+10 more)
+
+### Community 138 - "presence.ts"
+
+Cohesion: 0.19
+Nodes (10): @hocuspocus/provider, @tldraw/editor, Awareness, presencesFromAwareness(), PresenceState, presenceStateSchema, publishLocalPresence(), presenceColorFor() (+2 more)
+
+### Community 139 - "handlers/conversations.ts"
+
+Cohesion: 0.11
+Nodes (14): conversationCreateInputSchema, conversationUpdateInputSchema, GROUP_MAX_PARTICIPANTS, MessageAttachmentPreview, DbConversation, FORBIDDEN_MIME, isMessageRequest(), messagesOf() (+6 more)
+
+### Community 140 - "properties"
+
+Cohesion: 0.15
+Nodes (13): default, type, format, pattern, type, type, properties, isMessageRequest (+5 more)
+
+### Community 141 - "id"
+
+Cohesion: 0.15
+Nodes (13): additionalProperties, properties, required, type, enum, format, pattern, type (+5 more)
+
+### Community 142 - "PasswordResetInput.json"
+
+Cohesion: 0.15
+Nodes (12): additionalProperties, maxLength, minLength, type, properties, password, token, required (+4 more)
+
+### Community 143 - "focal"
+
+Cohesion: 0.15
+Nodes (13): additionalProperties, properties, required, type, focal, x, y, maximum (+5 more)
+
+### Community 144 - "focal"
+
+Cohesion: 0.15
+Nodes (13): additionalProperties, properties, required, type, focal, x, y, maximum (+5 more)
+
+### Community 145 - "properties"
+
+Cohesion: 0.15
+Nodes (13): maxLength, type, properties, detail, reason, status, targetType, enum (+5 more)
+
+### Community 146 - "scripts"
+
+Cohesion: 0.15
+Nodes (13): scripts, build, check, check:tokens, dev, export:schemas, format, lint (+5 more)
+
+### Community 147 - "ImageViewer"
+
+Cohesion: 0.18
+Nodes (6): ImageViewer(), Closed(), Harness(), image(), IMAGES, pan()
+
+### Community 148 - "vite.config.ts"
+
+Cohesion: 0.40
+Nodes (3): @tailwindcss/vite, vite, @vitejs/plugin-react
+
+### Community 149 - "HighFive! — frontend"
+
+Cohesion: 0.33
+Nodes (5): Carte du code, Git, graphify, HighFive! — frontend, Économie de tokens
+
+### Community 150 - "ApiErrorBody.json"
+
+Cohesion: 0.17
+Nodes (11): additionalProperties, type, type, properties, code, details, message, required (+3 more)
+
+### Community 151 - "properties"
+
+Cohesion: 0.17
+Nodes (12): format, type, maxLength, minLength, type, format, pattern, type (+4 more)
+
+### Community 152 - "items"
+
+Cohesion: 0.17
+Nodes (12): additionalProperties, format, pattern, required, type, items, minItems, type (+4 more)
+
+### Community 153 - "CursorPagination.json"
+
+Cohesion: 0.17
+Nodes (11): additionalProperties, type, maximum, minimum, type, properties, cursor, limit (+3 more)
+
+### Community 154 - "CustomizationSection.json"
+
+Cohesion: 0.17
+Nodes (11): additionalProperties, enum, type, properties, id, visible, required, $schema (+3 more)
+
+### Community 155 - "properties"
+
+Cohesion: 0.17
+Nodes (12): properties, read, target, targetType, type, default, type, oneOf (+4 more)
+
+### Community 156 - "properties"
+
+Cohesion: 0.17
+Nodes (12): oneOf, oneOf, maxLength, type, format, pattern, type, properties (+4 more)
+
+### Community 157 - "properties"
+
+Cohesion: 0.17
+Nodes (12): additionalProperties, properties, required, type, format, pattern, type, author (+4 more)
+
+### Community 158 - "id"
+
+Cohesion: 0.17
+Nodes (12): additionalProperties, properties, required, type, format, pattern, type, alt (+4 more)
+
+### Community 159 - "id"
+
+Cohesion: 0.17
+Nodes (12): format, pattern, type, avatar, displayName, id, reporter, username (+4 more)
+
+### Community 160 - "properties"
+
+Cohesion: 0.17
+Nodes (12): additionalProperties, required, type, maxItems, type, properties, banner, gallery (+4 more)
+
+### Community 161 - "properties"
+
+Cohesion: 0.17
+Nodes (12): maxLength, minLength, type, additionalProperties, properties, required, type, alt (+4 more)
+
+### Community 162 - "properties"
+
+Cohesion: 0.17
+Nodes (12): format, type, maxLength, minLength, type, additionalProperties, properties, required (+4 more)
+
+### Community 163 - "e2e"
+
+Cohesion: 0.17
+Nodes (11): secrets, uses, with, jobs, e2e, name, on, push (+3 more)
+
+### Community 165 - "ViewerBody"
+
+Cohesion: 0.36
+Nodes (11): clamp(), ViewerBody(), applyZoom(), handleClick(), handleKeyDown(), handlePointerDown(), handlePointerMove(), handleWheel() (+3 more)
+
+### Community 166 - "ConversationUpdateInput.json"
+
+Cohesion: 0.18
+Nodes (10): additionalProperties, properties, title, required, $schema, title, maxLength, minLength (+2 more)
+
+### Community 167 - "MessageBodyUpdateInput.json"
+
+Cohesion: 0.18
+Nodes (10): additionalProperties, maxLength, minLength, type, properties, body, required, $schema (+2 more)
+
+### Community 168 - "MessageCreateInput.json"
+
+Cohesion: 0.18
+Nodes (10): additionalProperties, oneOf, maxLength, type, properties, attachment, body, $schema (+2 more)
+
+### Community 169 - "properties"
+
+Cohesion: 0.18
+Nodes (11): oneOf, oneOf, maxLength, type, default, type, properties, attachment (+3 more)
+
+### Community 170 - "items"
+
+Cohesion: 0.25
+Nodes (11): additionalProperties, items, required, type, items, tags, items, maxItems (+3 more)
+
+### Community 171 - "properties"
+
+Cohesion: 0.18
+Nodes (11): maxLength, type, properties, detail, reporterId, status, format, pattern (+3 more)
+
+### Community 172 - "PasswordResetRequestInput.json"
+
+Cohesion: 0.18
+Nodes (10): additionalProperties, format, pattern, type, properties, email, required, $schema (+2 more)
+
+### Community 173 - "properties"
+
+Cohesion: 0.24
+Nodes (11): maxLength, type, items, additionalProperties, properties, required, type, caption (+3 more)
+
+### Community 174 - "properties"
+
+Cohesion: 0.20
+Nodes (10): format, pattern, type, type, properties, createdAt, projectTitle, type (+2 more)
+
+### Community 175 - "DiscoverSection.json"
+
+Cohesion: 0.20
+Nodes (9): additionalProperties, properties, seeAll, required, $schema, additionalProperties, type, title (+1 more)
+
+### Community 176 - "properties"
+
+Cohesion: 0.20
+Nodes (10): enum, type, format, type, maxLength, type, properties, accountStatus (+2 more)
+
+### Community 177 - "items"
 
 Cohesion: 0.29
-Nodes (3): ErrorBoundary, Props, State
+Nodes (10): items, additionalProperties, required, type, default, items, maxItems, type (+2 more)
 
-### Community 219 - "Schema ConversationDetail"
+### Community 178 - "SearchResults.json"
+
+Cohesion: 0.20
+Nodes (9): additionalProperties, properties, users, $schema, title, type, additionalProperties, required (+1 more)
+
+### Community 179 - "properties"
+
+Cohesion: 0.20
+Nodes (10): enum, type, format, type, maxLength, type, accountStatus, avatar (+2 more)
+
+### Community 180 - "mockServiceWorker.js"
+
+Cohesion: 0.36
+Nodes (8): activeClientIds, getResponse(), handleRequest(), IS_MOCKED_RESPONSE, resolveMainClient(), respondWithMock(), sendToClient(), serializeRequest()
+
+### Community 182 - "markdown.ts"
+
+Cohesion: 0.70
+Nodes (4): escapeHtml(), isSafeUrl(), renderInline(), renderRestrictedMarkdown()
+
+### Community 183 - "@testing-library/user-event"
+
+Cohesion: 0.12
+Nodes (12): @testing-library/user-event, AdminProjectMedia, ProposedTask, IMAGE_BASE, MEDIA, mocks, PROJECT, setup() (+4 more)
+
+### Community 184 - "Table"
+
+Cohesion: 0.12
+Nodes (6): buildDb(), byShallowEquality(), Table, createSessions(), PersistedSessions, storage()
+
+### Community 185 - "JoinRequestCreateInput.json"
+
+Cohesion: 0.22
+Nodes (8): additionalProperties, maxLength, type, properties, message, $schema, title, type
+
+### Community 186 - "properties"
+
+Cohesion: 0.22
+Nodes (9): minItems, type, properties, actors, read, target, default, type (+1 more)
+
+### Community 187 - "test"
+
+Cohesion: 0.22
+Nodes (8): env, IMAGE_NAME, REGISTRY, jobs, test, name, name, runs-on
+
+### Community 188 - "vitest"
+
+Cohesion: 0.16
+Nodes (11): vitest, tokenStorage, ALEX, ANNICK, loginViaApi(), resetDb(), seedDb(), loginAs() (+3 more)
+
+### Community 191 - "frontend"
+
+Cohesion: 0.25
+Nodes (7): context, build, container_name, ports, restart, services, frontend
+
+### Community 192 - "Tableau blanc (tldraw, temps reel)"
+
+Cohesion: 0.25
+Nodes (8): Tests Lab : Mur et Etapes, Routes Tableau blanc, Suggestion de taches IA du Mur, Frontiere api -> ai (U1-U4, R-IA), Temps reel hors perimetre (Yjs/Hocuspocus), Regles Tableau blanc R-W1..R-W3, V2-10 Mur remplace Canvas + Moodboard, Tableau blanc (tldraw, temps reel)
+
+### Community 193 - "properties"
+
+Cohesion: 0.25
+Nodes (8): format, type, maxLength, minLength, type, properties, avatar, displayName
+
+### Community 194 - "properties"
+
+Cohesion: 0.25
+Nodes (8): additionalProperties, properties, required, type, avatar, displayName, owner, username
+
+### Community 195 - "properties"
+
+Cohesion: 0.25
+Nodes (8): properties, format, type, maxLength, minLength, type, avatar, displayName
+
+### Community 196 - "properties"
+
+Cohesion: 0.25
+Nodes (8): format, type, maxLength, minLength, type, properties, avatar, displayName
+
+### Community 197 - "properties"
+
+Cohesion: 0.25
+Nodes (8): additionalProperties, properties, required, type, avatar, displayName, owner, username
+
+### Community 198 - "properties"
+
+Cohesion: 0.25
+Nodes (8): author, excerpt, projectSlug, projectTitle, target, additionalProperties, properties, type
+
+### Community 199 - "properties"
+
+Cohesion: 0.25
+Nodes (8): maxLength, minLength, type, properties, alt, url, pattern, type
+
+### Community 200 - "total"
+
+Cohesion: 0.29
+Nodes (8): type, nextCursor, total, properties, maximum, minimum, type, properties
+
+### Community 201 - "icons.svg (SVG symbol sprite of social/docs icons)"
+
+Cohesion: 0.25
+Nodes (8): favicon.svg (purple lightning-bolt favicon with blurred gradient glows), bluesky-icon symbol, discord-icon symbol, documentation-icon symbol, github-icon symbol, icons.svg (SVG symbol sprite of social/docs icons), social-icon symbol, x-icon symbol
+
+### Community 204 - "tsconfig.json"
+
+Cohesion: 0.25
+Nodes (7): compilerOptions, baseUrl, paths, files, @features/_, @shared/_, references
+
+### Community 205 - "items"
+
+Cohesion: 0.29
+Nodes (7): format, pattern, type, items, minItems, type, participantIds
+
+### Community 206 - "properties"
+
+Cohesion: 0.29
+Nodes (7): enum, type, maxLength, type, properties, accountStatus, bio
+
+### Community 207 - "readBy"
+
+Cohesion: 0.29
+Nodes (7): format, pattern, type, readBy, default, items, type
+
+### Community 208 - "items"
+
+Cohesion: 0.29
+Nodes (7): items, minItems, type, format, pattern, type, actorIds
+
+### Community 209 - "properties"
+
+Cohesion: 0.29
+Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
+
+### Community 210 - "properties"
+
+Cohesion: 0.29
+Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
+
+### Community 211 - "properties"
+
+Cohesion: 0.29
+Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
+
+### Community 212 - "properties"
+
+Cohesion: 0.29
+Nodes (7): type, properties, nextCursor, total, maximum, minimum, type
+
+### Community 213 - "user"
+
+Cohesion: 0.29
+Nodes (7): properties, token, user, type, additionalProperties, required, type
+
+### Community 214 - "Slug.json"
+
+Cohesion: 0.29
+Nodes (6): maxLength, minLength, pattern, $schema, title, type
+
+### Community 215 - "Username.json"
+
+Cohesion: 0.29
+Nodes (6): maxLength, minLength, pattern, $schema, title, type
+
+### Community 216 - "steps"
+
+Cohesion: 0.43
+Nodes (7): steps, id, if, name, run, uses, steps
+
+### Community 219 - "ConversationDetail.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 220 - "Schema ConversationSummary"
+### Community 220 - "ConversationSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 221 - "Schema CurrentUser"
+### Community 221 - "CurrentUser.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 222 - "Community 222"
+### Community 222 - "interests"
 
 Cohesion: 0.33
 Nodes (6): default, items, maxItems, type, type, interests
 
-### Community 223 - "Schema Id"
+### Community 223 - "Id.json"
 
 Cohesion: 0.33
 Nodes (5): format, pattern, $schema, title, type
 
-### Community 224 - "Schema IsoDateTime"
+### Community 224 - "IsoDateTime.json"
 
 Cohesion: 0.33
 Nodes (5): format, pattern, $schema, title, type
 
-### Community 225 - "Schema MessageWithAuthor"
+### Community 225 - "MessageWithAuthor.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 226 - "Schema NotificationSummary"
+### Community 226 - "NotificationSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 227 - "Community 227"
+### Community 227 - "items"
 
 Cohesion: 0.33
 Nodes (6): items, minItems, type, additionalProperties, required, actors
 
-### Community 228 - "Schema PaginatedCurrentUser"
+### Community 228 - "PaginatedCurrentUser.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 229 - "Schema PaginatedMessageWithAuthor"
+### Community 229 - "PaginatedMessageWithAuthor.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 230 - "Community 230"
+### Community 230 - "readBy"
 
 Cohesion: 0.33
 Nodes (6): format, pattern, readBy, default, items, type
 
-### Community 231 - "Schema PaginatedNotificationSummary"
+### Community 231 - "PaginatedNotificationSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 232 - "Community 232"
+### Community 232 - "items"
 
 Cohesion: 0.33
 Nodes (6): items, minItems, type, format, pattern, actorIds
 
-### Community 233 - "Schema Fragment 233"
+### Community 233 - "items"
 
 Cohesion: 0.53
 Nodes (6): items, additionalProperties, items, required, type, items
 
-### Community 234 - "Schema PaginatedReportSummary"
+### Community 234 - "PaginatedReportSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 235 - "Schema Project"
+### Community 235 - "Project.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 236 - "Schema ProjectCustomization"
+### Community 236 - "ProjectCustomization.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 237 - "Schema ProjectSummary"
+### Community 237 - "ProjectSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 238 - "Schema ReportSummary"
+### Community 238 - "ReportSummary.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 239 - "Schema Session"
+### Community 239 - "Session.json"
 
 Cohesion: 0.33
 Nodes (5): additionalProperties, required, $schema, title, type
 
-### Community 240 - "Community 240"
+### Community 240 - "interests"
 
 Cohesion: 0.33
 Nodes (6): default, items, maxItems, type, type, interests
 
-### Community 241 - "Community 241"
+### Community 241 - "permissions"
 
 Cohesion: 0.40
 Nodes (6): permissions, checks, contents, packages, pull-requests, permissions
 
-### Community 242 - "Community 242"
-
-Cohesion: 0.33
-Nodes (4): vite@^8.0.12, @vitejs/plugin-react@^6.0.1, vite, @vitejs/plugin-react
-
-### Community 243 - "Community 243"
-
-Cohesion: 0.47
-Nodes (5): MembershipRole, Project, LabContext, TeamMemberActions, ProjectCapabilities
-
-### Community 244 - "Community 244"
-
-Cohesion: 0.47
-Nodes (4): ACCENT_NAMES, ACCENT_PRESETS, presetColor(), css
-
-### Community 245 - "Schema AccentColor"
+### Community 245 - "AccentColor.json"
 
 Cohesion: 0.40
 Nodes (4): pattern, $schema, title, type
 
-### Community 246 - "Schema AccountStatus"
+### Community 246 - "AccountStatus.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 247 - "Schema AdminActionType"
+### Community 247 - "AdminActionType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 248 - "Schema Fragment 248"
+### Community 248 - "items"
 
 Cohesion: 0.40
 Nodes (5): additionalProperties, required, items, type, participants
 
-### Community 249 - "Schema Fragment 249"
+### Community 249 - "projectSlug"
 
 Cohesion: 0.40
 Nodes (5): maxLength, minLength, pattern, type, projectSlug
 
-### Community 250 - "Community 250"
+### Community 250 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 251 - "Schema Fragment 251"
+### Community 251 - "projectSlug"
 
 Cohesion: 0.40
 Nodes (5): maxLength, minLength, pattern, type, projectSlug
 
-### Community 252 - "Community 252"
+### Community 252 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 253 - "Schema ConversationType"
+### Community 253 - "ConversationType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 254 - "Community 254"
+### Community 254 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 255 - "Schema CustomizationSectionId"
+### Community 255 - "CustomizationSectionId.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 256 - "Community 256"
+### Community 256 - "slug"
 
 Cohesion: 0.40
 Nodes (5): slug, maxLength, minLength, pattern, type
 
-### Community 257 - "Schema DiscoverSectionId"
+### Community 257 - "DiscoverSectionId.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 258 - "Schema HexColor"
+### Community 258 - "HexColor.json"
 
 Cohesion: 0.40
 Nodes (4): pattern, $schema, title, type
 
-### Community 259 - "Schema InvitationStatus"
+### Community 259 - "InvitationStatus.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 260 - "Schema JoinRequestStatus"
+### Community 260 - "JoinRequestStatus.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 261 - "Schema MembershipRole"
+### Community 261 - "MembershipRole.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 262 - "Schema MessageAttachmentKind"
+### Community 262 - "MessageAttachmentKind.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 263 - "Community 263"
+### Community 263 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 264 - "Schema NotificationChannel"
+### Community 264 - "NotificationChannel.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 265 - "Community 265"
+### Community 265 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 266 - "Schema NotificationTargetType"
+### Community 266 - "NotificationTargetType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 267 - "Schema NotificationType"
+### Community 267 - "NotificationType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 268 - "Community 268"
+### Community 268 - "interests"
 
 Cohesion: 0.40
 Nodes (5): default, items, maxItems, type, interests
 
-### Community 269 - "Schema Fragment 269"
+### Community 269 - "items"
 
 Cohesion: 0.50
 Nodes (5): additionalProperties, items, required, type, items
 
-### Community 270 - "Community 270"
+### Community 270 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 271 - "Schema Fragment 271"
+### Community 271 - "items"
 
 Cohesion: 0.50
 Nodes (5): additionalProperties, items, required, type, items
 
-### Community 272 - "Community 272"
+### Community 272 - "slug"
 
 Cohesion: 0.40
 Nodes (5): slug, maxLength, minLength, pattern, type
 
-### Community 273 - "Schema Fragment 273"
+### Community 273 - "items"
 
 Cohesion: 0.50
 Nodes (5): additionalProperties, items, required, type, items
 
-### Community 274 - "Schema Participation"
+### Community 274 - "Participation.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 275 - "Schema PlatformRole"
+### Community 275 - "PlatformRole.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 276 - "Schema Fragment 276"
+### Community 276 - "focal"
 
 Cohesion: 0.40
 Nodes (5): additionalProperties, properties, required, type, focal
 
-### Community 277 - "Community 277"
+### Community 277 - "slug"
 
 Cohesion: 0.40
 Nodes (5): slug, maxLength, minLength, pattern, type
 
-### Community 278 - "Community 278"
+### Community 278 - "tags"
 
 Cohesion: 0.40
 Nodes (5): tags, items, maxItems, minItems, type
 
-### Community 279 - "Schema Fragment 279"
+### Community 279 - "id"
 
 Cohesion: 0.40
 Nodes (5): enum, format, pattern, type, id
 
-### Community 280 - "Schema ProjectState"
+### Community 280 - "ProjectState.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 281 - "Community 281"
+### Community 281 - "slug"
 
 Cohesion: 0.40
 Nodes (5): slug, maxLength, minLength, pattern, type
 
-### Community 282 - "Schema ProjectTransition"
+### Community 282 - "ProjectTransition.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 283 - "Schema ReportReason"
+### Community 283 - "ReportReason.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 284 - "Schema ReportStatus"
+### Community 284 - "ReportStatus.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 285 - "Schema ReportTargetType"
+### Community 285 - "ReportTargetType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 286 - "Schema SearchEntityType"
+### Community 286 - "SearchEntityType.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 287 - "Schema Fragment 287"
+### Community 287 - "items"
 
 Cohesion: 0.50
 Nodes (5): additionalProperties, items, required, type, items
 
-### Community 288 - "Schema Fragment 288"
+### Community 288 - "projects"
 
 Cohesion: 0.40
 Nodes (5): additionalProperties, properties, required, type, projects
 
-### Community 289 - "Schema SearchSort"
+### Community 289 - "SearchSort.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 290 - "Community 290"
+### Community 290 - "username"
 
 Cohesion: 0.40
 Nodes (5): username, maxLength, minLength, pattern, type
 
-### Community 291 - "Schema TagAccent"
+### Community 291 - "TagAccent.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 292 - "Schema TagFamily"
+### Community 292 - "TagFamily.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 293 - "Schema Visibility"
+### Community 293 - "Visibility.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 294 - "Schema WallRole"
+### Community 294 - "WallRole.json"
 
 Cohesion: 0.40
 Nodes (4): enum, $schema, title, type
 
-### Community 295 - "Community 295"
+### Community 295 - "build-and-push"
 
 Cohesion: 0.40
 Nodes (5): if, name, needs, runs-on, build-and-push
 
-### Community 296 - "Community 296"
+### Community 296 - "on"
 
 Cohesion: 0.40
 Nodes (5): on, pull_request, push, branches, branches
 
-### Community 298 - "Schema Fragment 298"
+### Community 298 - "adminId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, adminId
 
-### Community 299 - "Schema Fragment 299"
+### Community 299 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 300 - "Schema Fragment 300"
+### Community 300 - "projectId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, projectId
 
-### Community 301 - "Community 301"
+### Community 301 - "title"
 
 Cohesion: 0.50
 Nodes (4): title, maxLength, minLength, type
 
-### Community 302 - "Schema Fragment 302"
+### Community 302 - "adminId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, adminId
 
-### Community 303 - "Schema Fragment 303"
+### Community 303 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 304 - "Community 304"
+### Community 304 - "sentAt"
 
 Cohesion: 0.50
 Nodes (4): sentAt, format, pattern, type
 
-### Community 305 - "Community 305"
+### Community 305 - "title"
 
 Cohesion: 0.50
 Nodes (4): title, maxLength, minLength, type
 
-### Community 306 - "Community 306"
+### Community 306 - "unreadCount"
 
 Cohesion: 0.50
 Nodes (4): unreadCount, maximum, minimum, type
 
-### Community 307 - "Schema Fragment 307"
+### Community 307 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 308 - "Schema Fragment 308"
+### Community 308 - "displayName"
 
 Cohesion: 0.50
 Nodes (4): maxLength, minLength, type, displayName
 
-### Community 309 - "Schema Fragment 309"
+### Community 309 - "email"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, email
 
-### Community 310 - "Schema Fragment 310"
+### Community 310 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 311 - "Schema Fragment 311"
+### Community 311 - "lastVisitAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, lastVisitAt
 
-### Community 312 - "Schema Fragment 312"
+### Community 312 - "highfiveCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, highfiveCount
 
-### Community 313 - "Community 313"
+### Community 313 - "types"
 
 Cohesion: 0.50
 Nodes (4): enum, types, items, type
 
-### Community 314 - "Schema Fragment 314"
+### Community 314 - "membersCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, membersCount
 
-### Community 315 - "Community 315"
+### Community 315 - "tagline"
 
 Cohesion: 0.50
 Nodes (4): tagline, maxLength, minLength, type
 
-### Community 316 - "Community 316"
+### Community 316 - "title"
 
 Cohesion: 0.50
 Nodes (4): title, maxLength, minLength, type
 
-### Community 317 - "Schema MessageAttachment"
+### Community 317 - "MessageAttachment.json"
 
 Cohesion: 0.50
 Nodes (3): oneOf, $schema, title
 
-### Community 318 - "Schema MessageAttachmentPreview"
+### Community 318 - "MessageAttachmentPreview.json"
 
 Cohesion: 0.50
 Nodes (3): oneOf, $schema, title
 
-### Community 319 - "Schema Fragment 319"
+### Community 319 - "author"
 
 Cohesion: 0.50
 Nodes (4): additionalProperties, required, type, author
 
-### Community 320 - "Schema Fragment 320"
+### Community 320 - "authorId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, authorId
 
-### Community 321 - "Schema Fragment 321"
+### Community 321 - "conversationId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, conversationId
 
-### Community 322 - "Schema Fragment 322"
+### Community 322 - "editedAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, editedAt
 
-### Community 323 - "Schema Fragment 323"
+### Community 323 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 324 - "Community 324"
+### Community 324 - "sentAt"
 
 Cohesion: 0.50
 Nodes (4): sentAt, format, pattern, type
 
-### Community 325 - "Schema Fragment 325"
+### Community 325 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 326 - "Schema Fragment 326"
+### Community 326 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 327 - "Community 327"
+### Community 327 - "recipientId"
 
 Cohesion: 0.50
 Nodes (4): recipientId, format, pattern, type
 
-### Community 328 - "Community 328"
+### Community 328 - "targetId"
 
 Cohesion: 0.50
 Nodes (4): targetId, format, pattern, type
 
-### Community 329 - "Schema NotificationTarget"
+### Community 329 - "NotificationTarget.json"
 
 Cohesion: 0.50
 Nodes (3): oneOf, $schema, title
 
-### Community 330 - "Schema Fragment 330"
+### Community 330 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 331 - "Schema Fragment 331"
+### Community 331 - "displayName"
 
 Cohesion: 0.50
 Nodes (4): maxLength, minLength, type, displayName
 
-### Community 332 - "Schema Fragment 332"
+### Community 332 - "email"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, email
 
-### Community 333 - "Schema Fragment 333"
+### Community 333 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 334 - "Schema Fragment 334"
+### Community 334 - "lastVisitAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, lastVisitAt
 
-### Community 335 - "Schema Fragment 335"
+### Community 335 - "authorId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, authorId
 
-### Community 336 - "Schema Fragment 336"
+### Community 336 - "conversationId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, conversationId
 
-### Community 337 - "Community 337"
+### Community 337 - "sentAt"
 
 Cohesion: 0.50
 Nodes (4): sentAt, format, pattern, type
 
-### Community 338 - "Schema Fragment 338"
+### Community 338 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 339 - "Schema Fragment 339"
+### Community 339 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 340 - "Community 340"
+### Community 340 - "recipientId"
 
 Cohesion: 0.50
 Nodes (4): recipientId, format, pattern, type
 
-### Community 341 - "Community 341"
+### Community 341 - "targetId"
 
 Cohesion: 0.50
 Nodes (4): targetId, format, pattern, type
 
-### Community 342 - "Schema Fragment 342"
+### Community 342 - "highfiveCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, highfiveCount
 
-### Community 343 - "Schema Fragment 343"
+### Community 343 - "membersCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, membersCount
 
-### Community 344 - "Community 344"
+### Community 344 - "needs"
 
 Cohesion: 0.50
 Nodes (4): default, maxItems, type, needs
 
-### Community 345 - "Community 345"
+### Community 345 - "teamPreview"
 
 Cohesion: 0.50
 Nodes (4): teamPreview, default, maxItems, type
 
-### Community 346 - "Community 346"
+### Community 346 - "title"
 
 Cohesion: 0.50
 Nodes (4): title, maxLength, minLength, type
 
-### Community 347 - "Schema Fragment 347"
+### Community 347 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 348 - "Schema Fragment 348"
+### Community 348 - "handledBy"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, handledBy
 
-### Community 349 - "Community 349"
+### Community 349 - "similarReportsCount"
 
 Cohesion: 0.50
 Nodes (4): similarReportsCount, exclusiveMinimum, maximum, type
 
-### Community 350 - "Community 350"
+### Community 350 - "targetId"
 
 Cohesion: 0.50
 Nodes (4): targetId, format, pattern, type
 
-### Community 351 - "Schema Fragment 351"
+### Community 351 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 352 - "Schema Fragment 352"
+### Community 352 - "highfiveCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, highfiveCount
 
-### Community 353 - "Schema Fragment 353"
+### Community 353 - "label"
 
 Cohesion: 0.50
 Nodes (4): maxLength, minLength, type, label
 
-### Community 354 - "Schema Fragment 354"
+### Community 354 - "ownerId"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, ownerId
 
-### Community 355 - "Community 355"
+### Community 355 - "updatedAt"
 
 Cohesion: 0.50
 Nodes (4): updatedAt, format, pattern, type
 
-### Community 356 - "Schema Fragment 356"
+### Community 356 - "highfiveCount"
 
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, highfiveCount
 
-### Community 357 - "Schema Fragment 357"
+### Community 357 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 358 - "Community 358"
+### Community 358 - "tags"
 
 Cohesion: 0.50
 Nodes (4): tags, maxItems, minItems, type
 
-### Community 359 - "Community 359"
+### Community 359 - "title"
 
 Cohesion: 0.50
 Nodes (4): title, maxLength, minLength, type
 
-### Community 360 - "Schema Fragment 360"
+### Community 360 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 361 - "Schema Fragment 361"
+### Community 361 - "handledBy"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, handledBy
 
-### Community 362 - "Community 362"
+### Community 362 - "reporter"
 
 Cohesion: 0.50
 Nodes (4): reporter, additionalProperties, required, type
 
-### Community 363 - "Community 363"
+### Community 363 - "reporterId"
 
 Cohesion: 0.50
 Nodes (4): reporterId, format, pattern, type
 
-### Community 364 - "Community 364"
+### Community 364 - "similarReportsCount"
 
 Cohesion: 0.50
 Nodes (4): similarReportsCount, exclusiveMinimum, maximum, type
 
-### Community 365 - "Community 365"
+### Community 365 - "targetId"
 
 Cohesion: 0.50
 Nodes (4): targetId, format, pattern, type
 
-### Community 366 - "Community 366"
+### Community 366 - "tags"
 
 Cohesion: 0.50
 Nodes (4): tags, additionalProperties, required, type
 
-### Community 367 - "Schema Fragment 367"
+### Community 367 - "createdAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, createdAt
 
-### Community 368 - "Schema Fragment 368"
+### Community 368 - "displayName"
 
 Cohesion: 0.50
 Nodes (4): maxLength, minLength, type, displayName
 
-### Community 369 - "Schema Fragment 369"
+### Community 369 - "email"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, email
 
-### Community 370 - "Schema Fragment 370"
+### Community 370 - "id"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, id
 
-### Community 371 - "Schema Fragment 371"
+### Community 371 - "lastVisitAt"
 
 Cohesion: 0.50
 Nodes (4): format, pattern, type, lastVisitAt
 
-### Community 372 - "Community 372"
+### Community 372 - "pnpm-workspace.yaml"
 
 Cohesion: 0.50
 Nodes (3): allowBuilds, msw, packages
 
-### Community 373 - "Community 373"
+### Community 373 - "avatar"
 
 Cohesion: 0.67
 Nodes (3): format, type, avatar
 
-### Community 374 - "Community 374"
+### Community 374 - "platformRole"
 
 Cohesion: 0.67
 Nodes (3): enum, type, platformRole
 
-### Community 375 - "Community 375"
+### Community 375 - "accent"
 
 Cohesion: 0.67
 Nodes (3): pattern, type, accent
 
-### Community 376 - "Community 376"
+### Community 376 - "participation"
 
 Cohesion: 0.67
 Nodes (3): enum, type, participation
 
-### Community 377 - "Community 377"
+### Community 377 - "state"
 
 Cohesion: 0.67
 Nodes (3): state, enum, type
 
-### Community 378 - "Community 378"
+### Community 378 - "visibility"
 
 Cohesion: 0.67
 Nodes (3): visibility, enum, type
 
-### Community 379 - "Community 379"
+### Community 379 - "platformRole"
 
 Cohesion: 0.67
 Nodes (3): enum, type, platformRole
 
-### Community 380 - "Community 380"
+### Community 380 - "deleted"
 
 Cohesion: 0.67
 Nodes (3): default, type, deleted
 
-### Community 381 - "Community 381"
+### Community 381 - "targetType"
 
 Cohesion: 0.67
 Nodes (3): targetType, enum, type
 
-### Community 382 - "Schema Fragment 382"
+### Community 382 - "type"
 
 Cohesion: 0.67
 Nodes (3): type, enum, type
 
-### Community 383 - "Community 383"
+### Community 383 - "visibility"
 
 Cohesion: 0.67
 Nodes (3): visibility, enum, type
 
-### Community 384 - "Community 384"
+### Community 384 - "reason"
 
 Cohesion: 0.67
 Nodes (3): reason, enum, type
 
-### Community 385 - "Community 385"
+### Community 385 - "targetType"
 
 Cohesion: 0.67
 Nodes (3): targetType, enum, type
 
-### Community 386 - "Community 386"
+### Community 386 - "platformRole"
 
 Cohesion: 0.67
 Nodes (3): enum, type, platformRole
 
 ## Knowledge Gaps
 
-- **27 isolated node(s):** `Neutres oklch (cream/ink, mode sombre violet-noir)`, `Layout : --container-content 1240px, rails, barres sticky`, `Motion et z-index tokens`, `Shapes : rayons sm/md/lg/xl/pill`, `Etapes (kanban)` (+22 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2674 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **42 isolated node(s):** `@fontsource-variable/fraunces`, `@fontsource-variable/geist`, `shadcn`, `tailwindcss`, `tw-animate-css` (+37 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2801 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `index.html point d'entree Vite` connect `Glossary & Capabilities` to `Auth Guards`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
-- **What connects `Neutres oklch (cream/ink, mode sombre violet-noir)`, `Layout : --container-content 1240px, rails, barres sticky`, `Motion et z-index tokens` to the rest of the system?**
-  _27 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `UI Primitives & Site Tab Bar` be split into smaller, more focused modules?**
-  _Cohesion score 0.058363858363858365 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `Customization Editor UI` to `UI Primitives & Site Tab Bar`, `API Client Hooks & Errors`, `Conversation Queries`, `Search & Routing`, `Admin Queries`, `Session Queries`, `Customize Preview`, `Footer, Theme & Tasks UI`, `package.json Dependencies`, `Theme Context`, `Contrast & OKLCH`, `Statistics Dashboard`, `Layouts & Navigation`, `Test Tooling`, `Community 297`, `Accent Color Theme`, `Auth Guards`, `Core Enums & Tags`, `Router & Lazy Pages`, `App Root`, `Project Banner`, `Wall Session (Hocuspocus)`, `Wall Queries`, `Test Render Helpers`, `Header & Notifications Bell`, `Comments API`, `Project Gallery`, `Notifications Queries`, `Task Board Queries`, `Community 203`, `Community 218`, `Auth Hooks`, `Banner Editor & Gallery Limits`, `Theme Editor`, `Nearby Projects`?**
-  _High betweenness centrality (0.016) - this node is a cross-community bridge._
-- **Should `Customization Editor UI` be split into smaller, more focused modules?**
-  _Cohesion score 0.05709876543209876 - nodes in this community are weakly interconnected._
-- **Should `API Client Hooks & Errors` be split into smaller, more focused modules?**
-  _Cohesion score 0.09297297297297297 - nodes in this community are weakly interconnected._
-- **Should `Domain Schemas & MSW Boot` be split into smaller, more focused modules?**
-  _Cohesion score 0.0640503517215846 - nodes in this community are weakly interconnected._
+- **Why does `index.html point d'entree Vite` connect `PRODUCT.md` to `data/index.ts`?**
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+- **What connects `@fontsource-variable/fraunces`, `@fontsource-variable/geist`, `shadcn` to the rest of the system?**
+  _42 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `ui/index.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.0444015444015444 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `react` to `ui/index.ts`, `Button`, `data/index.ts`, `ConversationDetail.tsx`, `ProjectCard.test.tsx`, `@testing-library/react`, `parcours.test.tsx`, `lucide-react`, `package.json`, `ImageViewer`, `lib/customization.ts`, `WallPage.tsx`, `accentColor.ts`, `CreateProjectPage.tsx`, `router.tsx`, `providers.tsx`, `useWallSync.ts`, `SearchPage.tsx`, `GalleryEditor.test.tsx`, `NotificationsPage.tsx`, `queries.test.tsx`, `ProjectNewsPage.tsx`, `ProjectCustomizePage.tsx`, `cn`, `projectInfo.ts`, `ProjectCard.tsx`, `ProjectOverview.tsx`, `TaskDetailDialog.tsx`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **Should `api/admin.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.06554621848739496 - nodes in this community are weakly interconnected._
+- **Should `Button` be split into smaller, more focused modules?**
+  _Cohesion score 0.10228270412642669 - nodes in this community are weakly interconnected._
+- **Should `data/index.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.04546823246010238 - nodes in this community are weakly interconnected._

@@ -13,8 +13,6 @@ import {
   useUploadMessageAttachment,
 } from "@/api/queries/conversations";
 import {
-  Avatar,
-  AvatarGroup,
   Button,
   EmptyState,
   ErrorState,
@@ -23,6 +21,7 @@ import {
   Spinner,
 } from "@shared/ui";
 import { getConversationDisplay } from "../lib/conversationDisplay";
+import { ConversationAvatar } from "./ConversationAvatar";
 import { GroupSettingsDialog } from "./GroupSettingsDialog";
 import { MessageBubble } from "./MessageBubble";
 import { MessageDateSeparator } from "./MessageDateSeparator";
@@ -151,7 +150,7 @@ export function ConversationDetail({
 
   return (
     <div className="flex h-full min-w-0 flex-1 flex-col">
-      <div className="flex min-w-0 items-center gap-2 border-b border-border px-3 py-2.5">
+      <div className="flex h-17 min-w-0 shrink-0 items-center gap-3 border-b border-border px-5">
         <IconButton
           aria-label="Retour aux conversations"
           className="lg:hidden"
@@ -159,36 +158,22 @@ export function ConversationDetail({
         >
           <ChevronLeft size={18} />
         </IconButton>
-        {avatarPeople.length > 1 ? (
-          <AvatarGroup max={2}>
-            {avatarPeople.map((person) => (
-              <Avatar
-                key={person.id}
-                name={person.displayName ?? person.username}
-                src={person.avatar}
-              />
-            ))}
-          </AvatarGroup>
-        ) : (
-          <Avatar
-            name={
-              avatarPeople[0]?.displayName ?? avatarPeople[0]?.username ?? title
-            }
-            src={avatarPeople[0]?.avatar}
-          />
-        )}
+        <ConversationAvatar
+          title={title}
+          people={avatarPeople}
+          project={
+            conversation.data.type === "channel" && conversation.data.projectId
+              ? {
+                  id: conversation.data.projectId,
+                  accent: conversation.data.projectAccent,
+                }
+              : undefined
+          }
+          className="size-10"
+        />
         <div className="min-w-0 flex-1">
-          <p className="truncate text-body-lg font-semibold text-foreground">
-            {conversation.data.projectSlug ? (
-              <Link
-                to={`/projets/${conversation.data.projectSlug}`}
-                className="hover:underline"
-              >
-                {title}
-              </Link>
-            ) : (
-              title
-            )}
+          <p className="truncate text-body-md font-semibold text-foreground">
+            {title}
           </p>
           {subtitle && (
             <p className="truncate text-body-sm text-muted-foreground">
@@ -196,6 +181,22 @@ export function ConversationDetail({
             </p>
           )}
         </div>
+        {conversation.data.type === "direct" && avatarPeople[0] && (
+          <Link
+            to={`/u/${avatarPeople[0].username}`}
+            className="shrink-0 rounded-full border border-input px-3 py-1.5 text-body-sm font-semibold text-foreground transition-colors duration-fast hover:bg-muted"
+          >
+            Voir le profil
+          </Link>
+        )}
+        {conversation.data.projectSlug && (
+          <Link
+            to={`/projets/${conversation.data.projectSlug}`}
+            className="shrink-0 rounded-full border border-input px-3 py-1.5 text-body-sm font-semibold text-foreground transition-colors duration-fast hover:bg-muted"
+          >
+            Voir le projet
+          </Link>
+        )}
         {conversation.data.type === "group" && (
           <IconButton
             aria-label="Paramètres du groupe"
@@ -208,7 +209,7 @@ export function ConversationDetail({
 
       <div
         ref={scrollRef}
-        className="min-w-0 flex-1 overflow-y-auto py-2"
+        className="flex min-w-0 flex-1 flex-col gap-1 overflow-y-auto bg-background px-4 py-6 sm:px-8"
         onScroll={(e) => {
           const el = e.currentTarget;
           nearBottomRef.current =
@@ -257,7 +258,7 @@ export function ConversationDetail({
                 !previous || previous.authorId !== message.authorId;
               const isOwn = message.authorId === currentUser.id;
               return (
-                <div key={message.id}>
+                <div key={message.id} className="flex flex-col">
                   {showDateSeparator && (
                     <MessageDateSeparator iso={message.sentAt} />
                   )}

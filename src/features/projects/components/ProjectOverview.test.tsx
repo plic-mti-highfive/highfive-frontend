@@ -29,9 +29,6 @@ vi.mock("./PinnedAnnouncementPreview", () => ({
     </section>
   ),
 }));
-vi.mock("./ProjectOverviewSidebar", () => ({
-  ProjectOverviewSidebar: () => <aside data-testid="sidebar" />,
-}));
 
 vi.mock("./NearbyProjects", () => ({
   NearbyProjects: () => <section data-testid="nearby" />,

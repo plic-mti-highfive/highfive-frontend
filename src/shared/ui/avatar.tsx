@@ -9,6 +9,7 @@ const AVATAR_SIZES = {
   md: "size-8 text-body-sm",
   lg: "size-10 text-body-sm",
   xl: "size-14 text-body-lg",
+  "2xl": "size-28 text-heading-lg",
 } as const;
 
 export interface AvatarProps extends React.ComponentProps<"span"> {
