@@ -11,7 +11,6 @@ import {
 import { useNavigate } from "react-router-dom";
 import type { NotificationSummary } from "@/domain";
 import { Avatar, ListItem } from "@shared/ui";
-import { getAccent } from "@shared/lib/accent";
 import { formatExactDateTime, formatRelativeDate } from "@shared/lib/dates";
 import {
   actionPhrase,
@@ -49,7 +48,6 @@ export function NotificationItem({
 }: NotificationItemProps) {
   const navigate = useNavigate();
   const Icon = ICON_BY_TYPE[notification.type];
-  const accent = getAccent(notification.type);
   const primaryActor = notification.actors[0];
   const label = targetLabel(notification.target);
 
@@ -70,10 +68,7 @@ export function NotificationItem({
             src={primaryActor?.avatar}
             size={compact ? "sm" : "md"}
           />
-          <span
-            data-accent={accent}
-            className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full bg-[var(--accent-light)] text-[var(--accent-dark)] ring-2 ring-card"
-          >
+          <span className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full border border-border bg-card text-muted-foreground">
             <Icon size={11} strokeWidth={2.5} />
           </span>
         </span>

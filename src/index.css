@@ -8,39 +8,46 @@
 
 /* shadcn semantic tokens */
 :root {
-  --background: oklch(0.98 0.008 85);
-  --foreground: oklch(0.2 0.015 30);
-  --card: oklch(1 0.005 85);
-  --card-foreground: oklch(0.2 0.015 30);
-  --popover: oklch(1 0.005 85);
-  --popover-foreground: oklch(0.2 0.015 30);
-  --primary: oklch(0.2 0.015 30);
-  --primary-foreground: oklch(0.98 0.008 85);
-  --secondary: oklch(0.95 0.01 85);
-  --secondary-foreground: oklch(0.2 0.015 30);
-  --muted: oklch(0.94 0.012 85);
-  --muted-foreground: oklch(0.5 0.015 30);
-  --accent: oklch(0.95 0.012 85);
-  --accent-foreground: oklch(0.2 0.015 30);
+  --background: #faf7f0;
+  --foreground: #1e1b17;
+  --card: #fffdf8;
+  --card-foreground: #1e1b17;
+  --popover: #fffdf8;
+  --popover-foreground: #1e1b17;
+  --primary: #1e1b17;
+  --primary-foreground: #faf7f0;
+  --secondary: #f2ecdf;
+  --secondary-foreground: #1e1b17;
+  --muted: #f2ecdf;
+  --muted-foreground: #625c52;
+  --accent: #f2ecdf;
+  --accent-foreground: #1e1b17;
   --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.98 0.008 85);
-  --border: oklch(0.88 0.01 85);
-  --input: oklch(0.88 0.01 85);
-  --ring: oklch(0.2 0.015 30);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.97 0.01 85);
-  --sidebar-foreground: oklch(0.2 0.015 30);
-  --sidebar-primary: oklch(0.2 0.015 30);
-  --sidebar-primary-foreground: oklch(0.97 0.01 85);
-  --sidebar-accent: oklch(0.94 0.012 85);
-  --sidebar-accent-foreground: oklch(0.2 0.015 30);
-  --sidebar-border: oklch(0.88 0.01 85);
-  --sidebar-ring: oklch(0.2 0.015 30);
-  --chart-1: oklch(0.85 0.015 30);
-  --chart-2: oklch(0.55 0.02 30);
-  --chart-3: oklch(0.4 0.02 30);
-  --chart-4: oklch(0.3 0.02 30);
-  --chart-5: oklch(0.2 0.02 30);
+  --destructive-foreground: #faf7f0;
+  --border: #e6dfd0;
+  --input: #908d88;
+  --ring: #1e1b17;
+  --radius: 0.5rem;
+  /* Refonte : une seule couleur de marque (le rose du « ! »), pour l'action
+     principale, la progression et le non-lu. */
+  --brand: #d6286a;
+  --brand-foreground: #ffffff;
+  --brand-soft: #fbe3ec;
+  --subtle-foreground: #6e675b;
+  --track: #e9e2d3;
+  --sidebar: #f2ecdf;
+  --sidebar-foreground: #1e1b17;
+  --sidebar-primary: #1e1b17;
+  --sidebar-primary-foreground: #faf7f0;
+  --sidebar-accent: #f2ecdf;
+  --sidebar-accent-foreground: #1e1b17;
+  --sidebar-border: #e6dfd0;
+  --sidebar-ring: #1e1b17;
+  --chart-1: #e6dfd0;
+  --chart-2: #908d88;
+  --chart-3: #625c52;
+  --chart-4: #3b362f;
+  --chart-5: #1e1b17;
 
   /* Élévation (valeurs brutes, aliasées en --shadow-* dans @theme) */
   --elevation-rest:
@@ -70,38 +77,43 @@
 }
 
 .dark {
-  --background: oklch(0.15 0.02 280);
-  --foreground: oklch(0.98 0.005 280);
-  --card: oklch(0.18 0.025 280);
-  --card-foreground: oklch(0.98 0.005 280);
-  --popover: oklch(0.18 0.025 280);
-  --popover-foreground: oklch(0.98 0.005 280);
-  --primary: oklch(0.98 0.005 280);
-  --primary-foreground: oklch(0.15 0.02 280);
-  --secondary: oklch(0.22 0.025 280);
-  --secondary-foreground: oklch(0.98 0.005 280);
-  --muted: oklch(0.22 0.025 280);
-  --muted-foreground: oklch(0.65 0.015 280);
-  --accent: oklch(0.22 0.025 280);
-  --accent-foreground: oklch(0.98 0.005 280);
+  --background: #171513;
+  --foreground: #f2ede4;
+  --card: #1e1b18;
+  --card-foreground: #f2ede4;
+  --popover: #1e1b18;
+  --popover-foreground: #f2ede4;
+  --primary: #f2ede4;
+  --primary-foreground: #171513;
+  --secondary: #211e1a;
+  --secondary-foreground: #f2ede4;
+  --muted: #211e1a;
+  --muted-foreground: #b3ab9e;
+  --accent: #211e1a;
+  --accent-foreground: #f2ede4;
   --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.98 0.005 280);
-  --border: oklch(0.25 0.02 280);
-  --input: oklch(0.25 0.02 280);
-  --ring: oklch(0.8 0.015 85);
-  --sidebar: oklch(0.12 0.022 280);
-  --sidebar-foreground: oklch(0.98 0.005 280);
-  --sidebar-primary: oklch(0.98 0.005 280);
-  --sidebar-primary-foreground: oklch(0.12 0.022 280);
-  --sidebar-accent: oklch(0.22 0.025 280);
-  --sidebar-accent-foreground: oklch(0.98 0.005 280);
-  --sidebar-border: oklch(0.25 0.02 280);
-  --sidebar-ring: oklch(0.8 0.015 85);
-  --chart-1: oklch(0.85 0.02 280);
-  --chart-2: oklch(0.55 0.025 280);
-  --chart-3: oklch(0.4 0.025 280);
-  --chart-4: oklch(0.3 0.025 280);
-  --chart-5: oklch(0.2 0.025 280);
+  --destructive-foreground: #f2ede4;
+  --border: #2f2b26;
+  --input: #6f685e;
+  --ring: #d8d0c3;
+  --brand: #ff5c94;
+  --brand-foreground: #1a0c12;
+  --brand-soft: #3a1a26;
+  --subtle-foreground: #9a9286;
+  --track: #34302a;
+  --sidebar: #131110;
+  --sidebar-foreground: #f2ede4;
+  --sidebar-primary: #f2ede4;
+  --sidebar-primary-foreground: #131110;
+  --sidebar-accent: #211e1a;
+  --sidebar-accent-foreground: #f2ede4;
+  --sidebar-border: #2f2b26;
+  --sidebar-ring: #d8d0c3;
+  --chart-1: #2f2b26;
+  --chart-2: #6f685e;
+  --chart-3: #b3ab9e;
+  --chart-4: #d8d0c3;
+  --chart-5: #f2ede4;
 
   /* Élévation : ombres neutres plus marquées sur fond sombre */
   --elevation-rest:
@@ -242,7 +254,7 @@
      Doc 06 §3.1 : "largeur de contenu maximale 1240 px" (coquille site,
      Decouvrir/recherche/fiche/profil) ; remplace `max-w-[1240px]` en dur
      (V2-2, additif : ne modifie aucun token existant). */
-  --container-content: 1240px;
+  --container-content: 1216px;
 
   /* -- Border radius -- */
   --radius-sm: 8px;
@@ -310,6 +322,11 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-soft: var(--brand-soft);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-track: var(--track);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -351,13 +368,13 @@
      56px (en-tete) + 44px (barre de themes/onglets) = 6.25rem. Reutilise par
      toute colonne d'appui sticky (doc 06 §3.1) ; remplace un
      `style={{ top: "6.25rem" }}` en dur (V2-2). */
-  --offset-shell-sticky: 6.25rem;
+  --offset-shell-sticky: 7.5rem;
 
   /* -- Hauteur du seul en-tete de la coquille site --
-     56px (SiteHeader, `h-14`), sans la barre de themes/onglets propre a
+     72px (SiteHeader, `h-18`), sans la barre de themes/onglets propre a
      Decouvrir. Utilise par les pages plein ecran sous l'en-tete seul
      (messagerie) ; remplace un `h-[calc(100dvh-3.5rem)]` en dur (V2-2). */
-  --offset-shell-header: 3.5rem;
+  --offset-shell-header: 4.5rem;
 }
 
 @utility z-base {
@@ -442,8 +459,16 @@
   --accent: var(--pt-muted);
   --accent-foreground: var(--pt-text);
   --border: var(--pt-border);
-  --input: var(--pt-border);
+  /* Contour des champs et boutons a contour (recherche de l'en-tete...) :
+     derive du fond vers le texte, la bordure de palette (~1.5:1) ne suffit
+     pas pour un controle (>= 3:1). */
+  --input: color-mix(in srgb, var(--pt-text) 45%, var(--pt-background));
   --ring: var(--pt-accent);
+  --brand: var(--pt-accent);
+  --brand-foreground: var(--pt-on-accent);
+  --brand-soft: var(--pt-accent-surface);
+  --subtle-foreground: var(--pt-muted-text);
+  --track: var(--pt-muted);
   --accent-base: var(--pt-accent);
   --accent-light: var(--pt-accent-surface);
   --accent-dark: var(--pt-accent-ink);
@@ -520,6 +545,36 @@
 .dark [data-accent="purple"] {
   --accent-light: var(--color-purple-deeper);
   --accent-dark: var(--color-purple-mid);
+}
+
+/* -- Le Mur (tldraw) aux couleurs du site (refonte) --
+   Seuls le fond du canevas et l'interface native de tldraw (panneaux, barre
+   d'outils, menus, selection) suivent nos tokens ; les couleurs des formes
+   et notes restent la palette tldraw choisie par la personne qui dessine.
+   Les tokens basculent deja avec `.dark`, synchronise avec le theme tldraw
+   (`useTldrawColorScheme`). Specificite (0,2,0) > `.tl-theme__*` du package. */
+.tl-container.tl-theme__light,
+.tl-container.tl-theme__dark {
+  --tl-color-background: var(--background);
+  --tl-color-grid: var(--input);
+  --tl-color-low: var(--muted);
+  --tl-color-low-border: var(--border);
+  --tl-color-divider: var(--border);
+  --tl-color-panel: var(--card);
+  --tl-color-panel-contrast: var(--card);
+  --tl-color-panel-overlay: color-mix(in srgb, var(--card) 85%, transparent);
+  --tl-color-panel-transparent: color-mix(in srgb, var(--card) 0%, transparent);
+  --tl-color-selected: var(--brand);
+  --tl-color-selected-contrast: var(--brand-foreground);
+  --tl-color-selection-stroke: var(--brand);
+  --tl-color-selection-fill: color-mix(in srgb, var(--brand) 16%, transparent);
+  --tl-color-primary: var(--brand);
+  --tl-color-focus: var(--ring);
+  --tl-color-text: var(--foreground);
+  --tl-color-text-0: var(--foreground);
+  --tl-color-text-1: var(--foreground);
+  --tl-color-text-3: var(--muted-foreground);
+  --tl-color-tooltip: var(--foreground);
 }
 
 /* -- Respect de prefers-reduced-motion --

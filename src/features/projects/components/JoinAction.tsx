@@ -20,7 +20,10 @@ export function JoinAction({
   participation,
   isAuthenticated,
   isMember,
+  className,
 }: {
+  /** Largeur et taille portées par l'emplacement (pleine largeur dans la colonne d'identité). */
+  className?: string;
   slug: string;
   projectTitle: string;
   participation: Participation;
@@ -35,7 +38,9 @@ export function JoinAction({
   if (isMember) {
     return (
       <Button
-        variant="secondary"
+        variant="brand"
+        size="lg"
+        className={className}
         onClick={() => navigate(`/projets/${slug}/lab`)}
       >
         Aller au Lab
@@ -47,6 +52,9 @@ export function JoinAction({
   if (!isAuthenticated) {
     return (
       <Button
+        variant="brand"
+        size="lg"
+        className={className}
         onClick={() =>
           navigate(`/connexion?suite=${encodeURIComponent(`/projets/${slug}`)}`)
         }
@@ -59,7 +67,7 @@ export function JoinAction({
 
   if (participation === "on_invite") {
     return (
-      <Button variant="outline" disabled>
+      <Button variant="outline" size="lg" className={className} disabled>
         Sur invitation
       </Button>
     );
@@ -67,7 +75,7 @@ export function JoinAction({
 
   if (requestSent) {
     return (
-      <Button variant="outline" disabled>
+      <Button variant="outline" size="lg" className={className} disabled>
         Demande envoyée
       </Button>
     );
@@ -76,7 +84,14 @@ export function JoinAction({
   if (participation === "on_request") {
     return (
       <>
-        <Button onClick={() => setModalOpen(true)}>Demander à rejoindre</Button>
+        <Button
+          variant="brand"
+          size="lg"
+          className={className}
+          onClick={() => setModalOpen(true)}
+        >
+          Demander à rejoindre
+        </Button>
         <JoinProjectModal
           open={modalOpen}
           onOpenChange={setModalOpen}
@@ -101,6 +116,9 @@ export function JoinAction({
   // participation === "open" : R-D... auto-accepte cote handler.
   return (
     <Button
+      variant="brand"
+      size="lg"
+      className={className}
       disabled={createJoinRequest.isPending}
       onClick={() =>
         createJoinRequest.mutate({}, { onSuccess: () => setRequestSent(true) })

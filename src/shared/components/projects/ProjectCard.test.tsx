@@ -71,22 +71,19 @@ describe("ProjectCard — bannière", () => {
     expect(decorativeImages(container)).toHaveLength(0);
   });
 
-  it("variante hero : la bannière remplace le motif et se charge sans attendre", () => {
+  it("variante hero : la bannière se charge sans attendre, sinon l'accroche en citation", () => {
     const withBanner = renderCard({ ...PROJECT, banner: BANNER }, "hero");
     const image = cover(withBanner.container);
     expect(image?.getAttribute("loading")).toBe("eager");
     expect(image?.getAttribute("fetchpriority")).toBe("high");
-    // Le panneau à motif n'est plus rendu : la bannière est le seul bloc décoratif.
-    expect(
-      withBanner.container.querySelector("div[style*='background-image']"),
-    ).toBeNull();
+    expect(withBanner.container.querySelector("q")).toBeNull();
     cleanup();
 
     const withoutBanner = renderCard(PROJECT, "hero");
     expect(decorativeImages(withoutBanner.container)).toHaveLength(0);
-    expect(
-      withoutBanner.container.querySelector("div[style*='background-image']"),
-    ).not.toBeNull();
+    expect(withoutBanner.container.querySelector("q")?.textContent).toBe(
+      PROJECT.tagline,
+    );
   });
 
   it.each(["list", "top"] as const)(

@@ -21,9 +21,8 @@ export const cardVariants = cva(
   {
     variants: {
       variant: {
-        flat: "shadow-rest",
-        interactive:
-          "shadow-rest cursor-pointer hover:shadow-lift hover:brightness-95 dark:hover:brightness-110",
+        flat: "border border-border",
+        interactive: "border border-border cursor-pointer hover:border-input",
       },
     },
     defaultVariants: {

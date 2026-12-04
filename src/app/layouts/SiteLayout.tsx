@@ -1,6 +1,9 @@
 import { Suspense, useEffect } from "react";
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
+// Import direct (pas via un barrel) pour garder le lazy loading des pages.
+import { TagFilterBar } from "@features/home/components/TagFilterBar";
 import { Spinner } from "@shared/ui";
+import { ShellThemeProvider } from "@shared/contexts/ShellThemeContext";
 import { preloadMainPagesWhenIdle } from "../preload";
 import { NavigationProgress } from "./NavigationProgress";
 import { SiteFooter } from "./SiteFooter";
@@ -36,22 +39,42 @@ function OutletFallback() {
  * ce fallback. Precharge aussi les pages principales une fois inactif
  * (`preloadMainPagesWhenIdle`).
  */
+/**
+ * Pages de travail (refonte) : pas de rangee de themes sous l'en-tete, elle ne
+ * sert qu'a la decouverte (accueil, recherche, profils, fiches).
+ */
+const WORKSPACE_PATHS = [
+  /^\/messages/,
+  /^\/notifications/,
+  /^\/admin/,
+  /^\/projets\/nouveau/,
+  /^\/projets\/[^/]+\/(modifier|personnaliser)/,
+];
+
 export function SiteLayout() {
+  const { pathname } = useLocation();
+  const showThemes = !WORKSPACE_PATHS.some((re) => re.test(pathname));
+
   useEffect(() => {
     preloadMainPagesWhenIdle();
   }, []);
 
   return (
-    <div className="flex min-h-screen flex-col bg-background">
-      <SiteHeader />
-      <NavigationProgress />
-      <div className="flex-1 pb-14 sm:pb-0">
-        <Suspense fallback={<OutletFallback />}>
-          <Outlet />
-        </Suspense>
+    <ShellThemeProvider>
+      {/* Sur une fiche personnalisee, la palette du porteur habille toute la
+          coquille (en-tete, menus compris) : voir `ShellThemeProvider`. */}
+      <div className="flex min-h-screen flex-col bg-background">
+        <SiteHeader />
+        {showThemes && <TagFilterBar />}
+        <NavigationProgress />
+        <div className="flex-1 pb-14 sm:pb-0">
+          <Suspense fallback={<OutletFallback />}>
+            <Outlet />
+          </Suspense>
+        </div>
+        <SiteFooter />
+        <SiteMobileTabBar />
       </div>
-      <SiteFooter />
-      <SiteMobileTabBar />
-    </div>
+    </ShellThemeProvider>
   );
 }

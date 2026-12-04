@@ -1,12 +1,17 @@
 import { useNavigate } from "react-router-dom";
 
 import { Button, EmptyState, ErrorState, Section, Spinner } from "@shared/ui";
+import type { ProjectSummary } from "@/domain";
 import { ProjectCard } from "@shared/components/projects";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
 import { useDiscoverFeed } from "@/api/queries/search";
-import { TagFilterBar } from "../components/TagFilterBar";
-import { DiscoverSectionBlock } from "../components/DiscoverSectionBlock";
+import {
+  DiscoverSectionBlock,
+  SeeAllLink,
+} from "../components/DiscoverSectionBlock";
+import { SECTION_LABELS } from "../lib/sectionLabels";
+import { discoverSeeAllHref } from "../lib/searchHref";
 import { CreateProjectCta } from "../components/CreateProjectCta";
 import { FeedSkeleton } from "../components/FeedSkeleton";
 import type { DiscoverSection, DiscoverSectionId } from "@/domain";
@@ -27,6 +32,44 @@ function orderedSections(sections: DiscoverSection[]): DiscoverSection[] {
   return SECTION_DISPLAY_ORDER.map((id) =>
     sections.find((section) => section.id === id),
   ).filter((section): section is DiscoverSection => Boolean(section));
+}
+
+/**
+ * Tête de Découvrir (refonte) : le projet du moment en grand, « Pour toi » en
+ * grille 2x2 à côté. Sans projet du moment, « Pour toi » reste une section
+ * ordinaire (rendue par la boucle des sections).
+ */
+function LeadBlock({
+  moment,
+  sections,
+}: {
+  moment?: ProjectSummary;
+  sections: DiscoverSection[];
+}) {
+  if (!moment) return null;
+  const forYou = sections.find((section) => section.id === "for_you");
+  const side = forYou?.items.slice(0, 4) ?? [];
+
+  return (
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.15fr_1fr]">
+      <Section title="À la une" titleSize="lg">
+        <ProjectCard project={moment} variant="hero" />
+      </Section>
+      {forYou && side.length > 0 && (
+        <Section
+          title={SECTION_LABELS.for_you}
+          titleSize="lg"
+          actions={<SeeAllLink to={discoverSeeAllHref(forYou.seeAll)} />}
+        >
+          <div className="grid grid-cols-2 gap-x-5 gap-y-6">
+            {side.map((project) => (
+              <ProjectCard key={project.id} project={project} />
+            ))}
+          </div>
+        </Section>
+      )}
+    </div>
+  );
 }
 
 /**
@@ -60,8 +103,7 @@ export default function HomePage() {
 
   return (
     <>
-      <TagFilterBar />
-      <main className="mx-auto max-w-content px-6 py-8">
+      <main className="mx-auto max-w-content px-8 pt-8 pb-4">
         {isFirstLoad ? (
           <FeedSkeleton />
         ) : feed.isError ? (
@@ -79,16 +121,19 @@ export default function HomePage() {
             }
           />
         ) : (
-          <div className="flex flex-col gap-9">
-            {feed.data?.moment && (
-              <Section title="Le projet du moment" titleSize="lg">
-                <ProjectCard project={feed.data.moment} variant="hero" />
-              </Section>
-            )}
+          <div className="flex flex-col gap-14">
+            <LeadBlock
+              moment={feed.data?.moment ?? undefined}
+              sections={orderedSections(feed.data?.sections ?? [])}
+            />
 
-            {orderedSections(feed.data?.sections ?? []).map((section) => (
-              <DiscoverSectionBlock key={section.id} section={section} />
-            ))}
+            {orderedSections(feed.data?.sections ?? [])
+              .filter(
+                (section) => !(feed.data?.moment && section.id === "for_you"),
+              )
+              .map((section) => (
+                <DiscoverSectionBlock key={section.id} section={section} />
+              ))}
 
             <CreateProjectCta />
           </div>

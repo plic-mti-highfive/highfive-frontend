@@ -24,7 +24,7 @@ export function JoinRequestCard({
   const name = user.displayName ?? user.username;
 
   return (
-    <li className="flex flex-col gap-3 py-4 first:pt-0 last:pb-0">
+    <li className="flex flex-col gap-3 p-5">
       <div className="flex items-center gap-3">
         <Avatar name={name} src={user.avatar} size="lg" />
         <div className="min-w-0 flex-1">
@@ -47,7 +47,7 @@ export function JoinRequestCard({
       </div>
 
       {request.message && (
-        <blockquote className="whitespace-pre-wrap break-words rounded-lg bg-muted px-3 py-2 text-body-md text-foreground">
+        <blockquote className="whitespace-pre-wrap break-words border-l-2 border-brand pl-3.5 text-body-md text-foreground">
           {request.message}
         </blockquote>
       )}

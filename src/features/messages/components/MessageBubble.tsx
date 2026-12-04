@@ -168,10 +168,10 @@ export function MessageBubble({
         ) : (
           <div
             className={cn(
-              "flex items-end gap-1.5 rounded-lg px-3 py-2",
+              "flex items-end gap-1.5 rounded-2xl px-3.5 py-2.5",
               isOwn
                 ? "rounded-br-sm bg-primary text-primary-foreground"
-                : "rounded-bl-sm bg-muted text-foreground",
+                : "rounded-bl-sm border border-border bg-card text-foreground",
             )}
           >
             <div className="min-w-0">

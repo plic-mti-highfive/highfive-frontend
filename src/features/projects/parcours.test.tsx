@@ -124,7 +124,7 @@ describe("onglet Equipe : accepter / refuser un membre", () => {
     const user = userEvent.setup();
     renderWithProviders(teamRoutes(), { route: `/projets/${FRESQUE}/equipe` });
 
-    const demandes = await screen.findByText(/^Demandes · 1$/);
+    const demandes = await screen.findByLabelText("1 demande en attente");
     expect(demandes).toBeTruthy();
     await user.click(await screen.findByRole("button", { name: "Accepter" }));
 
@@ -145,7 +145,7 @@ describe("onglet Equipe : accepter / refuser un membre", () => {
     await loginAs("alex.rivera@example.com");
     const user = userEvent.setup();
     renderWithProviders(teamRoutes(), { route: `/projets/${FRESQUE}/equipe` });
-    await screen.findByText(/^Demandes · 1$/);
+    await screen.findByLabelText("1 demande en attente");
     const membersBefore = getDb().memberships.find(
       (m) =>
         m.projectId === getDb().projects.findOne((p) => p.slug === FRESQUE)!.id,
@@ -164,8 +164,8 @@ describe("onglet Equipe : accepter / refuser un membre", () => {
   it("un simple membre ne voit pas la file des demandes", async () => {
     await loginAs("enzo.b@example.com");
     renderWithProviders(teamRoutes(), { route: `/projets/${FRESQUE}/equipe` });
-    await screen.findByText(/^Équipe · /);
-    expect(screen.queryByText(/^Demandes/)).toBeNull();
+    await screen.findByRole("heading", { name: "L'équipe" });
+    expect(screen.queryByRole("heading", { name: "Demandes" })).toBeNull();
     expect(screen.queryByRole("button", { name: "Accepter" })).toBeNull();
   });
 });

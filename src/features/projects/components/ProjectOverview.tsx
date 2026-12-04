@@ -13,12 +13,11 @@ import { NearbyProjects } from "./NearbyProjects";
 import { ProjectGallery } from "./ProjectGallery";
 import { ProjectNeeds } from "./ProjectNeeds";
 import { ProjectPanel } from "./ProjectPanel";
-import { ProjectOverviewSidebar } from "./ProjectOverviewSidebar";
 
 /**
- * Contenu de l'onglet Apercu : colonne principale (sections dans l'ordre
- * choisi par le porteur, masquables, chacune dans un bloc), sidebar fixe, puis
- * les projets proches en bande pleine largeur. Compose pour deux
+ * Contenu de l'onglet Apercu (refonte) : sections a plat dans l'ordre choisi
+ * par le porteur, masquables, puis les projets proches. L'identite et les
+ * dates vivent dans la colonne de gauche (`ProjectHeader`). Compose pour deux
  * usages : la page Apercu (`ProjectDetailPage`) et l'apercu live de
  * l'editeur de personnalisation (`preview`, qui remplace les commentaires
  * par un bloc leger : ni requetes ni formulaire dans une zone inerte).
@@ -53,14 +52,14 @@ export function ProjectOverview({
         inheritAccent={accented}
       />
     ) : null,
-    needs: <ProjectNeeds needs={project.needs} />,
+    needs: <ProjectNeeds needs={project.needs} members={members} />,
     about: (
       <ProjectPanel>
-        <Section title="À propos">
+        <Section title="À propos" titleSize="lg">
           {project.description ? (
             <div
               className={cn(
-                "prose-sm max-w-none text-body-md leading-relaxed text-foreground",
+                "max-w-prose text-body-lg leading-relaxed text-foreground [&_a]:underline [&_a]:decoration-brand [&_a]:underline-offset-3 [&_p+p]:mt-4",
                 accented && "[&_a]:text-[var(--accent-dark)]",
               )}
               dangerouslySetInnerHTML={{
@@ -78,7 +77,7 @@ export function ProjectOverview({
     gallery:
       gallery.length > 0 ? (
         <ProjectPanel>
-          <Section title="Galerie">
+          <Section title="Galerie" titleSize="lg">
             <ProjectGallery gallery={gallery} projectTitle={project.title} />
           </Section>
         </ProjectPanel>
@@ -103,19 +102,13 @@ export function ProjectOverview({
   };
 
   return (
-    <div className="flex flex-col gap-10">
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        <div className="flex flex-col gap-6 lg:col-span-2">
-          {resolveSections(customization)
-            .filter((section) => section.visible)
-            .map((section) => {
-              const node = sections[section.id];
-              return node ? <Fragment key={section.id}>{node}</Fragment> : null;
-            })}
-        </div>
-
-        <ProjectOverviewSidebar project={project} members={members} />
-      </div>
+    <div className="flex flex-col gap-12 pt-4">
+      {resolveSections(customization)
+        .filter((section) => section.visible)
+        .map((section) => {
+          const node = sections[section.id];
+          return node ? <Fragment key={section.id}>{node}</Fragment> : null;
+        })}
 
       <NearbyProjects project={project} />
     </div>

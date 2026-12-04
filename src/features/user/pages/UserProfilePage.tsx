@@ -125,9 +125,9 @@ export default function UserProfilePage() {
 
   return (
     <main className="bg-background">
-      <div className="mx-auto max-w-content px-6 py-10">
-        <div className="flex flex-col gap-10 lg:flex-row lg:items-start">
-          <div className="w-full lg:sticky lg:top-24 lg:w-80 lg:shrink-0">
+      <div className="mx-auto max-w-content px-8 pt-12">
+        <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:gap-16">
+          <div className="w-full lg:sticky lg:top-36 lg:w-80 lg:shrink-0">
             <ProfileHeader
               user={user}
               isOwnProfile={isOwnProfile}
@@ -169,11 +169,9 @@ export default function UserProfilePage() {
                     }
                   />
                 ) : (
-                  <div className="columns-2 gap-4 pt-4">
+                  <div className="grid grid-cols-1 gap-x-5 gap-y-8 pt-8 sm:grid-cols-2 xl:grid-cols-3">
                     {created.map((project) => (
-                      <div key={project.id} className="mb-4 break-inside-avoid">
-                        <ProjectCard project={project} />
-                      </div>
+                      <ProjectCard key={project.id} project={project} />
                     ))}
                   </div>
                 )}
@@ -198,11 +196,9 @@ export default function UserProfilePage() {
                     }
                   />
                 ) : (
-                  <div className="columns-2 gap-4 pt-4">
+                  <div className="grid grid-cols-1 gap-x-5 gap-y-8 pt-8 sm:grid-cols-2 xl:grid-cols-3">
                     {joined.map((project) => (
-                      <div key={project.id} className="mb-4 break-inside-avoid">
-                        <ProjectCard project={project} />
-                      </div>
+                      <ProjectCard key={project.id} project={project} />
                     ))}
                   </div>
                 )}

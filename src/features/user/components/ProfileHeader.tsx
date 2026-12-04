@@ -34,20 +34,18 @@ export function ProfileHeader({
 
   return (
     <div className="flex flex-col gap-5">
-      <div className="flex items-center gap-4">
-        <Avatar name={displayName} src={user.avatar} size="xl" />
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <h1 className="truncate text-heading-lg font-semibold text-foreground">
-            {displayName}
-          </h1>
-          <p className="truncate text-body-sm text-muted-foreground">
-            @{user.username}
-          </p>
-        </div>
+      <div className="flex flex-col gap-1">
+        <Avatar name={displayName} src={user.avatar} size="2xl" />
+        <h1 className="mt-4 text-display-lg font-semibold tracking-tight text-foreground">
+          {displayName}
+        </h1>
+        <p className="truncate text-body-md text-muted-foreground">
+          @{user.username}
+        </p>
       </div>
 
       {user.bio && (
-        <p className="text-body-md whitespace-pre-wrap text-foreground">
+        <p className="text-body-lg whitespace-pre-wrap text-foreground">
           {user.bio}
         </p>
       )}
@@ -57,12 +55,7 @@ export function ProfileHeader({
           {user.interests.map((interestId) => {
             const tag = tagsById.get(interestId);
             return (
-              <TagPill
-                key={interestId}
-                label={tag?.label ?? interestId}
-                accent={tag?.accent}
-                size="xs"
-              />
+              <TagPill key={interestId} label={tag?.label ?? interestId} />
             );
           })}
         </div>

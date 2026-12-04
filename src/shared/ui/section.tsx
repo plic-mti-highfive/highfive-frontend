@@ -24,22 +24,16 @@ function Section({
       {...props}
     >
       {(title || actions) && (
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3">
           {title && (
             <h2
               className={cn(
-                "shrink-0 font-display font-semibold text-foreground",
-                titleSize === "lg" ? "text-heading-lg" : "text-heading-md",
+                "shrink-0 font-semibold text-foreground",
+                titleSize === "lg" ? "text-heading-md" : "text-body-lg",
               )}
             >
               {title}
             </h2>
-          )}
-          {title && actions && (
-            <span
-              aria-hidden="true"
-              className="h-px min-w-6 flex-1 bg-border"
-            />
           )}
           {actions}
         </div>

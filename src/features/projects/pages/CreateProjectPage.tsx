@@ -19,6 +19,7 @@ import { queryKeys } from "@/api/queries/keys";
 import { transitionProject } from "@/api/projects";
 import type { Participation, ProjectSummary, Visibility } from "@/domain";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
+import { cn } from "@shared/lib/cn";
 import { ProjectCard } from "@shared/components/projects/ProjectCard";
 import { TagPicker } from "../components/TagPicker";
 
@@ -68,47 +69,35 @@ function accessToFields(access: Access): {
   return { visibility: "public", participation: access };
 }
 
+/** Étapes en barres de progression (refonte) : l'étape en cours en rose. */
 function StepIndicator({ current }: { current: Step }) {
   const steps: Step[] = [1, 2, 3];
   return (
-    <div className="flex items-center gap-0">
-      {steps.map((step, i) => {
-        const done = step < current;
-        const active = step === current;
-        return (
-          <div key={step} className="flex flex-1 items-center">
-            {i > 0 && (
-              <div
-                className={`h-px flex-1 ${done ? "bg-primary" : "bg-border"}`}
-              />
+    <ol className="flex gap-2" aria-label="Étapes de création">
+      {steps.map((step) => (
+        <li
+          key={step}
+          aria-current={step === current ? "step" : undefined}
+          className={cn(
+            "flex flex-1 flex-col gap-2 text-body-sm font-medium",
+            step <= current ? "text-foreground" : "text-subtle-foreground",
+          )}
+        >
+          <span
+            aria-hidden
+            className={cn(
+              "h-1 rounded-full",
+              step < current
+                ? "bg-foreground"
+                : step === current
+                  ? "bg-brand"
+                  : "bg-track",
             )}
-            <div className="flex flex-col items-center gap-1">
-              <div
-                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-label font-semibold ${
-                  active
-                    ? "bg-primary text-primary-foreground"
-                    : done
-                      ? "bg-primary/20 text-primary"
-                      : "bg-muted text-muted-foreground"
-                }`}
-              >
-                {step}
-              </div>
-              <span
-                className={`hidden text-label sm:block ${active ? "font-semibold text-foreground" : "text-muted-foreground"}`}
-              >
-                {STEP_LABELS[step]}
-              </span>
-            </div>
-            {i < steps.length - 1 && (
-              <div
-                className={`h-px flex-1 ${step < current ? "bg-primary" : "bg-border"}`}
-              />
-            )}
-          </div>
-        );
-      })}
-    </div>
+          />
+          {step} · {STEP_LABELS[step]}
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -219,185 +208,190 @@ export default function CreateProjectPage() {
     : null;
 
   return (
-    <div className="mx-auto flex max-w-2xl flex-col gap-10 px-6 py-12">
-      <PageHeader title="Nouveau projet" />
+    <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-8 pt-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-24">
+      <div className="flex flex-col gap-10">
+        <StepIndicator current={step} />
+        <PageHeader title="Nouveau projet" />
 
-      <StepIndicator current={step} />
-
-      {step === 1 && (
-        <Section title="Ton idée">
-          <Field label="Titre" htmlFor={titleId} required>
-            <Input
-              id={titleId}
-              value={title}
-              maxLength={70}
-              placeholder="Le nom de ton projet"
-              onChange={(e) => setTitle(e.target.value)}
-            />
-          </Field>
-          <Field
-            label="Accroche"
-            htmlFor={taglineId}
-            required
-            description={`Une phrase pour résumer globalement le projet. ${tagline.length}/140`}
-          >
-            <Input
-              id={taglineId}
-              value={tagline}
-              maxLength={140}
-              placeholder="Ce qu'on lira dans le fil"
-              onChange={(e) => setTagline(e.target.value)}
-            />
-          </Field>
-        </Section>
-      )}
-
-      {step === 2 && (
-        <>
-          <Section title="De quoi ça parle">
-            <Field label="Thèmes" required description="1 à 5">
-              <TagPicker selected={tags} onChange={setTags} searchable />
+        {step === 1 && (
+          <Section title="Ton idée">
+            <Field label="Titre" htmlFor={titleId} required>
+              <Input
+                id={titleId}
+                value={title}
+                maxLength={70}
+                placeholder="Le nom de ton projet"
+                onChange={(e) => setTitle(e.target.value)}
+              />
             </Field>
-          </Section>
-
-          <Section title="Ce que tu cherches">
             <Field
-              label="Profils recherchés"
-              description="Optionnel, maximum 6"
+              label="Accroche"
+              htmlFor={taglineId}
+              required
+              description={`Une phrase pour résumer globalement le projet. ${tagline.length}/140`}
             >
-              <ul className="flex flex-col gap-2">
-                {needs.map((label, index) => (
-                  <li
-                    key={`${label}-${index}`}
-                    className="flex items-center gap-2"
-                  >
-                    <span className="flex-1 text-body-sm text-foreground">
-                      {label}
-                    </span>
-                    <IconButton
-                      aria-label="Retirer ce profil"
-                      size="xs"
-                      onClick={() =>
-                        setNeeds((current) =>
-                          current.filter((_, i) => i !== index),
-                        )
-                      }
-                    >
-                      <X size={14} />
-                    </IconButton>
-                  </li>
-                ))}
-              </ul>
-              {needs.length < 6 && (
-                <div className="flex gap-2">
-                  <Input
-                    id={newNeedId}
-                    value={newNeed}
-                    maxLength={40}
-                    placeholder="quelqu'un pour la photo…"
-                    onChange={(e) => setNewNeed(e.target.value)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter") {
-                        e.preventDefault();
-                        addNeed();
-                      }
-                    }}
-                  />
-                  <Button variant="outline" onClick={addNeed}>
-                    Ajouter
-                  </Button>
-                </div>
-              )}
+              <Input
+                id={taglineId}
+                value={tagline}
+                maxLength={140}
+                placeholder="Ce qu'on lira dans le fil"
+                onChange={(e) => setTagline(e.target.value)}
+              />
             </Field>
           </Section>
-        </>
-      )}
-
-      {step === 3 && (
-        <>
-          <Section title="Qui peut venir">
-            <RadioGroup
-              value={access}
-              onValueChange={(value) => setAccess(value as Access)}
-            >
-              {ACCESS_OPTIONS.map((option) => (
-                <label
-                  key={option.value}
-                  className={
-                    access === option.value
-                      ? "flex cursor-pointer items-start gap-3 rounded-lg border border-ring p-3"
-                      : "flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3"
-                  }
-                >
-                  <Radio value={option.value} className="mt-1" />
-                  <span>
-                    <span className="block text-body-md font-medium text-foreground">
-                      {option.label}
-                    </span>
-                    <span className="block text-body-sm text-muted-foreground">
-                      {option.description}
-                    </span>
-                  </span>
-                </label>
-              ))}
-            </RadioGroup>
-          </Section>
-
-          {previewProject && (
-            <Section title="Aperçu de la carte">
-              <div className="pointer-events-none">
-                <ProjectCard project={previewProject} />
-              </div>
-            </Section>
-          )}
-        </>
-      )}
-
-      <div className="flex items-center justify-between gap-3 border-t border-border pt-6">
-        {step > 1 ? (
-          <Button
-            variant="outline"
-            onClick={() => setStep((s) => (s - 1) as Step)}
-          >
-            Précédent
-          </Button>
-        ) : (
-          <div />
         )}
 
-        <div className="flex gap-3">
-          {step < 3 && (
+        {step === 2 && (
+          <>
+            <Section title="De quoi ça parle">
+              <Field label="Thèmes" required description="1 à 5">
+                <TagPicker selected={tags} onChange={setTags} searchable />
+              </Field>
+            </Section>
+
+            <Section title="Ce que tu cherches">
+              <Field
+                label="Profils recherchés"
+                description="Optionnel, maximum 6"
+              >
+                <ul className="flex flex-col gap-2">
+                  {needs.map((label, index) => (
+                    <li
+                      key={`${label}-${index}`}
+                      className="flex items-center gap-2"
+                    >
+                      <span className="flex-1 text-body-sm text-foreground">
+                        {label}
+                      </span>
+                      <IconButton
+                        aria-label="Retirer ce profil"
+                        size="xs"
+                        onClick={() =>
+                          setNeeds((current) =>
+                            current.filter((_, i) => i !== index),
+                          )
+                        }
+                      >
+                        <X size={14} />
+                      </IconButton>
+                    </li>
+                  ))}
+                </ul>
+                {needs.length < 6 && (
+                  <div className="flex gap-2">
+                    <Input
+                      id={newNeedId}
+                      value={newNeed}
+                      maxLength={40}
+                      placeholder="quelqu'un pour la photo…"
+                      onChange={(e) => setNewNeed(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                          e.preventDefault();
+                          addNeed();
+                        }
+                      }}
+                    />
+                    <Button variant="outline" onClick={addNeed}>
+                      Ajouter
+                    </Button>
+                  </div>
+                )}
+              </Field>
+            </Section>
+          </>
+        )}
+
+        {step === 3 && (
+          <>
+            <Section title="Qui peut venir">
+              <RadioGroup
+                value={access}
+                onValueChange={(value) => setAccess(value as Access)}
+              >
+                {ACCESS_OPTIONS.map((option) => (
+                  <label
+                    key={option.value}
+                    className={
+                      access === option.value
+                        ? "flex cursor-pointer items-start gap-3 rounded-lg border border-ring p-3"
+                        : "flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3"
+                    }
+                  >
+                    <Radio value={option.value} className="mt-1" />
+                    <span>
+                      <span className="block text-body-md font-medium text-foreground">
+                        {option.label}
+                      </span>
+                      <span className="block text-body-sm text-muted-foreground">
+                        {option.description}
+                      </span>
+                    </span>
+                  </label>
+                ))}
+              </RadioGroup>
+            </Section>
+          </>
+        )}
+
+        <div className="flex items-center justify-between gap-3 border-t border-border pt-6">
+          {step > 1 ? (
             <Button
-              disabled={!canGoNext}
-              onClick={() => setStep((s) => (s + 1) as Step)}
+              variant="outline"
+              onClick={() => setStep((s) => (s - 1) as Step)}
             >
-              Suivant
+              Précédent
             </Button>
+          ) : (
+            <div />
           )}
-          {step === 3 && (
-            <>
+
+          <div className="flex gap-3">
+            {step < 3 && (
               <Button
-                variant="outline"
-                disabled={title.trim().length < 3 || isSubmitting}
-                onClick={handleSaveDraft}
+                disabled={!canGoNext}
+                onClick={() => setStep((s) => (s + 1) as Step)}
               >
-                Garder en brouillon
+                Suivant
               </Button>
-              <Button
-                disabled={!canPublish || isSubmitting}
-                onClick={handlePublish}
-              >
-                Publier le projet
-              </Button>
-            </>
-          )}
+            )}
+            {step === 3 && (
+              <>
+                <Button
+                  variant="outline"
+                  disabled={title.trim().length < 3 || isSubmitting}
+                  onClick={handleSaveDraft}
+                >
+                  Garder en brouillon
+                </Button>
+                <Button
+                  variant="brand"
+                  disabled={!canPublish || isSubmitting}
+                  onClick={handlePublish}
+                >
+                  Publier le projet
+                </Button>
+              </>
+            )}
+          </div>
         </div>
+
+        {(createProject.isError || publishProject.isError) && (
+          <p className="text-body-sm text-danger-fg" role="alert">
+            Le projet n'a pas pu être enregistré. Réessaie.
+          </p>
+        )}
       </div>
 
-      {(createProject.isError || publishProject.isError) && (
-        <p className="text-body-sm text-danger-fg" role="alert">
-          Le projet n'a pas pu être enregistré. Réessaie.
-        </p>
+      {previewProject && (
+        <aside className="lg:sticky lg:top-24 lg:self-start">
+          <p className="mb-3 text-body-sm font-semibold text-muted-foreground">
+            Ta carte, telle qu'elle apparaîtra
+          </p>
+          <div className="pointer-events-none">
+            <ProjectCard project={previewProject} />
+          </div>
+        </aside>
       )}
     </div>
   );

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { MoreVertical } from "lucide-react";
+import { MoreHorizontal } from "lucide-react";
 
 import {
   Avatar,
@@ -75,7 +75,6 @@ export function TeamMemberRow({
           >
             {name}
           </Link>
-          {member.role === "owner" && <Badge tone="accent">Porteur</Badge>}
           {member.blocked && <Badge tone="danger">Bloqué</Badge>}
         </div>
         <p className="truncate text-body-sm text-muted-foreground">
@@ -99,7 +98,7 @@ export function TeamMemberRow({
             />
           }
         >
-          <MoreVertical size={16} />
+          <MoreHorizontal size={16} />
         </DropdownMenuTrigger>
         <DropdownMenuPortal>
           <DropdownMenuPositioner>

@@ -24,14 +24,14 @@ function TabsList({
   return (
     <TabsPrimitive.List
       data-slot="tabs-list"
-      className={cn("inline-flex items-center gap-1", className)}
+      className={cn("inline-flex items-center gap-6", className)}
       {...props}
     />
   );
 }
 
 const tabTriggerClass =
-  "text-sm px-3 py-2.5 text-muted-foreground transition-colors duration-fast outline-none cursor-pointer hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50 -mb-px border-b-2 border-transparent";
+  "text-body-lg font-medium px-0 py-3 text-muted-foreground transition-colors duration-fast outline-none cursor-pointer hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50 -mb-px border-b-2 border-transparent";
 
 function TabsTab({
   className,
@@ -42,7 +42,7 @@ function TabsTab({
       data-slot="tabs-tab"
       className={cn(
         tabTriggerClass,
-        "aria-selected:border-foreground aria-selected:text-foreground aria-selected:font-semibold",
+        "aria-selected:border-foreground aria-selected:text-foreground",
         className,
       )}
       {...props}
@@ -74,7 +74,7 @@ function TabLink({ className, ...props }: NavLinkProps) {
       className={(state) =>
         cn(
           tabTriggerClass,
-          state.isActive && "border-foreground text-foreground font-semibold",
+          state.isActive && "border-foreground text-foreground",
           typeof className === "function" ? className(state) : className,
         )
       }

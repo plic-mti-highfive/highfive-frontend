@@ -1,60 +1,85 @@
-import { CircleCheck, Search } from "lucide-react";
+import { Plus } from "lucide-react";
 
-import { Badge, Section } from "@shared/ui";
-import { cn } from "@shared/lib/cn";
+import { Avatar, Section } from "@shared/ui";
+import type { TeamMember } from "@/api/memberships";
 import type { Need } from "@/domain";
-import { ProjectPanel } from "./ProjectPanel";
+import { ROLE_LABEL } from "../lib/labels";
+
+const MAX_MEMBERS = 9;
 
 /**
- * "On recherche" : les profils que le projet cherche, en tete de l'apercu
- * (c'est ce qui donne envie de rejoindre). Les besoins ouverts passent avant
- * les besoins pourvus, qui restent visibles mais barres. Absent sans besoin.
+ * « L'equipe » (refonte, d'apres « Fiche · Equipe ») : ce qui est propre a
+ * HighFive, une equipe qui se forme. Membres et profils recherches sont les
+ * places d'une meme grille ; les places ouvertes en pointilles. Les besoins
+ * pourvus ne sont pas repetes (le membre est deja dans la grille).
  */
-export function ProjectNeeds({ needs }: { needs: Need[] }) {
-  if (needs.length === 0) return null;
+export function ProjectNeeds({
+  needs,
+  members,
+}: {
+  needs: Need[];
+  members: TeamMember[];
+}) {
+  const open = needs.filter((need) => !need.fulfilled);
+  if (members.length === 0 && open.length === 0) return null;
 
-  const sorted = [...needs].sort(
-    (a, b) => Number(a.fulfilled) - Number(b.fulfilled),
-  );
+  const shown = members.slice(0, MAX_MEMBERS);
+  const summary = [
+    `${members.length} ${members.length > 1 ? "membres" : "membre"}`,
+    open.length > 0 &&
+      `${open.length} ${open.length > 1 ? "places ouvertes" : "place ouverte"}`,
+  ]
+    .filter(Boolean)
+    .join(", ");
 
   return (
-    <ProjectPanel>
-      <Section title="On recherche">
-        <ul className="flex flex-col gap-2">
-          {sorted.map((need) => (
-            <li
-              key={need.id}
-              className={cn(
-                "flex items-center gap-3 rounded-lg border px-4 py-3",
-                need.fulfilled
-                  ? "border-border bg-muted text-muted-foreground"
-                  : "border-border bg-card text-foreground",
-              )}
+    <Section
+      title="L'équipe"
+      titleSize="lg"
+      actions={
+        <span className="text-body-md text-muted-foreground">{summary}</span>
+      }
+    >
+      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        {shown.map((member) => (
+          <li
+            key={member.userId}
+            className="flex min-h-32 flex-col items-center gap-0.5 rounded-xl border border-border bg-card px-3 pt-4 pb-3.5 text-center"
+          >
+            <Avatar
+              name={member.user.displayName ?? member.user.username}
+              src={member.user.avatar}
+              size="xl"
+              className="mb-2"
+            />
+            <span className="text-body-sm font-semibold leading-snug text-foreground">
+              {member.user.displayName ?? member.user.username}
+            </span>
+            <span className="text-body-sm text-muted-foreground">
+              {ROLE_LABEL[member.role].toLowerCase()}
+            </span>
+          </li>
+        ))}
+        {open.map((need) => (
+          <li
+            key={need.id}
+            className="flex min-h-32 flex-col items-center gap-0.5 rounded-xl border-2 border-dashed border-input px-3 pt-4 pb-3.5 text-center"
+          >
+            <span
+              aria-hidden
+              className="mb-2 flex size-14 items-center justify-center rounded-full bg-brand-soft text-brand"
             >
-              {need.fulfilled ? (
-                <CircleCheck
-                  aria-hidden="true"
-                  className="size-4 shrink-0 text-success-fg"
-                />
-              ) : (
-                <Search
-                  aria-hidden="true"
-                  className="size-4 shrink-0 text-muted-foreground"
-                />
-              )}
-              <span
-                className={cn(
-                  "flex-1 text-body-md",
-                  need.fulfilled ? "line-through" : "font-medium",
-                )}
-              >
-                {need.label}
-              </span>
-              {need.fulfilled && <Badge tone="success">Pourvu</Badge>}
-            </li>
-          ))}
-        </ul>
-      </Section>
-    </ProjectPanel>
+              <Plus className="size-5" />
+            </span>
+            <span className="text-body-sm font-medium leading-snug text-foreground">
+              {need.label}
+            </span>
+            <span className="text-body-sm font-medium text-brand">
+              On recherche
+            </span>
+          </li>
+        ))}
+      </ul>
+    </Section>
   );
 }

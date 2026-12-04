@@ -37,7 +37,7 @@ export function ProjectNewsPage() {
     return (
       <div className="flex flex-col gap-6">
         {capabilities.canPostAnnouncement && (
-          <div className="mx-auto w-full max-w-2xl">
+          <div className="w-full">
             <AnnouncementForm
               membersCount={members.length}
               isSubmitting={createAnnouncement.isPending}
@@ -54,7 +54,7 @@ export function ProjectNewsPage() {
   }
 
   return (
-    <div className="mx-auto flex max-w-2xl flex-col gap-6">
+    <div className="flex flex-col gap-8 pt-4">
       {capabilities.canPostAnnouncement && (
         <AnnouncementForm
           membersCount={members.length}
@@ -74,7 +74,7 @@ export function ProjectNewsPage() {
           onRetry={() => announcementsQuery.refetch()}
         />
       ) : (
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col divide-y divide-border border-t border-border">
           {sorted.map((announcement) => (
             <li key={announcement.id}>
               <AnnouncementCard

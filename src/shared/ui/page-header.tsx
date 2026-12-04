@@ -29,7 +29,7 @@ function PageHeader({
     >
       <div className="flex flex-col gap-1.5">
         <div className="flex items-center gap-3">
-          <h1 className="text-heading-lg font-semibold text-foreground">
+          <h1 className="text-display-lg font-semibold tracking-tight text-foreground">
             {title}
           </h1>
           {badge}

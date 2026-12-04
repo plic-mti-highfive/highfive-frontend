@@ -1,4 +1,6 @@
-import { PageHeader, Tabs, TabsList, TabsPanel, TabsTab } from "@shared/ui";
+import { Flag, FolderOpen, BarChart3, Users } from "lucide-react";
+
+import { Tabs, TabsList, TabsPanel, TabsTab } from "@shared/ui";
 import { AccountsSection } from "../components/AccountsSection";
 import { ModerationSection } from "../components/ModerationSection";
 import { ProjectsSection } from "../components/ProjectsSection";
@@ -10,33 +12,68 @@ import { StatisticsSection } from "../components/StatisticsSection";
  * retient qu'une seule entrée, `/admin` — pas de sous-routes par section.
  */
 export function AdminDashboardPage() {
+  const sideTab =
+    "-mb-0 flex w-full items-center gap-2.5 rounded-lg border-b-0 px-3 py-2 text-body-md aria-selected:bg-muted";
+
   return (
-    <>
-      <main className="bg-background">
-        <div className="mx-auto max-w-6xl px-8 py-8">
-          <PageHeader title="Administration" />
-          <Tabs defaultValue="moderation" className="mt-6">
-            <TabsList>
-              <TabsTab value="moderation">Modération</TabsTab>
-              <TabsTab value="comptes">Comptes</TabsTab>
-              <TabsTab value="projets">Projets</TabsTab>
-              <TabsTab value="statistiques">Statistiques</TabsTab>
+    <main className="bg-background">
+      <div className="mx-auto max-w-content px-8 pt-10">
+        <Tabs
+          defaultValue="moderation"
+          orientation="vertical"
+          className="grid grid-cols-1 gap-8 md:grid-cols-[14rem_minmax(0,1fr)] md:gap-12"
+        >
+          <div className="md:sticky md:top-24 md:self-start">
+            <p className="px-3 pb-2 text-body-sm font-semibold text-muted-foreground">
+              Administration
+            </p>
+            <TabsList className="flex w-full flex-col items-stretch gap-0.5">
+              <TabsTab value="moderation" className={sideTab}>
+                <Flag size={16} aria-hidden />
+                Modération
+              </TabsTab>
+              <TabsTab value="comptes" className={sideTab}>
+                <Users size={16} aria-hidden />
+                Comptes
+              </TabsTab>
+              <TabsTab value="projets" className={sideTab}>
+                <FolderOpen size={16} aria-hidden />
+                Projets
+              </TabsTab>
+              <TabsTab value="statistiques" className={sideTab}>
+                <BarChart3 size={16} aria-hidden />
+                Statistiques
+              </TabsTab>
             </TabsList>
-            <TabsPanel value="moderation" className="mt-6">
+          </div>
+          <div className="min-w-0">
+            <TabsPanel value="moderation">
+              <h1 className="mb-6 text-display-lg font-semibold tracking-tight text-foreground">
+                Modération
+              </h1>
               <ModerationSection />
             </TabsPanel>
-            <TabsPanel value="comptes" className="mt-6">
+            <TabsPanel value="comptes">
+              <h1 className="mb-6 text-display-lg font-semibold tracking-tight text-foreground">
+                Comptes
+              </h1>
               <AccountsSection />
             </TabsPanel>
-            <TabsPanel value="projets" className="mt-6">
+            <TabsPanel value="projets">
+              <h1 className="mb-6 text-display-lg font-semibold tracking-tight text-foreground">
+                Projets
+              </h1>
               <ProjectsSection />
             </TabsPanel>
-            <TabsPanel value="statistiques" className="mt-6">
+            <TabsPanel value="statistiques">
+              <h1 className="mb-6 text-display-lg font-semibold tracking-tight text-foreground">
+                Statistiques
+              </h1>
               <StatisticsSection />
             </TabsPanel>
-          </Tabs>
-        </div>
-      </main>
-    </>
+          </div>
+        </Tabs>
+      </div>
+    </main>
   );
 }

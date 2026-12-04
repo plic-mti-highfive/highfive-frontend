@@ -108,10 +108,10 @@ export default function TasksPage() {
 
   return (
     <div className="h-full overflow-y-auto">
-      <div className="mx-auto flex max-w-content flex-col gap-8 px-6 py-8">
+      <div className="flex flex-col gap-6 px-8 pt-8 pb-6">
         <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
           <div className="flex flex-col gap-1.5">
-            <h1 className="font-display text-heading-lg font-semibold text-foreground">
+            <h1 className="text-display-lg font-semibold tracking-tight text-foreground">
               Étapes
             </h1>
             <p className="text-body-md text-muted-foreground">
@@ -159,7 +159,7 @@ export default function TasksPage() {
             ))}
         </header>
 
-        <div className="flex flex-col gap-6 md:flex-row md:items-start md:overflow-x-auto md:pb-4">
+        <div className="flex flex-col gap-4 md:flex-row md:items-start md:overflow-x-auto md:pb-4">
           {columns.map((column) => (
             <TaskColumn
               key={column.id}

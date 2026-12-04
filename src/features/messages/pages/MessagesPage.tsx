@@ -27,10 +27,10 @@ export function MessagesPage() {
   return (
     <>
       <main className="bg-background">
-        <div className="flex h-below-header w-full min-w-0">
+        <div className="mx-auto flex h-below-header w-full max-w-content min-w-0 border-x border-t border-border">
           <aside
             className={cn(
-              "w-full min-w-0 flex-col overflow-hidden border-r border-border lg:w-96 lg:shrink-0",
+              "w-full min-w-0 flex-col overflow-hidden border-r border-border lg:w-90 lg:shrink-0",
               conversationId ? "hidden lg:flex" : "flex",
             )}
           >

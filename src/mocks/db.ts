@@ -26,6 +26,7 @@ import type {
   Task,
   Wall,
 } from "@/domain";
+import { createSessions } from "./sessions";
 
 /**
  * Enregistrement interne d'une personne : la forme complete (`CurrentUser`,
@@ -193,7 +194,7 @@ function buildDb(dataset: DemoDataset): MockDatabase {
     >([], byShallowEquality),
     reports: new Table(dataset.reports, byShallowEquality),
     adminActions: new Table(dataset.adminActions, byShallowEquality),
-    sessions: new Map(),
+    sessions: createSessions(),
   };
 }
 

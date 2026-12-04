@@ -14,7 +14,6 @@ import type { TeamMember } from "@/api/memberships";
 import type { MembershipRole } from "@/domain";
 import type { ProjectOutletContext } from "../components/ProjectLayout";
 import { JoinRequestCard } from "../components/JoinRequestCard";
-import { ProjectPanel } from "../components/ProjectPanel";
 import {
   TeamMemberRow,
   type TeamMemberActions,
@@ -92,73 +91,84 @@ export function ProjectTeamPage() {
   }
 
   return (
-    <div className="flex flex-col gap-6 lg:max-w-2xl">
-      <ProjectPanel>
-        <Section title={`Équipe · ${members.length}`}>
-          {grouped.length === 0 ? (
-            <EmptyState title="Aucun membre pour l'instant." />
+    <div className="flex flex-col gap-12 pt-4">
+      {capabilities.canManageTeam && (
+        <Section
+          title="Demandes"
+          titleSize="lg"
+          actions={
+            pendingRequests.length > 0 ? (
+              <span
+                aria-label={`${pendingRequests.length} demande${pendingRequests.length > 1 ? "s" : ""} en attente`}
+                className="flex h-5 min-w-5 items-center justify-center rounded-full bg-brand px-1.5 text-label text-brand-foreground tabular-nums"
+              >
+                {pendingRequests.length}
+              </span>
+            ) : undefined
+          }
+        >
+          {joinRequestsQuery.isLoading ? (
+            <Skeleton className="h-20 w-full" />
+          ) : joinRequestsQuery.error ? (
+            <ErrorState
+              message="Les demandes n'ont pas pu être chargées."
+              onRetry={() => joinRequestsQuery.refetch()}
+            />
+          ) : pendingRequests.length === 0 ? (
+            <p className="text-body-md text-muted-foreground">
+              Aucune demande en attente.
+            </p>
           ) : (
-            <div className="flex flex-col gap-6">
-              {grouped.map((group) => (
-                <div key={group.role} className="flex flex-col">
-                  <h3 className="text-label font-medium uppercase tracking-wide text-muted-foreground">
-                    {group.members.length > 1
-                      ? ROLE_LABEL_PLURAL[group.role]
-                      : ROLE_LABEL[group.role]}{" "}
-                    · {group.members.length}
-                  </h3>
-                  <ul className="mt-1 flex flex-col divide-y divide-border">
-                    {group.members.map((member) => (
-                      <TeamMemberRow
-                        key={member.userId}
-                        member={member}
-                        actions={actionsFor(member)}
-                      />
-                    ))}
-                  </ul>
-                </div>
+            <ul className="flex flex-col divide-y divide-border rounded-xl border border-border bg-card">
+              {pendingRequests.map((request) => (
+                <JoinRequestCard
+                  key={request.id}
+                  request={request}
+                  disabled={acceptRequest.isPending || rejectRequest.isPending}
+                  onAccept={() => acceptRequest.mutate(request.id)}
+                  onReject={() => rejectRequest.mutate(request.id)}
+                />
               ))}
-            </div>
+            </ul>
           )}
         </Section>
-      </ProjectPanel>
-
-      {capabilities.canManageTeam && (
-        <ProjectPanel>
-          <Section
-            title={
-              pendingRequests.length > 0
-                ? `Demandes · ${pendingRequests.length}`
-                : "Demandes"
-            }
-          >
-            {joinRequestsQuery.isLoading ? (
-              <Skeleton className="h-20 w-full" />
-            ) : joinRequestsQuery.error ? (
-              <ErrorState
-                message="Les demandes n'ont pas pu être chargées."
-                onRetry={() => joinRequestsQuery.refetch()}
-              />
-            ) : pendingRequests.length === 0 ? (
-              <EmptyState title="Aucune demande en attente." />
-            ) : (
-              <ul className="flex flex-col divide-y divide-border">
-                {pendingRequests.map((request) => (
-                  <JoinRequestCard
-                    key={request.id}
-                    request={request}
-                    disabled={
-                      acceptRequest.isPending || rejectRequest.isPending
-                    }
-                    onAccept={() => acceptRequest.mutate(request.id)}
-                    onReject={() => rejectRequest.mutate(request.id)}
-                  />
-                ))}
-              </ul>
-            )}
-          </Section>
-        </ProjectPanel>
       )}
+
+      <Section
+        title="L'équipe"
+        titleSize="lg"
+        actions={
+          <span className="text-body-md text-muted-foreground">
+            {members.length} {members.length > 1 ? "personnes" : "personne"}
+          </span>
+        }
+      >
+        {grouped.length === 0 ? (
+          <EmptyState title="Aucun membre pour l'instant." />
+        ) : (
+          <div className="flex flex-col gap-7">
+            {grouped.map((group) => (
+              <div key={group.role} className="flex flex-col">
+                <h3 className="text-body-sm font-semibold text-muted-foreground">
+                  {group.members.length > 1
+                    ? ROLE_LABEL_PLURAL[group.role]
+                    : ROLE_LABEL[group.role]}{" "}
+                  · {group.members.length}
+                </h3>
+                <ul className="mt-1 flex flex-col divide-y divide-border border-y border-border">
+                  {group.members.map((member) => (
+                    <TeamMemberRow
+                      key={member.userId}
+                      member={member}
+                      actions={actionsFor(member)}
+                    />
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        )}
+      </Section>
     </div>
   );
 }

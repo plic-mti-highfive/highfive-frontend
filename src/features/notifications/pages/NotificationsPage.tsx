@@ -14,7 +14,6 @@ import {
   Skeleton,
   Spinner,
 } from "@shared/ui";
-import { cn } from "@shared/lib/cn";
 import { NotificationItem } from "../components/NotificationItem";
 import {
   categoryLabel,
@@ -46,7 +45,7 @@ export function NotificationsPage() {
 
   return (
     <main className="bg-background">
-      <div className="mx-auto max-w-2xl px-6 py-8">
+      <div className="mx-auto max-w-3xl px-8 pt-10">
         <PageHeader
           title="Notifications"
           actions={
@@ -54,7 +53,6 @@ export function NotificationsPage() {
               <Button
                 variant="outline"
                 size="sm"
-                className="rounded-full"
                 onClick={() => markAllRead.mutate()}
                 disabled={markAllRead.isPending}
               >
@@ -116,16 +114,9 @@ export function NotificationsPage() {
               {groups.map((group) => (
                 <section key={group.key} className="flex flex-col gap-1">
                   <div className="flex items-center gap-3 px-2">
-                    <p className="text-label uppercase text-muted-foreground">
+                    <p className="text-body-sm font-semibold text-muted-foreground">
                       {group.label}
                     </p>
-                    <span className="text-label tabular-nums text-muted-foreground/70">
-                      {String(group.items.length).padStart(2, "0")}
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="h-px flex-1 bg-border"
-                    />
                   </div>
                   {group.items.map((notification) => (
                     <NotificationItem
@@ -168,13 +159,10 @@ function FilterPill({
   return (
     <Button
       variant={active ? "default" : "outline"}
-      size="xs"
+      size="sm"
       aria-pressed={active}
       onClick={onClick}
-      className={cn(
-        "h-7 shrink-0 rounded-full px-3",
-        !active && "text-muted-foreground",
-      )}
+      className="h-8 shrink-0 rounded-full px-3.5 text-body-md font-normal"
     >
       {children}
     </Button>

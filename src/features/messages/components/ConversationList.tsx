@@ -42,7 +42,7 @@ export function ConversationList({
   return (
     <div className="flex h-full min-w-0 flex-1 flex-col">
       <div className="flex items-center justify-between gap-2 border-b border-border px-4 py-3">
-        <h1 className="text-heading-md font-semibold text-foreground">
+        <h1 className="text-heading-lg font-semibold tracking-tight text-foreground">
           Messages
         </h1>
         <IconButton aria-label="Nouvelle conversation" onClick={onCreate}>

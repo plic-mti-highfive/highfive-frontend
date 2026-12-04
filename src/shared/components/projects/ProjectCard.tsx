@@ -1,8 +1,8 @@
 import { useState, type CSSProperties } from "react";
-import { Hand, Search } from "lucide-react";
+import { Hand } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import { Avatar, AvatarGroup, Badge, Card, Divider, TagPill } from "@shared/ui";
+import { Avatar, TagPill } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
 import { getAccent } from "@shared/lib/accent";
 import { accentAttributes } from "@shared/lib/accentColor";
@@ -38,51 +38,11 @@ function participationLabel(project: ProjectSummary): string {
     : PARTICIPATION_LABEL[project.participation];
 }
 
-/** Motif décoratif du panneau `hero` quand le projet n'a pas de bannière :
- * purement CSS, dérivé de l'accent du projet. */
-const HERO_PATTERNS = [
-  "dots",
-  "stripes-diagonal",
-  "stripes-horizontal",
-] as const;
-
-function heroPatternStyle(id: string): CSSProperties {
-  const pattern = HERO_PATTERNS[hashChar(id) % HERO_PATTERNS.length];
-  switch (pattern) {
-    case "dots":
-      return {
-        backgroundColor: "var(--accent-light)",
-        backgroundImage:
-          "radial-gradient(var(--accent-base) 1.5px, transparent 1.5px)",
-        backgroundSize: "16px 16px",
-      };
-    case "stripes-diagonal":
-      return {
-        backgroundColor: "var(--accent-light)",
-        backgroundImage:
-          "repeating-linear-gradient(45deg, var(--accent-base) 0, var(--accent-base) 2px, transparent 2px, transparent 14px)",
-      };
-    case "stripes-horizontal":
-      return {
-        backgroundColor: "var(--accent-light)",
-        backgroundImage:
-          "repeating-linear-gradient(0deg, var(--accent-base) 0, var(--accent-base) 2px, transparent 2px, transparent 12px)",
-      };
-  }
-}
-
-function hashChar(value: string): number {
-  let hash = 0;
-  for (let i = 0; i < value.length; i++)
-    hash = (hash * 31 + value.charCodeAt(i)) | 0;
-  return Math.abs(hash);
-}
-
 /**
  * Bannière du projet, recadrée autour de son point focal. Décorative (`alt=""`,
  * masquée aux lecteurs d'écran) : le lien de la carte porte déjà le titre du
  * projet. Ratio réservé par le parent (pas de décalage au chargement), fond
- * `bg-muted` le temps du chargement, jamais de texte posé sur l'image.
+ * `bg-muted` le temps du chargement. Seule l'accroche peut passer dessus, au survol.
  */
 function CardCover({
   banner,
@@ -136,9 +96,9 @@ export interface ProjectCardProps {
 
 /**
  * Composant le plus important du produit (doc 11 C1) : porte le moment
- * "wow" (doc 01 §5). Un seul lien : la carte entiere (R-NAV5). Le highfive
- * ne se donne plus depuis la carte, seulement affiche via `HighfiveCount`
- * (le geste reste reserve a la fiche projet, `HighfiveButton`).
+ * "wow" (doc 01 §5). Un seul lien : la carte entiere (R-NAV5). Refonte :
+ * pas de conteneur, l'image (ou l'accroche en citation) porte la carte, puis
+ * porteur, compteurs, profils recherches et deux themes.
  */
 export function ProjectCard({
   project,
@@ -153,8 +113,6 @@ export function ProjectCard({
   const [failedCoverUrl, setFailedCoverUrl] = useState<string | null>(null);
   const href = `/projets/${project.slug}`;
   const unmetNeeds = project.needs.filter((need) => !need.fulfilled);
-  const team =
-    project.teamPreview.length > 0 ? project.teamPreview : [project.owner];
 
   if (variant === "list") {
     return (
@@ -269,136 +227,110 @@ export function ProjectCard({
     project.banner && project.banner.url !== failedCoverUrl
       ? project.banner
       : undefined;
+  const owner = project.owner.displayName ?? project.owner.username;
+  const tags = project.tags.map((tagId) => getTagById(tagId)?.label ?? tagId);
+  const shownTags = hero ? tags : tags.slice(0, 2);
 
   return (
-    <Card
-      variant="interactive"
+    <article
       {...accent}
-      className={cn(
-        "relative flex overflow-hidden",
-        cover && (hero ? "flex-col sm:flex-row" : "flex-col"),
-        className,
-      )}
+      className={cn("group relative isolate flex min-w-0 flex-col", className)}
     >
       <Link
         to={href}
         aria-label={project.title}
         onMouseEnter={preloadFiche}
         onFocus={preloadFiche}
-        className="absolute inset-0 z-10 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+        className="absolute inset-0 z-10 rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
       />
 
-      {cover && (
-        <CardCover
-          banner={cover}
-          eager={hero}
-          onError={() => setFailedCoverUrl(cover.url)}
-          className={
-            hero
-              ? "aspect-video w-full sm:order-last sm:aspect-auto sm:w-2/5 sm:shrink-0 lg:w-1/2"
-              : "aspect-video w-full"
-          }
-        />
+      {cover ? (
+        <div className="relative aspect-16/10 overflow-hidden rounded-md bg-muted">
+          <CardCover
+            banner={cover}
+            eager={hero}
+            onError={() => setFailedCoverUrl(cover.url)}
+            className="absolute inset-0 transition-transform duration-slow ease-standard group-hover:scale-103"
+          />
+          {/* Accroche révélée au survol : l'image reste muette au repos. */}
+          <p
+            aria-hidden="true"
+            className="absolute inset-x-0 bottom-0 translate-y-1.5 bg-gradient-to-t from-black/75 to-transparent px-3.5 pt-12 pb-3 text-body-sm text-white opacity-0 transition-[opacity,transform] duration-base group-hover:translate-y-0 group-hover:opacity-100"
+          >
+            {project.tagline}
+          </p>
+        </div>
+      ) : (
+        <div className="flex aspect-16/10 items-end rounded-md bg-muted p-5">
+          <q
+            className={cn(
+              "font-medium text-foreground",
+              hero ? "text-heading-lg" : "text-heading-md line-clamp-4",
+            )}
+          >
+            {project.tagline}
+          </q>
+        </div>
       )}
 
-      <div
-        className={cn(
-          "flex min-w-0 flex-1 flex-col gap-3",
-          hero ? "p-7" : "p-5",
-        )}
-      >
-        <div className="flex items-start justify-between gap-2">
-          <div className="min-w-0">
-            <p className="text-body-sm text-muted-foreground line-clamp-1">
-              {project.owner.displayName ?? project.owner.username}
-            </p>
-            <h3
-              className={cn(
-                "font-bold text-foreground",
-                hero
-                  ? "text-heading-lg leading-tight"
-                  : "text-heading-md leading-snug line-clamp-1",
-              )}
-            >
-              {project.title}
-            </h3>
-          </div>
-          <Badge tone="neutral" className="shrink-0">
-            {participationLabel(project)}
-          </Badge>
-        </div>
-
-        <p
+      <div className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-2.5 gap-y-0.5 pt-3">
+        <Avatar
+          name={owner}
+          src={project.owner.avatar}
+          size="md"
+          className="row-span-3"
+        />
+        <h3
           className={cn(
-            "text-body-md text-muted-foreground",
-            hero ? "line-clamp-3" : "line-clamp-2",
+            "font-semibold text-foreground underline decoration-transparent decoration-1 underline-offset-3 transition-colors group-hover:decoration-current",
+            hero ? "text-heading-md" : "text-body-lg leading-snug",
           )}
         >
-          {project.tagline}
+          {project.title}
+        </h3>
+        <p className="text-body-sm text-muted-foreground">
+          {owner} · {participationLabel(project).toLowerCase()}
+        </p>
+        <p className="text-body-sm text-muted-foreground">
+          {project.membersCount}{" "}
+          {project.membersCount > 1 ? "membres" : "membre"} ·{" "}
+          {project.highfiveCount} highfive
+          {project.highfiveCount > 1 ? "s" : ""}
         </p>
 
-        <div className="flex flex-wrap gap-1.5">
-          {project.tags.slice(0, hero ? 5 : 3).map((tagId) => {
-            const tag = getTagById(tagId);
-            return (
-              <TagPill
-                key={tagId}
-                label={tag?.label ?? tagId}
-                accent={tag?.accent}
-                size="xs"
-              />
-            );
-          })}
-        </div>
-
-        <div className="mt-auto flex items-center justify-between gap-3 pt-1">
-          <div className="flex items-center gap-2">
-            <AvatarGroup max={5}>
-              {team.map((member) => (
-                <Avatar
-                  key={member.id}
-                  name={member.displayName ?? member.username}
-                  src={member.avatar}
-                  size="xs"
-                />
-              ))}
-            </AvatarGroup>
-            <span className="text-body-sm text-muted-foreground">
-              {project.membersCount}{" "}
-              {project.membersCount > 1 ? "membres" : "membre"}
-            </span>
-          </div>
-
-          <HighfiveCount count={project.highfiveCount} />
-        </div>
+        {hero && cover && (
+          <p className="col-start-2 mt-1.5 text-body-md text-muted-foreground">
+            {project.tagline}
+          </p>
+        )}
 
         {unmetNeeds.length > 0 && (
-          <>
-            <Divider />
-            <div className="flex flex-col gap-2">
-              <span className="flex items-center gap-1 text-label font-semibold uppercase tracking-wider text-muted-foreground">
-                <Search className="size-3" />
-                {unmetNeeds.length > 1
-                  ? "Profils recherchés"
-                  : "Profil recherché"}
+          <p className="col-start-2 mt-1.5 text-body-sm text-muted-foreground">
+            On recherche{" "}
+            {unmetNeeds.slice(0, hero ? 3 : 2).map((need, index, list) => (
+              <span key={need.label}>
+                <span className="font-medium text-foreground">
+                  {need.label}
+                </span>
+                {index < list.length - 1 ? ", " : ""}
               </span>
-              <div className="flex flex-wrap gap-1.5">
-                {unmetNeeds.slice(0, 3).map((need) => (
-                  <TagPill key={need.label} label={need.label} size="xs" />
-                ))}
-              </div>
-            </div>
-          </>
+            ))}
+            {unmetNeeds.length > (hero ? 3 : 2) &&
+              ` +${unmetNeeds.length - (hero ? 3 : 2)}`}
+          </p>
+        )}
+
+        {tags.length > 0 && (
+          <div className="col-start-2 mt-2 flex flex-wrap gap-1">
+            {shownTags.map((label) => (
+              <TagPill key={label} label={label} size="xs" />
+            ))}
+            {tags.length > shownTags.length && (
+              <TagPill label={`+${tags.length - shownTags.length}`} size="xs" />
+            )}
+          </div>
         )}
       </div>
-
-      {hero && !cover && (
-        <div
-          aria-hidden="true"
-          className="hidden shrink-0 sm:block sm:w-2/5 lg:w-1/2"
-          style={heroPatternStyle(project.id)}
-        />
-      )}
-    </Card>
+    </article>
   );
 }

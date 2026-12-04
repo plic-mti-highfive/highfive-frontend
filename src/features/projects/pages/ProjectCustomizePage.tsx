@@ -293,9 +293,9 @@ function CustomizeEditor({
 
   return (
     <div className="min-h-screen bg-background">
-      {/* En-tete (et onglets sous `lg`) collants : toute la page defile, pas des panneaux coupes. */}
-      <div className="sticky top-0 z-sticky bg-background">
-        <header className="flex h-13 shrink-0 items-center gap-3 border-b border-border px-4">
+      {/* En-tete du site rendu par `WorkspaceShell` (routeur). Barre de travail (et onglets sous `lg`) collantes sous l'en-tete du site. */}
+      <div className="sticky top-18 z-sticky bg-background">
+        <header className="flex h-14 shrink-0 items-center gap-3 border-y border-border px-8">
           <Link
             to={ficheUrl}
             onClick={(event) => {
@@ -304,27 +304,30 @@ function CustomizeEditor({
                 setConfirmLeave(true);
               }
             }}
-            className="flex min-w-0 items-center gap-2 text-body-md font-semibold text-foreground transition-colors hover:text-muted-foreground"
+            className="flex min-w-0 items-center gap-2 text-body-md text-muted-foreground transition-colors hover:text-foreground"
           >
-            <ArrowLeft size={18} className="shrink-0 text-muted-foreground" />
-            <span className="truncate">{project.title}</span>
+            <ArrowLeft size={18} className="shrink-0" />
+            <span className="truncate">
+              <span className="font-semibold text-foreground">
+                {project.title}
+              </span>{" "}
+              · Modifier la fiche
+            </span>
           </Link>
-          <span className="hidden text-body-md text-muted-foreground sm:inline">
-            Modifier la fiche
-          </span>
           <div className="ml-auto flex shrink-0 items-center gap-2">
             {dirty && (
               <span
                 role="status"
-                className="hidden text-body-sm text-muted-foreground md:inline"
+                className="hidden items-center gap-1.5 text-body-sm text-muted-foreground md:inline-flex"
               >
+                <span aria-hidden className="size-2 rounded-full bg-brand" />
                 Modifications non enregistrées
               </span>
             )}
-            <Button variant="outline" size="sm" onClick={requestLeave}>
+            <Button variant="ghost" onClick={requestLeave}>
               Annuler
             </Button>
-            <Button size="sm" disabled={isSaving} onClick={handleSave}>
+            <Button variant="brand" disabled={isSaving} onClick={handleSave}>
               {isSaving ? "Enregistrement…" : "Enregistrer"}
             </Button>
           </div>
@@ -345,7 +348,7 @@ function CustomizeEditor({
       <main className="grid grid-cols-1 lg:grid-cols-3">
         <div
           className={cn(
-            "flex-col gap-8 p-4 pb-12 sm:p-6 sm:pb-12 lg:col-span-1 lg:flex lg:border-r lg:border-border",
+            "flex-col gap-8 p-4 pb-12 sm:px-8 sm:pt-8 sm:pb-12 lg:col-span-1 lg:flex lg:border-r lg:border-border",
             view === "edit" ? "flex" : "hidden",
           )}
         >
@@ -476,14 +479,14 @@ function CustomizeEditor({
 
         <div
           className={cn(
-            "p-4 sm:p-6 lg:col-span-2 lg:block",
+            "p-4 sm:px-8 sm:pt-8 lg:col-span-2 lg:block",
             view === "preview" ? "block" : "hidden",
           )}
         >
           {/* Colle sous l'en-tete et defile a l'interieur sans etre coupe par le
               bas de la fenetre ; aucun cadre : les sections de l'apercu se
               suffisent. */}
-          <div className="lg:sticky lg:top-16 lg:max-h-[calc(100dvh-5rem)] lg:overflow-y-auto">
+          <div className="lg:sticky lg:top-36 lg:max-h-[calc(100dvh-10rem)] lg:overflow-y-auto">
             <CustomizePreview
               project={previewProject}
               members={members}

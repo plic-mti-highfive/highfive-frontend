@@ -64,14 +64,15 @@ export function CustomizePreview({
             isMember
             canEdit={false}
             highfiveGiven={false}
-          />
-          <ProjectOverview
-            project={previewProject}
-            members={members}
-            canComment={false}
-            canModerateComments={false}
-            preview
-          />
+          >
+            <ProjectOverview
+              project={previewProject}
+              members={members}
+              canComment={false}
+              canModerateComments={false}
+              preview
+            />
+          </ProjectFicheHeader>
         </div>
       </Section>
     </div>

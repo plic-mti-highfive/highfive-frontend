@@ -5,8 +5,8 @@ import { ImageViewer } from "@shared/components/ImageViewer";
 
 /**
  * Banniere de la fiche, au-dessus du header : le titre n'est jamais
- * superpose a l'image (contraste garanti). Le point focal reste visible
- * quand le ratio change (16:9 sur mobile, 3:1 des `md`). Un clic (ou Entree) l'ouvre en grand
+ * superpose a l'image (contraste garanti). Ratio 16:9 dans la colonne de
+ * contenu, point focal conserve. Un clic (ou Entree) l'ouvre en grand
  * dans la visionneuse, avec zoom : utile pour un schema ou une capture dense.
  *
  * Aucun rendu sans banniere (pas de bloc vide, pas de placeholder).
@@ -28,14 +28,14 @@ export function ProjectBanner({
   const label = `Agrandir la bannière : ${banner.alt}`;
 
   return (
-    <figure className="overflow-hidden rounded-xl border border-border bg-muted">
+    <figure className="overflow-hidden rounded-xl bg-muted">
       <button
         type="button"
         aria-label={label}
         onClick={() => setOpen(true)}
         className="block w-full cursor-zoom-in outline-none focus-visible:ring-3 focus-visible:ring-inset focus-visible:ring-[color:var(--accent-base,var(--ring))]"
       >
-        <div className="aspect-video md:aspect-[3/1]">
+        <div className="aspect-video">
           <img
             src={banner.url}
             alt={banner.alt}
