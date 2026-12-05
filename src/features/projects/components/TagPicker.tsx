@@ -1,7 +1,8 @@
-import { useState } from "react";
-import { Search } from "lucide-react";
-import { EmptyState, Input, Spinner, TagPill } from "@shared/ui";
+import { useId, useState } from "react";
+import { EmptyState, Spinner, TagPill } from "@shared/ui";
+import { TagSearchField } from "@shared/components/TagSearchField";
 import { cn } from "@shared/lib/cn";
+import { filterByLabel, NO_TAG_MATCH } from "@shared/lib/searchText";
 import { useTags } from "@/api/queries/tags";
 
 /**
@@ -14,7 +15,7 @@ export function TagPicker({
   selected,
   onChange,
   max = 5,
-  searchable = false,
+  searchable = true,
   variant = "pills",
 }: {
   selected: string[];
@@ -24,6 +25,7 @@ export function TagPicker({
   variant?: "pills" | "chips";
 }) {
   const [query, setQuery] = useState("");
+  const listId = useId();
   const { data: tags, isLoading } = useTags();
 
   if (isLoading) {
@@ -33,12 +35,9 @@ export function TagPicker({
     return <EmptyState title="Aucun thème disponible pour l'instant." />;
   }
 
-  const visible =
-    searchable && query.trim()
-      ? tags.filter((t) =>
-          t.label.toLowerCase().includes(query.trim().toLowerCase()),
-        )
-      : tags;
+  const visible = searchable
+    ? filterByLabel(tags, query, (t) => t.label)
+    : tags;
 
   function toggle(tagId: string) {
     if (selected.includes(tagId)) {
@@ -48,33 +47,30 @@ export function TagPicker({
     }
   }
 
+  function selectFirst() {
+    const first = visible.find((t) => !selected.includes(t.id));
+    if (!first || selected.length >= max) return;
+    onChange([...selected, first.id]);
+    setQuery("");
+  }
+
   return (
     <div
       className={cn("flex flex-col", variant === "chips" ? "gap-4" : "gap-2")}
     >
       {searchable && (
-        <div className="relative">
-          <Search
-            size={16}
-            aria-hidden
-            className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted-foreground"
-          />
-          <Input
-            type="search"
-            aria-label="Rechercher un thème"
-            placeholder="Rechercher un thème"
-            value={query}
-            className="pl-9"
-            onChange={(e) => setQuery(e.target.value)}
-          />
-        </div>
+        <TagSearchField
+          value={query}
+          onValueChange={setQuery}
+          controls={listId}
+          resultCount={visible.length}
+          onSubmitFirst={selectFirst}
+        />
       )}
       {visible.length === 0 && (
-        <p className="text-body-md text-muted-foreground">
-          Aucun thème pour « {query.trim()} ».
-        </p>
+        <p className="text-body-md text-muted-foreground">{NO_TAG_MATCH}</p>
       )}
-      <div className="flex flex-wrap gap-2">
+      <div id={listId} className="flex flex-wrap gap-2">
         {visible.map((tag) => {
           const active = selected.includes(tag.id);
           if (variant === "chips") {

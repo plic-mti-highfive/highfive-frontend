@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   ChevronDown,
@@ -11,7 +11,9 @@ import {
 
 import { Avatar, Button, EmptyState, Section, TagPill } from "@shared/ui";
 import { ProjectCard } from "@shared/components/projects";
+import { TagSearchField } from "@shared/components/TagSearchField";
 import { cn } from "@shared/lib/cn";
+import { filterByLabel, NO_TAG_MATCH } from "@shared/lib/searchText";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { useSearch, useTrendingTags } from "@/api/queries/search";
 import {
@@ -80,6 +82,8 @@ export function SearchPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const [tagPickerOpen, setTagPickerOpen] = useState(false);
+  const [tagQuery, setTagQuery] = useState("");
+  const tagListId = useId();
 
   const q = searchParams.get("q") ?? "";
   const typeParam = searchParams.get("type");
@@ -150,6 +154,14 @@ export function SearchPage() {
   }
 
   const availableTags = TAGS.filter((tag) => !activeTags.includes(tag.id));
+  const visibleTags = filterByLabel(availableTags, tagQuery, (t) => t.label);
+
+  function addFirstVisibleTag() {
+    const first = visibleTags[0];
+    if (!first) return;
+    addTag(first.id);
+    setTagQuery("");
+  }
 
   const projectItems = results.data?.projects?.items ?? [];
   const userItems = results.data?.users?.items ?? [];
@@ -261,9 +273,22 @@ export function SearchPage() {
         </div>
 
         {tagPickerOpen && availableTags.length > 0 && (
-          <div className="rounded-xl border border-border bg-card p-3">
-            <div className="flex flex-wrap gap-1.5">
-              {availableTags.map((tag) => (
+          <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-3">
+            <TagSearchField
+              value={tagQuery}
+              onValueChange={setTagQuery}
+              controls={tagListId}
+              resultCount={visibleTags.length}
+              onSubmitFirst={addFirstVisibleTag}
+              className="max-w-sm"
+            />
+            {visibleTags.length === 0 && (
+              <p className="text-body-md text-muted-foreground">
+                {NO_TAG_MATCH}
+              </p>
+            )}
+            <div id={tagListId} className="flex flex-wrap gap-1.5">
+              {visibleTags.map((tag) => (
                 <button
                   key={tag.id}
                   type="button"

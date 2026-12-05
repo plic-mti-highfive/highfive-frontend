@@ -1,6 +1,9 @@
+import { useId, useState } from "react";
 import { useTags } from "@/api/queries/tags";
 import { Skeleton, TagPill } from "@shared/ui";
+import { TagSearchField } from "@shared/components/TagSearchField";
 import { cn } from "@shared/lib/cn";
+import { filterByLabel, NO_TAG_MATCH } from "@shared/lib/searchText";
 
 const MAX_INTERESTS = 10;
 
@@ -15,6 +18,9 @@ export interface InterestsPickerProps {
  */
 export function InterestsPicker({ value, onChange }: InterestsPickerProps) {
   const tags = useTags();
+  const [query, setQuery] = useState("");
+  const listId = useId();
+  const visible = filterByLabel(tags.data ?? [], query, (t) => t.label);
 
   function toggle(tagId: string) {
     if (value.includes(tagId)) {
@@ -23,6 +29,13 @@ export function InterestsPicker({ value, onChange }: InterestsPickerProps) {
     }
     if (value.length >= MAX_INTERESTS) return;
     onChange([...value, tagId]);
+  }
+
+  function selectFirst() {
+    const first = visible.find((t) => !value.includes(t.id));
+    if (!first || value.length >= MAX_INTERESTS) return;
+    onChange([...value, first.id]);
+    setQuery("");
   }
 
   if (tags.isLoading) {
@@ -37,8 +50,18 @@ export function InterestsPicker({ value, onChange }: InterestsPickerProps) {
 
   return (
     <div className="flex flex-col gap-2">
-      <div className="flex flex-wrap gap-1.5">
-        {(tags.data ?? []).map((tag) => {
+      <TagSearchField
+        value={query}
+        onValueChange={setQuery}
+        controls={listId}
+        resultCount={visible.length}
+        onSubmitFirst={selectFirst}
+      />
+      {visible.length === 0 && (
+        <p className="text-body-md text-muted-foreground">{NO_TAG_MATCH}</p>
+      )}
+      <div id={listId} className="flex flex-wrap gap-1.5">
+        {visible.map((tag) => {
           const selected = value.includes(tag.id);
           const disabled = !selected && value.length >= MAX_INTERESTS;
           return (
