@@ -82,8 +82,8 @@ export function GalleryEditor({
   return (
     <div className="flex flex-col gap-4">
       <p className="text-body-sm text-muted-foreground">
-        {gallery.length} / {MAX_GALLERY_IMAGES} images. JPEG, PNG, WebP ou AVIF,
-        10 Mo maximum : elles sont redimensionnées automatiquement.
+        {MAX_GALLERY_IMAGES} images au plus. JPEG, PNG, WebP ou AVIF, 10 Mo
+        maximum : elles sont redimensionnées automatiquement.
       </p>
 
       {gallery.length > 0 && (
@@ -94,8 +94,8 @@ export function GalleryEditor({
             onChange(next);
             setAnnouncement("Ordre de la galerie modifié.");
           }}
-          className="flex flex-col gap-4"
-          itemClassName="rounded-lg border border-border bg-card p-3"
+          className="flex flex-col divide-y divide-border"
+          itemClassName="bg-background py-5 first:pt-1"
           renderItem={(item, index, handle) => (
             <GalleryItemEditor
               item={item}
@@ -119,6 +119,7 @@ export function GalleryEditor({
       <div>
         <ImageUploadButton
           label="Ajouter des images"
+          appearance={gallery.length === 0 ? "tile" : "button"}
           multiple
           pending={pending}
           disabled={remaining <= 0}
@@ -181,20 +182,20 @@ function GalleryItemEditor({
 
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex items-start gap-3">
+      <div className="flex flex-col items-start gap-4 sm:flex-row">
         <button
           type="button"
           aria-label={`Agrandir l'${label}`}
           onClick={onZoom}
-          className="shrink-0 cursor-zoom-in overflow-hidden rounded-md border border-border outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          className="shrink-0 cursor-zoom-in overflow-hidden rounded-md shadow-media outline-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <img
             src={item.url}
             alt=""
-            className="aspect-[3/2] w-28 object-cover"
+            className="aspect-[3/2] w-40 object-cover"
           />
         </button>
-        <div className="flex min-w-0 flex-1 flex-col gap-3">
+        <div className="flex w-full min-w-0 flex-1 flex-col gap-3">
           <Field
             label="Texte alternatif"
             htmlFor={altInputId(item.id)}
@@ -223,11 +224,11 @@ function GalleryItemEditor({
           </Field>
         </div>
       </div>
-      <div className="flex items-center justify-end gap-2">
+      <div className="flex items-center justify-end gap-1">
         <span className="mr-auto">{handle}</span>
         <IconButton
           aria-label={`Monter l'${label}`}
-          variant="outline"
+          size="sm"
           focusableWhenDisabled
           disabled={position === 1}
           onClick={() => onMove(-1)}
@@ -236,7 +237,7 @@ function GalleryItemEditor({
         </IconButton>
         <IconButton
           aria-label={`Descendre l'${label}`}
-          variant="outline"
+          size="sm"
           focusableWhenDisabled
           disabled={position === total}
           onClick={() => onMove(1)}
@@ -245,7 +246,7 @@ function GalleryItemEditor({
         </IconButton>
         <IconButton
           aria-label={`Supprimer l'${label}`}
-          variant="outline"
+          size="sm"
           onClick={onRemove}
         >
           <Trash2 size={16} />

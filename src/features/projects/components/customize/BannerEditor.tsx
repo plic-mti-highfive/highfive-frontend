@@ -78,17 +78,16 @@ export function BannerEditor({
   if (!banner) {
     return (
       <div className="flex flex-col gap-3">
+        <ImageUploadButton
+          label="Ajouter une bannière"
+          appearance="tile"
+          pending={pending}
+          onFiles={handleFiles}
+        />
         <p className="text-body-sm text-muted-foreground">
           Une image en haut de la fiche, facultative. JPEG, PNG, WebP ou AVIF,
           10 Mo maximum : elle est redimensionnée automatiquement.
         </p>
-        <div>
-          <ImageUploadButton
-            label="Ajouter une bannière"
-            pending={pending}
-            onFiles={handleFiles}
-          />
-        </div>
         {uploadError && (
           <p role="alert" className="text-body-sm text-danger-fg">
             {uploadError}
@@ -104,16 +103,11 @@ export function BannerEditor({
   } as CSSProperties;
 
   return (
-    <div className="flex flex-col gap-4">
-      <div className="flex flex-col gap-1.5">
-        <p className="text-body-sm text-muted-foreground">
-          Clique sur la partie importante de l'image : elle restera visible
-          quand la bannière est recadrée, sur la fiche comme sur la carte du
-          projet.
-        </p>
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-2">
         <div
           onClick={handleImageClick}
-          className="relative cursor-crosshair overflow-hidden rounded-lg border border-border bg-muted"
+          className="relative cursor-crosshair overflow-hidden rounded-lg bg-muted shadow-media"
         >
           <img
             src={banner.url}
@@ -140,6 +134,11 @@ export function BannerEditor({
             className="pointer-events-none absolute top-[var(--y)] left-[var(--x)] size-5 -translate-x-1/2 -translate-y-1/2 rounded-pill border-2 border-background bg-foreground shadow-overlay"
           />
         </div>
+        <p className="text-body-sm text-muted-foreground">
+          Clique sur la partie importante de l'image : elle restera visible
+          quand la bannière est recadrée, sur la fiche comme sur la carte du
+          projet.
+        </p>
       </div>
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -206,7 +205,7 @@ export function BannerEditor({
         />
         <Button
           type="button"
-          variant="outline"
+          variant="ghost"
           onClick={() => {
             onDiscardImage(banner.id);
             onChange(undefined);
