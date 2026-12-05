@@ -154,8 +154,8 @@ function SortableRow({
       {...listeners}
       aria-label={`Réordonner « ${label} » (glisser)`}
       className={cn(
-        buttonVariants({ variant: "outline", size: "icon" }),
-        "cursor-grab touch-none transition-none",
+        buttonVariants({ variant: "ghost", size: "icon-sm" }),
+        "cursor-grab text-muted-foreground touch-none transition-none",
         isDragging && "cursor-grabbing",
       )}
     >

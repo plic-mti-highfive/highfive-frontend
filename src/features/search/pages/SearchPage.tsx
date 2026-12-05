@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   ChevronDown,
@@ -11,7 +11,9 @@ import {
 
 import { Avatar, Button, EmptyState, Section, TagPill } from "@shared/ui";
 import { ProjectCard } from "@shared/components/projects";
+import { TagSearchField } from "@shared/components/TagSearchField";
 import { cn } from "@shared/lib/cn";
+import { filterByLabel, NO_TAG_MATCH } from "@shared/lib/searchText";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { useSearch, useTrendingTags } from "@/api/queries/search";
 import {
@@ -80,6 +82,8 @@ export function SearchPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const [tagPickerOpen, setTagPickerOpen] = useState(false);
+  const [tagQuery, setTagQuery] = useState("");
+  const tagListId = useId();
 
   const q = searchParams.get("q") ?? "";
   const typeParam = searchParams.get("type");
@@ -107,7 +111,8 @@ export function SearchPage() {
       limit: extraPages > 0 ? limit : undefined,
       q: q || undefined,
       types: [TYPE_TO_DOMAIN[activeType]],
-      tags: activeTags.length ? activeTags : undefined,
+      tags:
+        activeType === "projets" && activeTags.length ? activeTags : undefined,
       sort: SORT_TO_DOMAIN[activeSort],
     },
     { enabled: hasQuery },
@@ -150,6 +155,14 @@ export function SearchPage() {
   }
 
   const availableTags = TAGS.filter((tag) => !activeTags.includes(tag.id));
+  const visibleTags = filterByLabel(availableTags, tagQuery, (t) => t.label);
+
+  function addFirstVisibleTag() {
+    const first = visibleTags[0];
+    if (!first) return;
+    addTag(first.id);
+    setTagQuery("");
+  }
 
   const projectItems = results.data?.projects?.items ?? [];
   const userItems = results.data?.users?.items ?? [];
@@ -215,67 +228,84 @@ export function SearchPage() {
           )}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="mr-1 text-body-md text-muted-foreground">
-            Thèmes
-          </span>
-          {activeTags.map((tagId) => {
-            const tag = getTagById(tagId);
-            const label = tag?.label ?? tagId;
-            return (
-              <button
-                key={tagId}
-                type="button"
-                aria-label={`Retirer le thème ${label}`}
-                onClick={() => removeTag(tagId)}
-                className="inline-flex h-8 items-center gap-1.5 rounded-pill bg-foreground pl-3.5 pr-2.5 text-body-md text-background transition-opacity duration-fast hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
-              >
-                {label}
-                <X aria-hidden size={14} />
-              </button>
-            );
-          })}
-          {availableTags.length > 0 && (
-            <button
-              type="button"
-              aria-expanded={tagPickerOpen}
-              onClick={() => setTagPickerOpen((v) => !v)}
-              className="inline-flex h-8 items-center gap-1.5 rounded-pill border border-dashed border-input px-3.5 text-body-md text-muted-foreground transition-colors duration-fast hover:border-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
-            >
-              <Plus size={14} />
-              Ajouter un thème
-              <ChevronDown
-                size={12}
-                className={cn(
-                  "transition-transform duration-fast",
-                  tagPickerOpen && "rotate-180",
-                )}
-              />
-            </button>
-          )}
-          {activeTags.length > 0 && (
-            <Button variant="ghost" size="sm" onClick={clearFilters}>
-              Effacer
-            </Button>
-          )}
-        </div>
-
-        {tagPickerOpen && availableTags.length > 0 && (
-          <div className="rounded-xl border border-border bg-card p-3">
-            <div className="flex flex-wrap gap-1.5">
-              {availableTags.map((tag) => (
+        {activeType === "projets" && (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="mr-1 text-body-md text-muted-foreground">
+              Thèmes
+            </span>
+            {activeTags.map((tagId) => {
+              const tag = getTagById(tagId);
+              const label = tag?.label ?? tagId;
+              return (
                 <button
-                  key={tag.id}
+                  key={tagId}
                   type="button"
-                  onClick={() => addTag(tag.id)}
-                  className="transition-transform duration-fast hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 rounded-pill"
+                  aria-label={`Retirer le thème ${label}`}
+                  onClick={() => removeTag(tagId)}
+                  className="inline-flex h-8 items-center gap-1.5 rounded-pill bg-foreground pl-3.5 pr-2.5 text-body-md text-background transition-opacity duration-fast hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
                 >
-                  <TagPill label={tag.label} size="sm" />
+                  {label}
+                  <X aria-hidden size={14} />
                 </button>
-              ))}
-            </div>
+              );
+            })}
+            {availableTags.length > 0 && (
+              <button
+                type="button"
+                aria-expanded={tagPickerOpen}
+                onClick={() => setTagPickerOpen((v) => !v)}
+                className="inline-flex h-8 items-center gap-1.5 rounded-pill border border-dashed border-input px-3.5 text-body-md text-muted-foreground transition-colors duration-fast hover:border-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+              >
+                <Plus size={14} />
+                Ajouter un thème
+                <ChevronDown
+                  size={12}
+                  className={cn(
+                    "transition-transform duration-fast",
+                    tagPickerOpen && "rotate-180",
+                  )}
+                />
+              </button>
+            )}
+            {activeTags.length > 0 && (
+              <Button variant="ghost" size="sm" onClick={clearFilters}>
+                Effacer
+              </Button>
+            )}
           </div>
         )}
+
+        {activeType === "projets" &&
+          tagPickerOpen &&
+          availableTags.length > 0 && (
+            <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-3">
+              <TagSearchField
+                value={tagQuery}
+                onValueChange={setTagQuery}
+                controls={tagListId}
+                resultCount={visibleTags.length}
+                onSubmitFirst={addFirstVisibleTag}
+                className="max-w-sm"
+              />
+              {visibleTags.length === 0 && (
+                <p className="text-body-md text-muted-foreground">
+                  {NO_TAG_MATCH}
+                </p>
+              )}
+              <div id={tagListId} className="flex flex-wrap gap-1.5">
+                {visibleTags.map((tag) => (
+                  <button
+                    key={tag.id}
+                    type="button"
+                    onClick={() => addTag(tag.id)}
+                    className="transition-transform duration-fast hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50 rounded-pill"
+                  >
+                    <TagPill label={tag.label} size="sm" />
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
       </div>
 
       {!hasQuery ? (

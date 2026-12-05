@@ -2,30 +2,22 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState } from "react";
-import { afterEach, describe, expect, it, vi } from "vitest";
-import type { ProjectInfoDraft } from "../../lib/projectInfo";
-import { InfoEditor } from "./InfoEditor";
-
-vi.mock("../TagPicker", () => ({ TagPicker: () => null }));
+import { afterEach, describe, expect, it } from "vitest";
+import type { Need } from "@/domain";
+import { NeedsEditor } from "./NeedsEditor";
 
 afterEach(cleanup);
 
 const NEED_ID = "00000000-0000-4000-8000-000000000301";
 
 function Harness() {
-  const [value, setValue] = useState<ProjectInfoDraft>({
-    title: "Projet",
-    tagline: "Accroche",
-    description: "",
-    tags: ["dessin"],
-    needs: [
-      { id: NEED_ID, label: "quelqu'un pour la photo", fulfilled: false },
-    ],
-  });
+  const [value, setValue] = useState<Need[]>([
+    { id: NEED_ID, label: "quelqu'un pour la photo", fulfilled: false },
+  ]);
   return (
     <>
-      <InfoEditor value={value} onChange={setValue} showIssues={false} />
-      <pre data-testid="needs">{JSON.stringify(value.needs)}</pre>
+      <NeedsEditor needs={value} onChange={setValue} />
+      <pre data-testid="needs">{JSON.stringify(value)}</pre>
     </>
   );
 }
@@ -36,11 +28,10 @@ const needs = () =>
     fulfilled: boolean;
   }[];
 
-describe("InfoEditor — profils recherches", () => {
+describe("NeedsEditor", () => {
   it("retire un profil", async () => {
     const user = userEvent.setup();
     render(<Harness />);
-    expect(screen.queryByRole("checkbox")).toBeNull();
     await user.click(
       screen.getByRole("button", {
         name: "Retirer « quelqu'un pour la photo »",

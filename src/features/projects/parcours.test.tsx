@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { screen, waitFor, within } from "@testing-library/react";
+import { screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { Route, Routes } from "react-router-dom";
 import { describe, expect, it } from "vitest";
@@ -188,16 +188,15 @@ describe("Etapes du Lab : creer / editer une tache", () => {
       route: `/projets/${FRESQUE}/lab/etapes`,
     });
 
-    const columns = await screen.findAllByRole("region");
-    const column = columns[0];
-    await user.click(
-      within(column).getByRole("button", { name: "Ajouter une étape" }),
-    );
+    const [openAdd] = await screen.findAllByRole("button", {
+      name: /^Ajouter une étape dans /,
+    });
+    await user.click(openAdd);
     await user.type(
-      within(column).getByPlaceholderText("Titre de l'étape…"),
+      screen.getByPlaceholderText("Titre de l'étape…"),
       "Nettoyer le mur",
     );
-    await user.click(within(column).getByRole("button", { name: "Ajouter" }));
+    await user.click(screen.getByRole("button", { name: "Ajouter" }));
 
     expect(await screen.findByText("Nettoyer le mur")).toBeTruthy();
     expect(
@@ -211,11 +210,11 @@ describe("Etapes du Lab : creer / editer une tache", () => {
     renderWithProviders(labRoutes(), {
       route: `/projets/${FRESQUE}/lab/etapes`,
     });
-    const column = (await screen.findAllByRole("region"))[0];
-    await user.click(
-      within(column).getByRole("button", { name: "Ajouter une étape" }),
-    );
-    const add = within(column).getByRole("button", { name: "Ajouter" });
+    const [openAdd] = await screen.findAllByRole("button", {
+      name: /^Ajouter une étape dans /,
+    });
+    await user.click(openAdd);
+    const add = screen.getByRole("button", { name: "Ajouter" });
     expect((add as HTMLButtonElement).disabled).toBe(true);
   });
 
@@ -226,7 +225,7 @@ describe("Etapes du Lab : creer / editer une tache", () => {
     });
     await waitFor(() =>
       expect(
-        screen.queryByRole("button", { name: "Ajouter une étape" }),
+        screen.queryByRole("button", { name: /^Ajouter une étape/ }),
       ).toBeNull(),
     );
     expect(screen.queryByRole("navigation", { name: "Le Lab" })).toBeNull();

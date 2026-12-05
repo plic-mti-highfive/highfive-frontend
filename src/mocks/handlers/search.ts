@@ -1,4 +1,5 @@
 import { http, HttpResponse } from "msw";
+import { normalizeSearchText } from "@shared/lib/searchText";
 import type { DiscoverSection, Project, Tag } from "@/domain";
 import { getDb, type DbUser } from "../db";
 import { PROJECT_OF_THE_MOMENT } from "../data";
@@ -190,7 +191,12 @@ export const searchHandlers = [
     }
     if (types.includes("tags")) {
       let tagRows = db.tags.all();
-      if (q) tagRows = tagRows.filter((t) => t.label.toLowerCase().includes(q));
+      if (q) {
+        const needle = normalizeSearchText(q);
+        tagRows = tagRows.filter((t) =>
+          normalizeSearchText(t.label).includes(needle),
+        );
+      }
       const page = paginate(tagRows, cursor, limit);
       result.tags = page;
     }

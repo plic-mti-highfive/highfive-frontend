@@ -66,7 +66,7 @@ const png = (name: string) =>
 describe("GalleryEditor", () => {
   it("affiche le compteur et les champs de chaque image", () => {
     setup();
-    expect(screen.getByText(/3 \/ 8 images/)).toBeTruthy();
+    expect(screen.getByText(/8 images au plus/)).toBeTruthy();
     expect(screen.getAllByLabelText(/Texte alternatif/)).toHaveLength(3);
     expect(screen.getAllByLabelText(/Légende/)).toHaveLength(3);
   });
