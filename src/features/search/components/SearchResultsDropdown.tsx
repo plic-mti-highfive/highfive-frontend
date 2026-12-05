@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import { Avatar, Spinner } from "@shared/ui";
+import { Avatar, Spinner, TagPill } from "@shared/ui";
 import { useSearch } from "@/api/queries/search";
 
 const sectionTitleCls =
@@ -13,7 +13,7 @@ interface SearchResultsDropdownProps {
   navigate: (to: string) => void;
 }
 
-/** Apercu rapide (en-tete, doc 06 §3.1) : quelques projets et personnes, "Voir tout" renvoie vers `/recherche`. */
+/** Apercu rapide (en-tete, doc 06 §3.1) : quelques projets, personnes et themes (un theme ouvre les projets qui le portent), "Voir tout" renvoie vers `/recherche`. */
 export function SearchResultsDropdown({
   query,
   navigate,
@@ -27,13 +27,15 @@ export function SearchResultsDropdown({
 
   const { data, isLoading } = useSearch({
     q: debounced,
-    types: ["projects", "users"],
+    types: ["projects", "users", "tags"],
     limit: 4,
   });
 
   const projects = data?.projects?.items ?? [];
   const users = data?.users?.items ?? [];
-  const isEmpty = !isLoading && projects.length === 0 && users.length === 0;
+  const tags = data?.tags?.items ?? [];
+  const hasResults = projects.length + users.length + tags.length > 0;
+  const isEmpty = !isLoading && !hasResults;
 
   return (
     <div className="py-1.5">
@@ -94,7 +96,28 @@ export function SearchResultsDropdown({
         </>
       )}
 
-      {!isLoading && (projects.length > 0 || users.length > 0) && (
+      {!isLoading && tags.length > 0 && (
+        <>
+          <p className={sectionTitleCls}>Thèmes</p>
+          <div className="flex flex-wrap gap-1.5 px-3 py-2">
+            {tags.map((tag) => (
+              <button
+                key={tag.id}
+                type="button"
+                aria-label={`Projets du thème ${tag.label}`}
+                className="rounded-pill outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+                onClick={() =>
+                  navigate(`/recherche?tags=${encodeURIComponent(tag.id)}`)
+                }
+              >
+                <TagPill label={tag.label} size="sm" />
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+
+      {!isLoading && hasResults && (
         <button
           type="button"
           className={`${resultItemCls} justify-center text-body-sm font-semibold text-foreground`}

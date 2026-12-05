@@ -31,4 +31,11 @@ describe("SearchPage — recherche de thèmes", () => {
       `/recherche?tags=${id}`,
     );
   });
+
+  it("ne propose le filtre par thème que pour les projets", () => {
+    renderRoutes({ "/recherche": <SearchPage /> }, "/recherche?type=personnes");
+    expect(
+      screen.queryByRole("button", { name: /Ajouter un thème/ }),
+    ).toBeNull();
+  });
 });
