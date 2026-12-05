@@ -14,24 +14,20 @@ import {
 } from "@/api/queries/tasks";
 import { useLabContext } from "../lib/context";
 import { hasAtLeastRole } from "../lib/roles";
-import { TaskColumn } from "../components/TaskColumn";
-import { TaskDetailDialog } from "../components/TaskDetailDialog";
+import { TaskMatrix } from "../components/TaskMatrix";
+import { TaskPanel } from "../components/TaskPanel";
 import { DeleteColumnDialog } from "../components/DeleteColumnDialog";
 
 const MAX_COLUMNS = 6;
 
 /**
- * Étapes (`/projets/:slug/lab/etapes`, doc 04 §11) : colonnes de 1 à 6
- * (R-K2), suppression avec choix de destination (R-K3), glisser-déposer
- * entre colonnes + alternative clavier "Déplacer vers…" (voir TaskCard).
+ * Étapes (`/projets/:slug/lab/etapes`, doc 04 §11) : répartition « qui fait
+ * quoi » (une ligne par membre, colonnes de 1 à 6 : R-K2), suppression de
+ * colonne avec choix de destination (R-K3). Glisser une étape change sa
+ * colonne et sa personne ; le panneau latéral en est l'alternative clavier.
  * Vocabulaire du doc 03 uniquement (étape, colonne, Fait) — pas de
  * vocabulaire emprunté aux outils de support/suivi logiciel, ni de niveau
  * d'urgence.
- *
- * Mise en page : la page défile (verticalement, dans la coquille du Lab) dans
- * un conteneur de largeur de site ; les colonnes se répartissent la largeur,
- * se déroulent en liste sur mobile et ne défilent à l'horizontale qu'au-delà
- * de ce que l'écran peut contenir.
  */
 export default function TasksPage() {
   const { slug, project, myRole, readOnly, members } = useLabContext();
@@ -55,10 +51,9 @@ export default function TasksPage() {
 
   if (columnsQuery.isLoading || tasksQuery.isLoading) {
     return (
-      <div className="mx-auto flex max-w-content flex-col gap-6 px-6 py-8 md:flex-row">
-        {[0, 1, 2].map((i) => (
-          <Skeleton key={i} className="h-72 rounded-2xl md:flex-1" />
-        ))}
+      <div className="flex flex-col gap-6 px-8 pt-8">
+        <Skeleton className="h-10 w-40" />
+        <Skeleton className="h-96 rounded-xl" />
       </div>
     );
   }
@@ -80,9 +75,6 @@ export default function TasksPage() {
   const columns = [...columnsQuery.data].sort((a, b) => a.order - b.order);
   const tasks = tasksQuery.data ?? [];
   const openTask = tasks.find((t) => t.id === openTaskId) ?? null;
-  const openTaskColumn = openTask
-    ? (columns.find((c) => c.id === openTask.columnId) ?? null)
-    : null;
   const deletingColumn = columns.find((c) => c.id === deletingColumnId) ?? null;
   const deletionDestinations = columns.filter((c) => c.id !== deletingColumnId);
 
@@ -99,6 +91,31 @@ export default function TasksPage() {
     setAddingColumn(false);
   }
 
+  function moveTo(taskId: string, columnId: string) {
+    const order = tasksInColumn(columnId).filter((t) => t.id !== taskId).length;
+    moveTask.mutate({ taskId, input: { columnId, order } });
+  }
+
+  /** Glisser-deposer : colonne, puis personne (`""` = Personne). */
+  function dropTask(
+    taskId: string,
+    columnId: string,
+    from: string,
+    to: string,
+  ) {
+    const task = tasks.find((t) => t.id === taskId);
+    if (!task) return;
+    if (task.columnId !== columnId) moveTo(taskId, columnId);
+    if (from === to) return;
+    const others = task.assigneeIds.filter((id) => id !== from);
+    const assigneeIds = to
+      ? others.includes(to)
+        ? others
+        : [...others, to]
+      : [];
+    updateTask.mutate({ taskId, input: { assigneeIds } });
+  }
+
   const canAddColumn = canManageColumns && columns.length < MAX_COLUMNS;
 
   function cancelNewColumn() {
@@ -110,17 +127,9 @@ export default function TasksPage() {
     <div className="h-full overflow-y-auto">
       <div className="flex flex-col gap-6 px-8 pt-8 pb-6">
         <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
-          <div className="flex flex-col gap-1.5">
-            <h1 className="text-display-lg font-semibold tracking-tight text-foreground">
-              Étapes
-            </h1>
-            <p className="text-body-md text-muted-foreground">
-              {tasks.length === 0
-                ? "Pas encore d'étape."
-                : `${tasks.length} étape${tasks.length > 1 ? "s" : ""} sur ${columns.length} colonne${columns.length > 1 ? "s" : ""}`}
-            </p>
-          </div>
-
+          <h1 className="text-display-lg font-semibold tracking-tight text-foreground">
+            Étapes
+          </h1>
           {canAddColumn &&
             (addingColumn ? (
               <div className="flex items-center gap-2">
@@ -159,51 +168,63 @@ export default function TasksPage() {
             ))}
         </header>
 
-        <div className="flex flex-col gap-4 md:flex-row md:items-start md:overflow-x-auto md:pb-4">
-          {columns.map((column) => (
-            <TaskColumn
-              key={column.id}
-              column={column}
+        <div
+          className={
+            openTask
+              ? "grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_22.5rem]"
+              : "grid"
+          }
+        >
+          <div className="flex min-w-0 flex-col gap-3">
+            <TaskMatrix
               columns={columns}
-              tasks={tasksInColumn(column.id)}
+              tasks={tasks}
               members={members}
               readOnly={readOnly}
               canManageColumns={canManageColumns}
+              openTaskId={openTask?.id ?? null}
               onOpenTask={setOpenTaskId}
-              onAddTask={(title) =>
-                createTask.mutate({ columnId: column.id, title })
+              onAddTask={(columnId, title, assigneeId) =>
+                createTask.mutate({
+                  columnId,
+                  title,
+                  ...(assigneeId ? { assigneeIds: [assigneeId] } : {}),
+                })
               }
-              onMoveTask={(taskId, columnId) => {
-                const order = tasksInColumn(columnId).length;
-                moveTask.mutate({ taskId, input: { columnId, order } });
-              }}
-              onRequestDeleteColumn={() => setDeletingColumnId(column.id)}
+              onDropTask={dropTask}
+              onRequestDeleteColumn={setDeletingColumnId}
             />
-          ))}
+            {!readOnly && (
+              <div className="flex flex-col gap-1 text-body-sm text-muted-foreground">
+                <p>
+                  Bord en tirets : étape partagée, elle apparaît sur chaque
+                  ligne concernée.
+                </p>
+                <p>Glisse une étape vers « Personne » pour la libérer.</p>
+              </div>
+            )}
+          </div>
+
+          {openTask && (
+            <TaskPanel
+              slug={slug}
+              task={openTask}
+              columns={columns}
+              members={members}
+              readOnly={readOnly}
+              onClose={() => setOpenTaskId(null)}
+              onUpdate={(input) =>
+                updateTask.mutate({ taskId: openTask.id, input })
+              }
+              onMove={(columnId) => moveTo(openTask.id, columnId)}
+              onDelete={() => {
+                deleteTask.mutate(openTask.id);
+                setOpenTaskId(null);
+              }}
+            />
+          )}
         </div>
       </div>
-
-      <TaskDetailDialog
-        task={openTask}
-        column={openTaskColumn}
-        columns={columns}
-        members={members}
-        readOnly={readOnly}
-        onClose={() => setOpenTaskId(null)}
-        onUpdate={(input) => {
-          if (!openTask) return;
-          updateTask.mutate({ taskId: openTask.id, input });
-        }}
-        onMove={(columnId) => {
-          if (!openTask) return;
-          const order = tasksInColumn(columnId).length;
-          moveTask.mutate({ taskId: openTask.id, input: { columnId, order } });
-        }}
-        onDelete={() => {
-          if (!openTask) return;
-          deleteTask.mutate(openTask.id);
-        }}
-      />
 
       <DeleteColumnDialog
         column={deletingColumn}

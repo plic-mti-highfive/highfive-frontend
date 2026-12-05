@@ -67,10 +67,8 @@ vi.mock("../lib/imageCompression", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../lib/imageCompression")>()),
   compressImage: async (file: File) => file,
 }));
-vi.mock("../components/customize/CustomizePreview", () => ({
-  CustomizePreview: ({ draft }: { draft: ProjectCustomization }) => (
-    <div data-testid="preview">{draft.theme?.accent ?? "auto"}</div>
-  ),
+vi.mock("@/api/queries/announcements", () => ({
+  useAnnouncements: () => ({ data: [] }),
 }));
 
 const OWNER_ID = "00000000-0000-4000-8000-000000000200";
@@ -139,9 +137,17 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
-async function openTab(user: ReturnType<typeof userEvent.setup>, name: string) {
-  await user.click(screen.getByRole("tab", { name }));
+async function pickPalette(
+  user: ReturnType<typeof userEvent.setup>,
+  name: string,
+) {
+  if (!screen.queryByRole("complementary", { name: "Couleurs de la fiche" })) {
+    await user.click(screen.getByRole("button", { name: /^Couleurs/ }));
+  }
+  await user.click(screen.getByRole("button", { name }));
 }
+
+const fiche = () => screen.getByTestId("fiche");
 
 const png = new File([new Uint8Array(8)], "b.png", { type: "image/png" });
 
@@ -157,30 +163,35 @@ describe("ProjectCustomizePage", () => {
     expect(screen.queryByRole("button", { name: "Enregistrer" })).toBeNull();
   });
 
-  it("ne propose au co-porteur que l'onglet Infos", () => {
+  it("ne laisse au co-porteur que les infos, sans couleurs ni reglage des sections", () => {
     mocks.members = [member(OWNER_ID, "owner"), member(MEMBER_ID, "co_owner")];
     mocks.userId = MEMBER_ID;
     renderPage();
     expect(screen.getByLabelText(/Titre/)).toBeTruthy();
-    // Seuls les onglets d'affichage (Edition / Apercu) restent.
-    expect(screen.getAllByRole("tab")).toHaveLength(2);
-    expect(screen.queryByRole("tab", { name: "Couleurs" })).toBeNull();
+    expect(screen.getByLabelText("Description")).toBeTruthy();
+    expect(screen.queryByRole("button", { name: /^Couleurs/ })).toBeNull();
+    expect(screen.queryByRole("button", { name: /^Masquer/ })).toBeNull();
+    expect(document.querySelector("input[type=file]")).toBeNull();
   });
 
-  it("affiche l'editeur au porteur, avec l'apercu et aucune modification", () => {
+  it("affiche la fiche modifiable au porteur, sans palette ni modification", () => {
     renderPage();
     expect(
       screen.getByRole("link", { name: /Modifier la fiche/ }),
     ).toBeTruthy();
-    expect(screen.getAllByRole("tab").map((tab) => tab.textContent)).toEqual([
-      "Édition",
-      "Aperçu",
-      "Infos",
-      "Images",
-      "Sections",
-      "Couleurs",
+    expect(
+      screen
+        .getAllByRole("region")
+        .map((section) => section.getAttribute("aria-label")),
+    ).toEqual([
+      "Bannière",
+      "Annonce épinglée",
+      "On recherche",
+      "À propos",
+      "Galerie",
+      "Commentaires",
     ]);
-    expect(screen.getByTestId("preview").textContent).toBe("auto");
+    expect(fiche().hasAttribute("data-project-theme")).toBe(false);
     expect(screen.queryByText("Modifications non enregistrées")).toBeNull();
   });
 
@@ -192,22 +203,47 @@ describe("ProjectCustomizePage", () => {
     expect(screen.getByText("FICHE")).toBeTruthy();
   });
 
-  it("met a jour l'apercu et signale les modifications non enregistrees", async () => {
+  it("applique la palette choisie a la fiche et signale les modifications non enregistrees", async () => {
     const user = userEvent.setup();
     renderPage();
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Bonbon" }));
-    expect(screen.getByTestId("preview").textContent).toBe(
-      presetTheme("bonbon").accent,
-    );
+    await pickPalette(user, "Bonbon");
+    expect(fiche().hasAttribute("data-project-theme")).toBe(true);
+    expect(
+      screen.getByRole("button", { name: /^Couleurs/ }).textContent,
+    ).toContain("Bonbon");
     expect(screen.getByText("Modifications non enregistrées")).toBeTruthy();
+  });
+
+  it("masque une section, la garde modifiable, et l'enregistre masquee", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(
+      screen.getByRole("button", { name: "Masquer « Galerie »" }),
+    );
+    expect(screen.getByText("· masquée sur la fiche")).toBeTruthy();
+    expect(
+      screen.getByRole("button", { name: "Afficher « Galerie »" }),
+    ).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Enregistrer" }));
+    const draft = mocks.update.mock.calls[0][0] as ProjectCustomization;
+    expect(draft.sections.find((s) => s.id === "gallery")?.visible).toBe(false);
+  });
+
+  it("essaie une palette au survol sans la choisir", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(screen.getByRole("button", { name: /^Couleurs/ }));
+    await user.hover(screen.getByRole("button", { name: "Nuit" }));
+    expect(fiche().getAttribute("data-project-scheme")).toBe("dark");
+    await user.unhover(screen.getByRole("group", { name: "Palettes" }));
+    expect(fiche().hasAttribute("data-project-theme")).toBe(false);
+    expect(screen.queryByText("Modifications non enregistrées")).toBeNull();
   });
 
   it("demande confirmation avant de quitter avec des modifications", async () => {
     const user = userEvent.setup();
     renderPage();
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Bonbon" }));
+    await pickPalette(user, "Bonbon");
 
     await user.click(screen.getByRole("button", { name: "Annuler" }));
     expect(screen.getByRole("dialog")).toBeTruthy();
@@ -230,8 +266,7 @@ describe("ProjectCustomizePage", () => {
   it("garde aussi le lien de retour quand il y a des modifications", async () => {
     const user = userEvent.setup();
     renderPage();
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Bonbon" }));
+    await pickPalette(user, "Bonbon");
     await user.click(screen.getByRole("link", { name: /Projet test/ }));
     expect(screen.getByRole("dialog")).toBeTruthy();
     expect(screen.queryByText("FICHE")).toBeNull();
@@ -240,7 +275,6 @@ describe("ProjectCustomizePage", () => {
   it("refuse d'enregistrer une image sans texte alternatif, nomme l'image et y emmene, puis enregistre une fois complete", async () => {
     const user = userEvent.setup();
     const { container } = renderPage();
-    await openTab(user, "Images");
     await user.upload(
       container.querySelector("input[type=file]") as HTMLInputElement,
       png,
@@ -277,7 +311,6 @@ describe("ProjectCustomizePage", () => {
   it("amene au champ de l'image choisie dans le resume, galerie comprise", async () => {
     const user = userEvent.setup();
     const { container } = renderPage();
-    await openTab(user, "Images");
     const inputs = container.querySelectorAll("input[type=file]");
     // 1er : banniere, 2e : galerie.
     await user.upload(inputs[0] as HTMLInputElement, png);
@@ -294,9 +327,7 @@ describe("ProjectCustomizePage", () => {
   it("envoie le brouillon complet puis retourne a la fiche apres l'enregistrement", async () => {
     const user = userEvent.setup();
     renderPage();
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Océan" }));
-    await openTab(user, "Sections");
+    await pickPalette(user, "Océan");
     await user.click(
       screen.getByRole("button", { name: "Descendre « Annonce épinglée »" }),
     );
@@ -343,11 +374,8 @@ describe("ProjectCustomizePage", () => {
   it("refuse d'enregistrer des infos invalides et amene au champ", async () => {
     const user = userEvent.setup();
     renderPage();
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Bonbon" }));
-    await openTab(user, "Infos");
+    await pickPalette(user, "Bonbon");
     await user.clear(screen.getByLabelText(/Titre/));
-    await openTab(user, "Couleurs");
     await user.click(screen.getByRole("button", { name: "Enregistrer" }));
 
     expect(mocks.updateProject).not.toHaveBeenCalled();
@@ -362,8 +390,7 @@ describe("ProjectCustomizePage", () => {
     const user = userEvent.setup();
     renderPage();
     await user.type(screen.getByLabelText(/Titre/), " 2");
-    await openTab(user, "Couleurs");
-    await user.click(screen.getByRole("button", { name: "Bonbon" }));
+    await pickPalette(user, "Bonbon");
     await user.click(screen.getByRole("button", { name: "Enregistrer" }));
 
     expect(mocks.updateProject).toHaveBeenCalledTimes(1);
@@ -379,7 +406,6 @@ describe("ProjectCustomizePage", () => {
   it("nettoie sur le serveur les images televersees puis abandonnees", async () => {
     const user = userEvent.setup();
     const { container } = renderPage();
-    await openTab(user, "Images");
     await user.upload(
       container.querySelector("input[type=file]") as HTMLInputElement,
       png,
@@ -396,7 +422,6 @@ describe("ProjectCustomizePage", () => {
   it("retirer une image juste televersee la supprime sur le serveur", async () => {
     const user = userEvent.setup();
     const { container } = renderPage();
-    await openTab(user, "Images");
     await user.upload(
       container.querySelector("input[type=file]") as HTMLInputElement,
       png,

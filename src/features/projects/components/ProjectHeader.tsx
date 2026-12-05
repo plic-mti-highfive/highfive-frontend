@@ -101,36 +101,36 @@ export function ProjectHeader({
           isMember={isMember}
           className="h-12 w-full text-body-lg"
         />
+        {canEdit && (
+          <Button
+            variant="outline"
+            size="lg"
+            className="w-full"
+            render={
+              <Link
+                to={`/projets/${project.slug}/modifier`}
+                onMouseEnter={() => void preloadCustomizeProject()}
+                onFocus={() => void preloadCustomizeProject()}
+              />
+            }
+          >
+            <Pencil aria-hidden="true" />
+            Modifier la fiche
+          </Button>
+        )}
         <div className="flex gap-2">
-          {canEdit && (
-            <Button
-              variant="outline"
-              size="lg"
-              className="flex-1"
-              render={
-                <Link
-                  to={`/projets/${project.slug}/modifier`}
-                  onMouseEnter={() => void preloadCustomizeProject()}
-                  onFocus={() => void preloadCustomizeProject()}
-                />
-              }
-            >
-              <Pencil aria-hidden="true" />
-              Modifier la fiche
-            </Button>
-          )}
           <HighfiveButton
             slug={project.slug}
             ownerId={project.ownerId}
             given={highfiveGiven}
             count={project.highfiveCount}
-            className={canEdit ? "h-10" : "h-10 flex-1"}
+            className="h-10 flex-1"
           />
           <IconButton
             aria-label={copied ? "Lien copié" : "Partager"}
             onClick={handleShare}
             size="lg"
-            className="border border-input bg-card"
+            className="shrink-0 border border-input bg-card"
           >
             <Share2 size={16} />
           </IconButton>
