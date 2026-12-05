@@ -1668,10 +1668,10 @@
     "semantic_hash": "ef9727cfa2ae836e473acf735908386b"
   },
   "src/features/projects/components/CommentsSection.tsx": {
-    "mtime": 1793179213.9470165,
-    "seen": 1796395999.7077951,
-    "ast_hash": "2ed168978b26b978749efc7cf56d7b59",
-    "semantic_hash": "2ed168978b26b978749efc7cf56d7b59"
+    "mtime": 1796407258.1846018,
+    "seen": 1796407411.235249,
+    "ast_hash": "4b464ebbdb56d53cc341da301487a3bc",
+    "semantic_hash": ""
   },
   "src/features/projects/components/JoinAction.tsx": {
     "mtime": 1796394475.354391,
@@ -1710,15 +1710,15 @@
     "semantic_hash": "fedbd29a072ebc6453d31acf464b8499"
   },
   "src/features/projects/components/ProjectBanner.tsx": {
-    "mtime": 1796394475.3575063,
-    "seen": 1796395999.7077951,
-    "ast_hash": "cbad1566929ef76a3ab68f2793280df0",
+    "mtime": 1796407183.3773284,
+    "seen": 1796407411.235249,
+    "ast_hash": "21bf71826e49743acbe06c1ec9359429",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectFicheHeader.tsx": {
-    "mtime": 1796394475.358011,
-    "seen": 1796395999.7077951,
-    "ast_hash": "22e988dbc986762c6d5e81ab01cf34d0",
+    "mtime": 1796407183.3773284,
+    "seen": 1796407411.235249,
+    "ast_hash": "c7276b0a72eac4c62c46451bbf1f372d",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectGallery.test.tsx": {
@@ -1728,39 +1728,39 @@
     "semantic_hash": "1eeb09af69ac93d36dc997730c8c45e9"
   },
   "src/features/projects/components/ProjectGallery.tsx": {
-    "mtime": 1793179213.951017,
-    "seen": 1796395999.7077951,
-    "ast_hash": "2d4067a9cf1f8a62560cc826e174f699",
-    "semantic_hash": "2d4067a9cf1f8a62560cc826e174f699"
+    "mtime": 1796407258.1855948,
+    "seen": 1796407411.235249,
+    "ast_hash": "7dc83d8018ddf52493f5e2967133911b",
+    "semantic_hash": ""
   },
   "src/features/projects/components/ProjectHeader.tsx": {
-    "mtime": 1796394475.358011,
-    "seen": 1796395999.7077951,
-    "ast_hash": "9695fd86f965d9cb8ad216e2f108c6d8",
+    "mtime": 1796407190.3728738,
+    "seen": 1796407411.235249,
+    "ast_hash": "ab35ed076325fec0450524597f880e02",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectLayout.tsx": {
-    "mtime": 1796394475.3590174,
-    "seen": 1796395999.7077951,
-    "ast_hash": "4f6be15ff8ea69e129021c174df9e14d",
+    "mtime": 1796407217.3047361,
+    "seen": 1796407411.235249,
+    "ast_hash": "3447032a80350a4552456564914b4157",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectNeeds.tsx": {
-    "mtime": 1796394475.3590174,
-    "seen": 1796395999.7077951,
-    "ast_hash": "c49a86e08c1c717b0e460eba47c5eb39",
+    "mtime": 1796407287.8659604,
+    "seen": 1796407411.235249,
+    "ast_hash": "a0a4b33753a0024d9c7022e6abea5b0d",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectOverview.test.tsx": {
-    "mtime": 1796394475.360017,
-    "seen": 1796395999.7077951,
-    "ast_hash": "c332ea9d7262f9ef7dc5c135dfe7565c",
+    "mtime": 1796407331.0629215,
+    "seen": 1796407411.235249,
+    "ast_hash": "087b9b65917af106a68691b3f4b35b46",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectOverview.tsx": {
-    "mtime": 1796394475.360017,
-    "seen": 1796395999.7077951,
-    "ast_hash": "8692b528737e90d31bc8532d49d98398",
+    "mtime": 1796407270.138576,
+    "seen": 1796407411.235249,
+    "ast_hash": "c5846f55ea7e3f97027b9ee19d0164d1",
     "semantic_hash": ""
   },
   "src/features/projects/components/ProjectPanel.tsx": {
@@ -1788,9 +1788,9 @@
     "semantic_hash": ""
   },
   "src/features/projects/components/TeamMemberRow.tsx": {
-    "mtime": 1796396760.5434487,
-    "seen": 1796401742.6992893,
-    "ast_hash": "c89685251baa7dadc2ccae16350815ca",
+    "mtime": 1796407286.933781,
+    "seen": 1796407411.235249,
+    "ast_hash": "b98617536cba7fd1d25f721db6ff5566",
     "semantic_hash": ""
   },
   "src/features/projects/components/customize/BannerEditor.test.tsx": {
@@ -2010,9 +2010,9 @@
     "semantic_hash": ""
   },
   "src/features/projects/pages/ProjectTeamPage.tsx": {
-    "mtime": 1796394475.364729,
-    "seen": 1796395999.7077951,
-    "ast_hash": "1554a28fdd94eb3aca33c176418f5350",
+    "mtime": 1796407286.9327807,
+    "seen": 1796407411.235249,
+    "ast_hash": "c4ec1c04225b4e28456dd9b62d46b2ea",
     "semantic_hash": ""
   },
   "src/features/projects/parcours.test.tsx": {
@@ -2376,10 +2376,10 @@
     "semantic_hash": "f34cf284035d682a93fa37bef5f8da93"
   },
   "src/shared/components/projects/HighfiveButton.tsx": {
-    "mtime": 1793179213.9946828,
-    "seen": 1796395999.7077951,
-    "ast_hash": "38d70355a269392e69f5fe43e3cab082",
-    "semantic_hash": "38d70355a269392e69f5fe43e3cab082"
+    "mtime": 1796407183.375327,
+    "seen": 1796407411.235249,
+    "ast_hash": "25830f2ad4b1f3ccc6fa448f01c32183",
+    "semantic_hash": ""
   },
   "src/shared/components/projects/ProjectCard.test.tsx": {
     "mtime": 1796402147.2197576,
@@ -2640,9 +2640,9 @@
     "semantic_hash": "204e83ed9812abd03c0346cddb74ef5f"
   },
   "src/shared/ui/section.tsx": {
-    "mtime": 1796394475.3747702,
-    "seen": 1796395999.7077951,
-    "ast_hash": "04edd2df86a675ed3d9a76cf898bd6eb",
+    "mtime": 1796407324.4791605,
+    "seen": 1796407411.235249,
+    "ast_hash": "e01deaa8f933c31c51b5e11952020c07",
     "semantic_hash": ""
   },
   "src/shared/ui/skeleton.tsx": {
