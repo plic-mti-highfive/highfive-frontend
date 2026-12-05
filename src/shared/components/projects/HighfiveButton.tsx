@@ -82,7 +82,8 @@ export function HighfiveButton({
     });
   }
 
-  const countLabel = count === 0 ? "Aucun highfive" : `${count}`;
+  const countLabel =
+    count === 0 ? (size === "md" ? null : "Aucun highfive") : `${count}`;
 
   return (
     <Button
@@ -118,7 +119,7 @@ export function HighfiveButton({
         )}
       </Hand>
       {size === "md" && <span>{given ? "Highfive donné" : "Highfive"}</span>}
-      <span className="tabular-nums">{countLabel}</span>
+      {countLabel && <span className="tabular-nums">{countLabel}</span>}
     </Button>
   );
 }
