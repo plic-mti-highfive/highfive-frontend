@@ -243,30 +243,34 @@ export default function WallPage() {
           </div>
         )}
 
-        {!readOnly && sync.status === "ready" && (
-          <Button
-            className="absolute right-3 bottom-16 z-10 shadow-overlay"
-            size="sm"
-            variant="outline"
-            onClick={openSuggestDialog}
-          >
-            Suggérer des étapes (IA)
-          </Button>
-        )}
-
-        {sync.status === "ready" && sync.connection !== "offline" && (
-          <p
-            role="status"
-            className="pointer-events-none absolute right-3 bottom-3 z-10 flex h-10 items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-body-sm text-muted-foreground shadow-overlay"
-          >
-            <span
-              aria-hidden
-              className="size-2 rounded-full bg-success-border"
-            />
-            {presenceCount === 1
-              ? "Enregistré · toi seul·e sur le Mur"
-              : `Enregistré · ${presenceCount} personnes sur le Mur`}
-          </p>
+        {/* Au-dessus du coin bas droit, reserve au filigrane de tldraw. */}
+        {sync.status === "ready" && (
+          <div className="pointer-events-none absolute right-3 bottom-16 z-10 flex flex-col items-end gap-2">
+            {!readOnly && (
+              <Button
+                className="pointer-events-auto shadow-overlay"
+                size="sm"
+                variant="outline"
+                onClick={openSuggestDialog}
+              >
+                Suggérer des étapes (IA)
+              </Button>
+            )}
+            {sync.connection !== "offline" && (
+              <p
+                role="status"
+                className="flex h-10 items-center gap-2 rounded-xl border border-border bg-card px-3.5 text-body-sm text-muted-foreground shadow-overlay"
+              >
+                <span
+                  aria-hidden
+                  className="size-2 rounded-full bg-success-border"
+                />
+                {presenceCount === 1
+                  ? "Enregistré · toi seul·e sur le Mur"
+                  : `Enregistré · ${presenceCount} personnes sur le Mur`}
+              </p>
+            )}
+          </div>
         )}
       </div>
 
