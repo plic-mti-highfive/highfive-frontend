@@ -236,7 +236,11 @@ export default function CreateProjectPage() {
                 className="h-14 text-heading-md font-semibold"
                 onChange={(e) => setTitle(e.target.value)}
                 onKeyDown={(e) => {
-                  if (e.key === "Enter") goNext();
+                  if (e.key !== "Enter") return;
+                  // Sans cela, le saut de ligne atterrit dans l'accroche, qui
+                  // prend le focus avant la fin de la frappe.
+                  e.preventDefault();
+                  goNext();
                 }}
               />
               <span className="self-end text-body-sm text-muted-foreground tabular-nums">
