@@ -8,6 +8,7 @@ import { loginAs, setupMswServer } from "@/test/msw";
 import { LocationProbe, renderWithProviders } from "@/test/render";
 import { CommentsSection } from "./components/CommentsSection";
 import { DeleteProjectSection } from "./components/DeleteProjectSection";
+import { ProjectClosingSection } from "./components/ProjectClosingSection";
 import { ProjectLayout } from "./components/ProjectLayout";
 import { ProjectTeamPage } from "./pages/ProjectTeamPage";
 
@@ -56,6 +57,53 @@ describe("brouillon", () => {
         screen.queryByRole("button", { name: "Publier le projet" }),
       ).toBeNull(),
     );
+  });
+});
+
+describe("terminer et archiver", () => {
+  it.each([
+    ["Terminer le projet", "Terminer", "done", "Rouvrir le projet"],
+    ["Archiver le projet", "Archiver", "archived", "Réactiver le projet"],
+  ])(
+    "%s après confirmation, puis revenir en arrière",
+    async (open, confirm, state, back) => {
+      await loginAs("alex.rivera@example.com");
+      const user = userEvent.setup();
+      const closing = renderWithProviders(
+        <ProjectClosingSection
+          slug={FRESQUE}
+          state="active"
+          canComplete
+          canArchive
+          onDone={() => {}}
+        />,
+      );
+
+      await user.click(screen.getByRole("button", { name: open }));
+      await user.click(await screen.findByRole("button", { name: confirm }));
+      await waitFor(() => expect(findProject(FRESQUE)?.state).toBe(state));
+      closing.unmount();
+
+      renderFiche(`/projets/${FRESQUE}`);
+      await user.click(await screen.findByRole("button", { name: back }));
+      await waitFor(() => expect(findProject(FRESQUE)?.state).toBe("active"));
+    },
+  );
+
+  it("un co-porteur peut terminer, pas archiver", () => {
+    renderWithProviders(
+      <ProjectClosingSection
+        slug={FRESQUE}
+        state="active"
+        canComplete
+        canArchive={false}
+        onDone={() => {}}
+      />,
+    );
+    screen.getByRole("button", { name: "Terminer le projet" });
+    expect(
+      screen.queryByRole("button", { name: "Archiver le projet" }),
+    ).toBeNull();
   });
 });
 

@@ -35,6 +35,12 @@ vi.mock("@/api/queries/projects", () => ({
     isPending: false,
     error: null,
   }),
+  useTransitionProject: () => ({
+    mutate: vi.fn(),
+    reset: vi.fn(),
+    isPending: false,
+    error: null,
+  }),
   useDeleteProject: () => ({
     mutate: vi.fn(),
     reset: vi.fn(),

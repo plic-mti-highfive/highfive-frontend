@@ -31,6 +31,7 @@ import type { Project, ProjectCustomization, ProjectTheme } from "@/domain";
 import { ProjectBanner } from "../components/ProjectBanner";
 import { BannerEditor } from "../components/customize/BannerEditor";
 import { DeleteProjectSection } from "../components/DeleteProjectSection";
+import { ProjectClosingSection } from "../components/ProjectClosingSection";
 import { EditableOverview } from "../components/customize/EditableOverview";
 import { FicheIdentityEditor } from "../components/customize/FicheIdentityEditor";
 import { ThemeEditor } from "../components/customize/ThemeEditor";
@@ -148,6 +149,8 @@ export function ProjectCustomizePage() {
       members={members}
       canCustomize={capabilities.canCustomize}
       canDelete={capabilities.canDelete}
+      canComplete={capabilities.canCompleteOrReopen}
+      canArchive={capabilities.canArchive}
     />
   );
 }
@@ -162,12 +165,16 @@ function CustomizeEditor({
   members,
   canCustomize,
   canDelete,
+  canComplete,
+  canArchive,
 }: {
   project: Project;
   members: TeamMember[];
   /** Porteur seul : banniere, galerie, sections et couleurs. */
   canCustomize: boolean;
   canDelete: boolean;
+  canComplete: boolean;
+  canArchive: boolean;
 }) {
   const navigate = useNavigate();
   const ficheUrl = `/projets/${project.slug}`;
@@ -495,6 +502,14 @@ function CustomizeEditor({
                 </div>
               </div>
             </div>
+            <ProjectClosingSection
+              slug={project.slug}
+              state={project.state}
+              canComplete={canComplete}
+              canArchive={canArchive}
+              // Des modifications en cours : on reste, pour ne pas les perdre.
+              onDone={() => !dirty && navigate(ficheUrl)}
+            />
             {canDelete && (
               <DeleteProjectSection slug={project.slug} title={project.title} />
             )}
