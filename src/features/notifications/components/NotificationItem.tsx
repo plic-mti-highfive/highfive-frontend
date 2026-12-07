@@ -91,7 +91,11 @@ export function NotificationItem({
         <span className="font-semibold">
           {formatActors(notification.actors)}
         </span>{" "}
-        {actionPhrase(notification.type, notification.actors.length > 1)}
+        {actionPhrase(
+          notification.type,
+          notification.actors.length > 1,
+          Boolean(label),
+        )}
         {label && (
           <>
             {" "}

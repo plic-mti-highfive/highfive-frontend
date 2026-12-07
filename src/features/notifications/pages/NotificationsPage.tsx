@@ -16,6 +16,7 @@ import {
   cardVariants,
 } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
+import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { NotificationItem } from "../components/NotificationItem";
 import {
   categoryLabel,
@@ -26,6 +27,7 @@ import {
 } from "../lib/notificationGroups";
 
 export function NotificationsPage() {
+  useDocumentTitle("Notifications");
   const [category, setCategory] = useState<NotificationCategory | "all">("all");
   const notifications = useNotificationsInfinite();
   const markRead = useMarkNotificationRead();

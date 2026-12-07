@@ -1,6 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 import "./index.css";
 import App from "./app/App.tsx";
@@ -26,17 +26,35 @@ async function enableMocking() {
   await worker.start({ onUnhandledRequest: "warn" });
 }
 
+/**
+ * Routeur « data » reduit a une route attrape-tout : les routes restent
+ * declarees dans `<App />`, et `useBlocker` (garde des modifications non
+ * enregistrees) devient disponible. `ErrorBoundary` est dans la route, sinon
+ * le routeur intercepterait les erreurs de rendu avant lui.
+ */
+function createAppRouter() {
+  return createBrowserRouter([
+    {
+      path: "*",
+      element: (
+        <ErrorBoundary>
+          <AuthProvider>
+            <App />
+          </AuthProvider>
+        </ErrorBoundary>
+      ),
+    },
+  ]);
+}
+
 enableMocking().then(() => {
+  const router = createAppRouter();
   createRoot(document.getElementById("root")!).render(
     <StrictMode>
       <ErrorBoundary>
         <AppProviders>
           <ThemeProvider>
-            <BrowserRouter>
-              <AuthProvider>
-                <App />
-              </AuthProvider>
-            </BrowserRouter>
+            <RouterProvider router={router} />
           </ThemeProvider>
         </AppProviders>
       </ErrorBoundary>

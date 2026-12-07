@@ -6,6 +6,7 @@ import {
   projectUpdateInputSchema,
   type Project,
 } from "@/domain";
+import { normalizeSearchText } from "@shared/lib/searchText";
 import { nextId } from "../data/ids";
 import { getDb } from "../db";
 import { canView, isDiscoverable, toProjectSummary } from "./projectHelpers";
@@ -35,7 +36,7 @@ export const projectHandlers = [
   http.get(apiUrl("/projects"), async ({ request }) => {
     await simulateLatency();
     const url = new URL(request.url);
-    const q = url.searchParams.get("q")?.toLowerCase();
+    const q = normalizeSearchText(url.searchParams.get("q") ?? "");
     const tags = url.searchParams.get("tags")?.split(",").filter(Boolean);
     const cursor = url.searchParams.get("cursor");
     const limit = Number(url.searchParams.get("limit")) || undefined;
@@ -45,8 +46,8 @@ export const projectHandlers = [
     if (q) {
       projects = projects.filter(
         (p) =>
-          p.title.toLowerCase().includes(q) ||
-          p.tagline.toLowerCase().includes(q),
+          normalizeSearchText(p.title).includes(q) ||
+          normalizeSearchText(p.tagline).includes(q),
       );
     }
     if (tags?.length) {

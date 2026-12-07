@@ -314,3 +314,32 @@ describe("gardes de routes", () => {
     expect(await screen.findByText("Contenu admin")).toBeTruthy();
   });
 });
+
+describe("onglets connexion et inscription", () => {
+  it("la destination demandee suit jusqu'a la creation du compte", async () => {
+    const user = userEvent.setup();
+    renderRoutes(
+      {
+        "/connexion": <LoginPage />,
+        "/inscription": <RegisterPage />,
+        "/projets/x": <p>Page demandee</p>,
+      },
+      "/connexion?suite=%2Fprojets%2Fx",
+    );
+
+    await user.click(screen.getByRole("link", { name: "Créer un compte" }));
+    await user.type(screen.getByLabelText("Pseudo"), "suite.gardee");
+    await user.type(
+      screen.getByLabelText("Adresse e-mail"),
+      "suite@example.com",
+    );
+    await user.type(screen.getByLabelText("Mot de passe"), "motdepasse1");
+    await user.type(
+      screen.getByLabelText(/Confirmer le mot de passe/),
+      "motdepasse1",
+    );
+    await user.click(screen.getByRole("button", { name: "Créer mon compte" }));
+
+    await screen.findByText("Page demandee");
+  });
+});

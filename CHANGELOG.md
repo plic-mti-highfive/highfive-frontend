@@ -88,6 +88,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Affichage : les themes restent atteignables sur mobile, un mot tres long ne
+  deborde plus de sa bulle, la recherche de l'en-tete ne recouvre plus
+  « Lancer un projet » et garde son texte sur la page de resultats, et
+  l'indicateur du Mur n'est plus sous le filigrane de tldraw.
+- Notification de message : la phrase est correcte, avec ou sans titre de
+  conversation.
+- Titres d'onglet pour Messages, Notifications, Administration, connexion et
+  inscription.
+- nginx : `index.html` est revalide a chaque visite (`Cache-Control:
+no-cache`), une nouvelle version s'affiche sans vider le cache.
+- Messagerie : le texte tape pendant l'envoi d'un message n'est plus efface.
+- Creation de projet : Entree sur le titre n'ajoute plus de saut de ligne a
+  l'accroche.
+- « Modifier la fiche » : quitter par n'importe quel lien ou par le retour du
+  navigateur demande confirmation s'il reste des modifications (routeur
+  « data » dans `main.tsx`).
+- Connexion et inscription : la destination demandee est gardee d'un onglet a
+  l'autre.
+- Profil : le porteur retrouve ses brouillons et ses projets archives dans
+  « Brouillons et archives », visible par lui seul.
 - Fiche projet : les actions que le serveur proposait sans bouton sont
   accessibles (publier, terminer, rouvrir, archiver, reactiver, supprimer,
   quitter l'equipe), et la page defile jusqu'au commentaire publie.

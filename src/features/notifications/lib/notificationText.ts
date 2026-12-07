@@ -15,8 +15,15 @@ export function formatActors(actors: UserSummary[]): string {
   return `${names[0]} et ${names.length - 1} autres`;
 }
 
-/** Phrase d'action, accordee au singulier/pluriel selon le nombre d'acteurs (doc 17, tutoiement). */
-export function actionPhrase(type: NotificationType, plural: boolean): string {
+/**
+ * Phrase d'action, accordee au singulier/pluriel selon le nombre d'acteurs
+ * (doc 17, tutoiement). `hasTarget` : un libelle de cible suit la phrase.
+ */
+export function actionPhrase(
+  type: NotificationType,
+  plural: boolean,
+  hasTarget = true,
+): string {
   switch (type) {
     case "highfive_received":
       return plural ? "ont highfivé" : "a highfivé";
@@ -48,8 +55,11 @@ export function actionPhrase(type: NotificationType, plural: boolean): string {
       return plural ? "t'ont confié" : "t'a confié";
     case "mention":
       return plural ? "t'ont mentionné dans" : "t'a mentionné dans";
-    case "message_received":
-      return plural ? "t'ont envoyé un message" : "t'a envoyé un message";
+    case "message_received": {
+      const sent = plural ? "t'ont envoyé un message" : "t'a envoyé un message";
+      // Une conversation directe n'a pas de titre : la phrase s'arrete la.
+      return hasTarget ? `${sent} dans` : sent;
+    }
     case "admin_decision":
       // Toujours suivie du libelle de la cible (un projet ou un commentaire,
       // jamais un compte) : « … a pris une décision de modération sur
@@ -69,7 +79,7 @@ export function targetLabel(target: NotificationTarget): string | undefined {
     case "task":
       return `« ${target.taskTitle} »`;
     case "message":
-      return target.conversationTitle ?? "la conversation";
+      return target.conversationTitle;
   }
 }
 

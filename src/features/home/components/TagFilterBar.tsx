@@ -73,7 +73,9 @@ export function TagFilterBar() {
         hidden && "-translate-y-full",
       )}
     >
-      <div className="mx-auto flex h-12 max-w-content items-center justify-center gap-6 overflow-hidden px-8">
+      {/* `safe` : trop larges pour l'ecran, les themes partent du bord gauche
+          et defilent, au lieu de deborder des deux cotes hors d'atteinte. */}
+      <div className="mx-auto flex h-12 max-w-content items-center justify-center-safe gap-4 overflow-x-auto px-4 [scrollbar-width:none] sm:gap-6 sm:px-8 [&::-webkit-scrollbar]:hidden">
         {tags.map((tag, index) => (
           <Link
             key={tag.id}

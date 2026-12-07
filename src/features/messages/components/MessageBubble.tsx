@@ -128,7 +128,7 @@ export function MessageBubble({
       )}
       <div
         className={cn(
-          "flex max-w-2/3 flex-col gap-1",
+          "flex max-w-2/3 min-w-0 flex-col gap-1",
           isOwn ? "items-end" : "items-start",
         )}
       >
@@ -182,7 +182,7 @@ export function MessageBubble({
           >
             <div className="min-w-0">
               {message.body && (
-                <p className="whitespace-pre-wrap break-words text-body-md">
+                <p className="text-body-md whitespace-pre-wrap wrap-anywhere">
                   {message.body}
                 </p>
               )}

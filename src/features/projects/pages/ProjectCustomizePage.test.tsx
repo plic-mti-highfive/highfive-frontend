@@ -2,7 +2,7 @@
 import { act, cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { presetTheme } from "@shared/lib/projectThemePresets";
-import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { createMemoryRouter, RouterProvider } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   projectSchema,
@@ -121,17 +121,19 @@ function member(userId: string, role: TeamMember["role"]): TeamMember {
 }
 
 function renderPage() {
-  return render(
-    <MemoryRouter initialEntries={["/projets/projet-test/modifier"]}>
-      <Routes>
-        <Route path="/projets/:slug" element={<p>FICHE</p>} />
-        <Route
-          path="/projets/:slug/modifier"
-          element={<ProjectCustomizePage />}
-        />
-      </Routes>
-    </MemoryRouter>,
+  // Routeur « data », comme l'application : requis par `useBlocker`.
+  const router = createMemoryRouter(
+    [
+      { path: "/", element: <p>ACCUEIL</p> },
+      { path: "/projets/:slug", element: <p>FICHE</p> },
+      {
+        path: "/projets/:slug/modifier",
+        element: <ProjectCustomizePage />,
+      },
+    ],
+    { initialEntries: ["/projets/projet-test/modifier"] },
   );
+  return { ...render(<RouterProvider router={router} />), router };
 }
 
 beforeEach(() => {
@@ -273,6 +275,22 @@ describe("ProjectCustomizePage", () => {
     );
     expect(screen.getByText("FICHE")).toBeTruthy();
     expect(mocks.update).not.toHaveBeenCalled();
+  });
+
+  it("retient aussi une navigation venue d'ailleurs que l'editeur", async () => {
+    const user = userEvent.setup();
+    const { router } = renderPage();
+    await pickPalette(user, "Bonbon");
+
+    // Logo, en-tete du site ou retour du navigateur : tous passent par le routeur.
+    await act(() => router.navigate("/"));
+
+    expect(screen.getByText("Quitter sans enregistrer ?")).toBeTruthy();
+    expect(screen.queryByText("ACCUEIL")).toBeNull();
+    await user.click(
+      screen.getByRole("button", { name: "Quitter sans enregistrer" }),
+    );
+    expect(await screen.findByText("ACCUEIL")).toBeTruthy();
   });
 
   it("garde aussi le lien de retour quand il y a des modifications", async () => {

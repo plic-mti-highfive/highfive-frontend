@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Search, X } from "lucide-react";
 import { Popover } from "@base-ui/react/popover";
+import { useLocation } from "react-router-dom";
 
 import { Input } from "@shared/ui";
 import { preloadSearch } from "@/app/preload";
@@ -28,7 +29,18 @@ const RESULTS_ID = "search-results-popup";
  * (20) au niveau du document entier.
  */
 export function SearchBar({ navigate }: SearchBarProps) {
-  const [query, setQuery] = useState("");
+  // Sur la page de resultats, le champ montre la recherche en cours.
+  const location = useLocation();
+  const searched =
+    location.pathname === "/recherche"
+      ? (new URLSearchParams(location.search).get("q") ?? "")
+      : "";
+  const [query, setQuery] = useState(searched);
+  const [lastSearched, setLastSearched] = useState(searched);
+  if (searched !== lastSearched) {
+    setLastSearched(searched);
+    setQuery(searched);
+  }
   const [open, setOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -38,7 +50,6 @@ export function SearchBar({ navigate }: SearchBarProps) {
     const trimmed = query.trim();
     if (!trimmed) return;
     navigate(`/recherche?q=${encodeURIComponent(trimmed)}`);
-    setQuery("");
     setOpen(false);
   }
 

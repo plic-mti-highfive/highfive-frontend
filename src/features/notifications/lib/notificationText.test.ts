@@ -21,3 +21,28 @@ describe("actionPhrase", () => {
     );
   });
 });
+
+describe("message reçu", () => {
+  const conversationId = "00000000-0000-4000-8000-000000000001";
+
+  function sentence(conversationTitle?: string) {
+    const label = targetLabel({
+      type: "message",
+      conversationId,
+      conversationTitle,
+    });
+    return [actionPhrase("message_received", false, Boolean(label)), label]
+      .filter(Boolean)
+      .join(" ");
+  }
+
+  it("conversation directe : la phrase s'arrête au message", () => {
+    expect(sentence()).toBe("t'a envoyé un message");
+  });
+
+  it("groupe : le titre est introduit par « dans »", () => {
+    expect(sentence("Chorale du mardi")).toBe(
+      "t'a envoyé un message dans Chorale du mardi",
+    );
+  });
+});

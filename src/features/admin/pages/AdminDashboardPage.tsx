@@ -1,6 +1,7 @@
 import { Flag, FolderOpen, BarChart3, Users } from "lucide-react";
 
 import { Tabs, TabsList, TabsPanel, TabsTab, sideTabClass } from "@shared/ui";
+import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { AccountsSection } from "../components/AccountsSection";
 import { ModerationSection } from "../components/ModerationSection";
 import { ProjectsSection } from "../components/ProjectsSection";
@@ -12,6 +13,7 @@ import { StatisticsSection } from "../components/StatisticsSection";
  * retient qu'une seule entrée, `/admin` — pas de sous-routes par section.
  */
 export function AdminDashboardPage() {
+  useDocumentTitle("Administration");
   const sideTab = sideTabClass;
 
   return (

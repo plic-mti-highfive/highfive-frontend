@@ -1,4 +1,9 @@
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import {
+  useMutation,
+  useQuery,
+  useQueryClient,
+  type QueryClient,
+} from "@tanstack/react-query";
 import * as projectsApi from "../projects";
 import { queryKeys } from "./keys";
 import type {
@@ -6,6 +11,12 @@ import type {
   ProjectTransition,
   ProjectUpdateInput,
 } from "@/domain";
+
+/** « Mes projets » et les listes des profils montrent l'état de chaque projet. */
+function invalidateProjectLists(queryClient: QueryClient) {
+  queryClient.invalidateQueries({ queryKey: queryKeys.projects.mine() });
+  queryClient.invalidateQueries({ queryKey: queryKeys.users.all() });
+}
 
 export function useProjects(query: projectsApi.ListProjectsQuery = {}) {
   return useQuery({
@@ -38,7 +49,7 @@ export function useCreateProject() {
         queryKeys.projects.detail(project.slug),
         project,
       );
-      queryClient.invalidateQueries({ queryKey: queryKeys.projects.mine() });
+      invalidateProjectLists(queryClient);
     },
   });
 }
@@ -50,6 +61,7 @@ export function useUpdateProject(slug: string) {
       projectsApi.updateProject(slug, input),
     onSuccess: (project) => {
       queryClient.setQueryData(queryKeys.projects.detail(slug), project);
+      invalidateProjectLists(queryClient);
     },
   });
 }
@@ -62,6 +74,7 @@ export function useTransitionProject(slug: string) {
       projectsApi.transitionProject(slug, transition),
     onSuccess: (project) => {
       queryClient.setQueryData(queryKeys.projects.detail(slug), project);
+      invalidateProjectLists(queryClient);
     },
   });
 }
@@ -74,7 +87,7 @@ export function useDeleteProject(slug: string) {
       projectsApi.deleteProject(slug, confirmTitle),
     onSuccess: () => {
       queryClient.removeQueries({ queryKey: queryKeys.projects.detail(slug) });
-      queryClient.invalidateQueries({ queryKey: queryKeys.projects.mine() });
+      invalidateProjectLists(queryClient);
     },
   });
 }

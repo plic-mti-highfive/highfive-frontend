@@ -10,9 +10,12 @@ import { useDeleteProject } from "@/api/queries/projects";
 export function DeleteProjectSection({
   slug,
   title,
+  onDeleted,
 }: {
   slug: string;
   title: string;
+  /** Appele avant de quitter la page du projet supprime. */
+  onDeleted?: () => void;
 }) {
   const navigate = useNavigate();
   const deleteProject = useDeleteProject(slug);
@@ -46,7 +49,10 @@ export function DeleteProjectSection({
         confirmDisabled={typed !== title}
         onConfirm={() =>
           deleteProject.mutate(typed, {
-            onSuccess: () => navigate("/", { replace: true }),
+            onSuccess: () => {
+              onDeleted?.();
+              navigate("/", { replace: true });
+            },
           })
         }
       >

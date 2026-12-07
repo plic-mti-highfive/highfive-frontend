@@ -191,7 +191,6 @@ function CustomizeEditor({
     theme: ProjectTheme | undefined;
   } | null>(null);
   const [submitted, setSubmitted] = useState(false);
-  const [confirmLeave, setConfirmLeave] = useState(false);
   /** Champ a focaliser apres un enregistrement refuse (objet neuf a chaque tentative). */
   const [focusTarget, setFocusTarget] = useState<{ inputId: string } | null>(
     null,
@@ -209,7 +208,7 @@ function CustomizeEditor({
   const dirty = infoDirty || customizationDirty;
   const infoIssues = getInfoIssues(info);
   const issues = getDraftIssues(draft);
-  useUnsavedChangesGuard(dirty);
+  const { blocker, allowLeave } = useUnsavedChangesGuard(dirty);
 
   const shownTheme = trial ? trial.theme : draft.theme;
   const paletteName = useMemo(() => {
@@ -235,7 +234,7 @@ function CustomizeEditor({
     }
   }
 
-  function leave() {
+  function discardUploadsAndLeave() {
     const referenced = new Set([
       ...(saved?.banner ? [saved.banner.id] : []),
       ...(saved?.gallery.map((item) => item.id) ?? []),
@@ -243,12 +242,7 @@ function CustomizeEditor({
     for (const imageId of uploadedIds.current) {
       if (!referenced.has(imageId)) deleteImageMutation.mutate(imageId);
     }
-    navigate(ficheUrl);
-  }
-
-  function requestLeave() {
-    if (dirty) setConfirmLeave(true);
-    else navigate(ficheUrl);
+    blocker.proceed?.();
   }
 
   function handleSave() {
@@ -262,13 +256,15 @@ function CustomizeEditor({
       });
       return;
     }
+    const showFiche = () => {
+      allowLeave();
+      navigate(ficheUrl);
+    };
     const saveCustomization = () => {
       if (customizationDirty) {
-        updateCustomization.mutate(draft, {
-          onSuccess: () => navigate(ficheUrl),
-        });
+        updateCustomization.mutate(draft, { onSuccess: showFiche });
       } else {
-        navigate(ficheUrl);
+        showFiche();
       }
     };
     if (infoDirty) {
@@ -307,12 +303,6 @@ function CustomizeEditor({
       <header className="sticky top-18 z-sticky flex h-14 items-center gap-3 border-y border-border bg-background px-4 sm:px-8">
         <Link
           to={ficheUrl}
-          onClick={(event) => {
-            if (dirty) {
-              event.preventDefault();
-              setConfirmLeave(true);
-            }
-          }}
           className="flex min-w-0 items-center gap-2 text-body-md text-muted-foreground transition-colors hover:text-foreground"
         >
           <ArrowLeft size={18} className="shrink-0" />
@@ -375,7 +365,7 @@ function CustomizeEditor({
               </span>
             </button>
           )}
-          <Button variant="ghost" onClick={requestLeave}>
+          <Button variant="ghost" onClick={() => navigate(ficheUrl)}>
             Annuler
           </Button>
           <Button variant="brand" disabled={isSaving} onClick={handleSave}>
@@ -511,21 +501,27 @@ function CustomizeEditor({
               onDone={() => !dirty && navigate(ficheUrl)}
             />
             {canDelete && (
-              <DeleteProjectSection slug={project.slug} title={project.title} />
+              <DeleteProjectSection
+                slug={project.slug}
+                title={project.title}
+                onDeleted={allowLeave}
+              />
             )}
           </div>
         </main>
       </div>
 
       <ConfirmActionDialog
-        open={confirmLeave}
-        onOpenChange={setConfirmLeave}
+        open={blocker.state === "blocked"}
+        onOpenChange={(open) => {
+          if (!open) blocker.reset?.();
+        }}
         title="Quitter sans enregistrer ?"
         description="Tes modifications de la fiche seront perdues."
         confirmLabel="Quitter sans enregistrer"
         cancelLabel="Continuer à modifier"
         destructive
-        onConfirm={leave}
+        onConfirm={discardUploadsAndLeave}
       />
     </div>
   );
