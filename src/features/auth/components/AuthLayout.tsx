@@ -1,4 +1,4 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import { Logo } from "@/app/layouts/Logo";
 import { cn } from "@shared/lib/cn";
 
@@ -22,6 +22,9 @@ export function AuthLayout({
   imageUrl = "https://images.unsplash.com/photo-1552664730-d307ca884978",
   onSubmit,
 }: AuthLayoutProps) {
+  // R-NAV6 : la destination (`?suite=`) suit d'un onglet a l'autre.
+  const { search } = useLocation();
+
   return (
     <div className="flex min-h-screen gap-4 bg-background p-4">
       {/* Gauche : formulaire */}
@@ -44,7 +47,7 @@ export function AuthLayout({
             {AUTH_TABS.map(({ label, href }) => (
               <NavLink
                 key={href}
-                to={href}
+                to={{ pathname: href, search }}
                 className={({ isActive }) =>
                   cn(
                     "flex-1 rounded-md px-3 py-1.5 text-center text-body-md font-medium transition-colors duration-fast outline-none focus-visible:ring-2 focus-visible:ring-ring/50",
