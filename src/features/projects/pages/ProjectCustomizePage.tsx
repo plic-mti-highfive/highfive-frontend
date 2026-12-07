@@ -30,6 +30,7 @@ import {
 import type { Project, ProjectCustomization, ProjectTheme } from "@/domain";
 import { ProjectBanner } from "../components/ProjectBanner";
 import { BannerEditor } from "../components/customize/BannerEditor";
+import { DeleteProjectSection } from "../components/DeleteProjectSection";
 import { EditableOverview } from "../components/customize/EditableOverview";
 import { FicheIdentityEditor } from "../components/customize/FicheIdentityEditor";
 import { ThemeEditor } from "../components/customize/ThemeEditor";
@@ -146,6 +147,7 @@ export function ProjectCustomizePage() {
       project={project}
       members={members}
       canCustomize={capabilities.canCustomize}
+      canDelete={capabilities.canDelete}
     />
   );
 }
@@ -159,11 +161,13 @@ function CustomizeEditor({
   project,
   members,
   canCustomize,
+  canDelete,
 }: {
   project: Project;
   members: TeamMember[];
   /** Porteur seul : banniere, galerie, sections et couleurs. */
   canCustomize: boolean;
+  canDelete: boolean;
 }) {
   const navigate = useNavigate();
   const ficheUrl = `/projets/${project.slug}`;
@@ -491,6 +495,9 @@ function CustomizeEditor({
                 </div>
               </div>
             </div>
+            {canDelete && (
+              <DeleteProjectSection slug={project.slug} title={project.title} />
+            )}
           </div>
         </main>
       </div>

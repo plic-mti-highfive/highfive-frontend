@@ -37,6 +37,7 @@ export function CommentsSection({
   const { hash } = useLocation();
   const { user } = useCurrentUser();
   const [body, setBody] = useState("");
+  const [postedId, setPostedId] = useState<string>();
   const commentsQuery = useComments(slug);
   const createComment = useCreateComment(slug);
   const hideComment = useHideComment(slug);
@@ -56,14 +57,24 @@ export function CommentsSection({
     0,
   );
   const targetPrefix = `#${commentAnchor("")}`;
-  const targetId = hash.startsWith(targetPrefix)
+  const linkedId = hash.startsWith(targetPrefix)
     ? hash.slice(targetPrefix.length)
     : undefined;
+  // La liste va du plus ancien au plus recent : on amene a ce qui vient d'etre publie.
+  const targetId = postedId ?? linkedId;
 
   function submitRoot() {
     const value = body.trim();
     if (!value) return;
-    createComment.mutate({ body: value }, { onSuccess: () => setBody("") });
+    createComment.mutate(
+      { body: value },
+      {
+        onSuccess: (comment) => {
+          setBody("");
+          setPostedId(comment.id);
+        },
+      },
+    );
   }
 
   return (
@@ -130,7 +141,10 @@ export function CommentsSection({
                 canModerate={canModerate}
                 targetId={targetId}
                 onReply={(parentId, replyBody) =>
-                  createComment.mutate({ body: replyBody, parentId })
+                  createComment.mutate(
+                    { body: replyBody, parentId },
+                    { onSuccess: (reply) => setPostedId(reply.id) },
+                  )
                 }
                 onHide={(commentId) => hideComment.mutate(commentId)}
                 isSubmittingReply={createComment.isPending}

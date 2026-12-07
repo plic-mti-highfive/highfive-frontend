@@ -13,6 +13,7 @@ import { getMembershipRole, getProjectCapabilities } from "../lib/capabilities";
 import { projectThemeAttributes } from "@shared/lib/projectTheme";
 import { useShellProjectTheme } from "@shared/contexts/ShellThemeContext";
 import { ProjectFicheHeader } from "./ProjectFicheHeader";
+import { DraftBanner } from "./DraftBanner";
 
 export interface ProjectOutletContext {
   project: NonNullable<ReturnType<typeof useProject>["data"]>;
@@ -148,6 +149,9 @@ export function ProjectLayout() {
           canEdit={capabilities.canEdit}
           highfiveGiven={highfiveGiven}
         >
+          {project.state === "draft" && (
+            <DraftBanner slug={slug} canPublish={capabilities.canPublish} />
+          )}
           {project.state === "done" && (
             <div className="rounded-lg bg-info-bg px-4 py-3 text-body-sm text-info-fg">
               Ce projet est terminé. Le Lab est en lecture seule, les

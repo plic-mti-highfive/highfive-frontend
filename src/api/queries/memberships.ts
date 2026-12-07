@@ -59,6 +59,9 @@ export function useLeaveProject(slug: string) {
     mutationFn: () => membershipsApi.leaveProject(slug),
     onSuccess: () => {
       queryClient.invalidateQueries({
+        queryKey: queryKeys.projects.detail(slug),
+      });
+      queryClient.invalidateQueries({
         queryKey: queryKeys.projects.members(slug),
       });
       queryClient.invalidateQueries({ queryKey: queryKeys.projects.mine() });
