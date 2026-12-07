@@ -88,6 +88,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Fiche projet : les actions que le serveur proposait sans bouton sont
+  accessibles (publier, terminer, rouvrir, archiver, reactiver, supprimer,
+  quitter l'equipe), et la page defile jusqu'au commentaire publie.
 - La notification `admin_decision` disait « a pris une décision concernant ton
   compte » alors que sa cible est un projet ou un commentaire (suppression
   d'un projet, retrait d'un média, commentaire masqué) : elle dit désormais

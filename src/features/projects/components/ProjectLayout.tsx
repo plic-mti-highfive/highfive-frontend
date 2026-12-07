@@ -1,5 +1,4 @@
 import { Outlet, useNavigate, useParams } from "react-router-dom";
-import { Lock } from "lucide-react";
 
 import { Button, ErrorState, Skeleton, TabLink } from "@shared/ui";
 import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
@@ -13,6 +12,7 @@ import { getMembershipRole, getProjectCapabilities } from "../lib/capabilities";
 import { projectThemeAttributes } from "@shared/lib/projectTheme";
 import { useShellProjectTheme } from "@shared/contexts/ShellThemeContext";
 import { ProjectFicheHeader } from "./ProjectFicheHeader";
+import { ProjectStateBanner } from "./ProjectStateBanner";
 
 export interface ProjectOutletContext {
   project: NonNullable<ReturnType<typeof useProject>["data"]>;
@@ -148,18 +148,11 @@ export function ProjectLayout() {
           canEdit={capabilities.canEdit}
           highfiveGiven={highfiveGiven}
         >
-          {project.state === "done" && (
-            <div className="rounded-lg bg-info-bg px-4 py-3 text-body-sm text-info-fg">
-              Ce projet est terminé. Le Lab est en lecture seule, les
-              commentaires restent ouverts.
-            </div>
-          )}
-          {project.state === "archived" && (
-            <div className="rounded-lg bg-muted px-4 py-3 text-body-sm text-muted-foreground">
-              <Lock size={14} className="mr-1.5 inline align-text-bottom" />
-              Ce projet est archivé.
-            </div>
-          )}
+          <ProjectStateBanner
+            slug={slug}
+            state={project.state}
+            capabilities={capabilities}
+          />
 
           <nav
             className="border-b border-border"

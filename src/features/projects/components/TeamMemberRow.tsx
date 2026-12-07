@@ -36,6 +36,8 @@ export interface TeamMemberActions {
   /** Exclure / bloquer : porteur+, jamais le porteur ni soi-même (R-M4). */
   onRemove?: () => void;
   onBlock?: () => void;
+  /** Quitter : soi-même, hors porteur (R-M3). */
+  onLeave?: () => void;
 }
 
 /**
@@ -54,7 +56,9 @@ export function TeamMemberRow({
   const { user } = member;
   const name = user.displayName ?? user.username;
   const [messageOpen, setMessageOpen] = useState(false);
-  const [confirm, setConfirm] = useState<"remove" | "block" | null>(null);
+  const [confirm, setConfirm] = useState<"remove" | "block" | "leave" | null>(
+    null,
+  );
 
   const roleChoices = actions.onChangeRole
     ? ASSIGNABLE_ROLES.filter((role) => role !== member.role)
@@ -62,7 +66,8 @@ export function TeamMemberRow({
   const hasManagement = Boolean(
     roleChoices.length > 0 ||
     (actions.onRemove && member.role !== "owner") ||
-    (actions.onBlock && !member.blocked),
+    (actions.onBlock && !member.blocked) ||
+    actions.onLeave,
   );
 
   return (
@@ -136,6 +141,14 @@ export function TeamMemberRow({
                   Bloquer
                 </DropdownMenuItem>
               )}
+              {actions.onLeave && (
+                <DropdownMenuItem
+                  className="text-destructive data-[highlighted]:bg-destructive/10"
+                  onClick={() => setConfirm("leave")}
+                >
+                  Quitter le projet
+                </DropdownMenuItem>
+              )}
             </DropdownMenuPopup>
           </DropdownMenuPositioner>
         </DropdownMenuPortal>
@@ -159,6 +172,20 @@ export function TeamMemberRow({
           onConfirm={() => {
             setConfirm(null);
             actions.onRemove?.();
+          }}
+        />
+      )}
+      {actions.onLeave && (
+        <ConfirmActionDialog
+          open={confirm === "leave"}
+          onOpenChange={(open) => !open && setConfirm(null)}
+          title="Quitter ce projet ?"
+          description="Tu ne feras plus partie de l'équipe et tu n'auras plus accès au Lab."
+          confirmLabel="Quitter"
+          destructive
+          onConfirm={() => {
+            setConfirm(null);
+            actions.onLeave?.();
           }}
         />
       )}

@@ -13,6 +13,7 @@ import {
   useAcceptJoinRequest,
   useBlockMember,
   useJoinRequests,
+  useLeaveProject,
   useRejectJoinRequest,
   useRemoveMember,
   useUpdateMemberRole,
@@ -63,6 +64,7 @@ export function ProjectTeamPage() {
   const updateRole = useUpdateMemberRole(project.slug);
   const removeMember = useRemoveMember(project.slug);
   const blockMember = useBlockMember(project.slug);
+  const leaveProject = useLeaveProject(project.slug);
 
   const grouped = ROLE_ORDER.map((role) => ({
     role,
@@ -95,6 +97,10 @@ export function ProjectTeamPage() {
         ? () => removeMember.mutate(member.userId)
         : undefined,
       onBlock: canManage ? () => blockMember.mutate(member.userId) : undefined,
+      onLeave:
+        isSelf && member.role !== "owner"
+          ? () => leaveProject.mutate()
+          : undefined,
     };
   }
 
