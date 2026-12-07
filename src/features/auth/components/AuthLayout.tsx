@@ -1,6 +1,7 @@
 import { NavLink, useLocation } from "react-router-dom";
 import { Logo } from "@/app/layouts/Logo";
 import { cn } from "@shared/lib/cn";
+import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 
 interface AuthLayoutProps {
   title: string;
@@ -24,6 +25,7 @@ export function AuthLayout({
 }: AuthLayoutProps) {
   // R-NAV6 : la destination (`?suite=`) suit d'un onglet a l'autre.
   const { search } = useLocation();
+  useDocumentTitle(title);
 
   return (
     <div className="flex min-h-screen gap-4 bg-background p-4">

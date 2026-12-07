@@ -4,6 +4,7 @@ import { useAuth } from "@shared/contexts";
 import { useConversations } from "@/api/queries/conversations";
 import { ErrorState, Skeleton, cardVariants } from "@shared/ui";
 import { cn } from "@shared/lib/cn";
+import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
 import { ApiError } from "@/api/client";
 import { ConversationList } from "../components/ConversationList";
 import { ConversationDetail } from "../components/ConversationDetail";
@@ -16,6 +17,7 @@ import { CreateConversationModal } from "../components/CreateConversationModal";
  * conversation navigue, elle ne se contente pas de changer un `useState`.
  */
 export function MessagesPage() {
+  useDocumentTitle("Messages");
   const { id: conversationId } = useParams<{ id?: string }>();
   const navigate = useNavigate();
   const { user } = useAuth();
