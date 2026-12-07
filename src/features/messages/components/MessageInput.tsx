@@ -43,14 +43,19 @@ export function MessageInput({
 
   async function submit() {
     if (!canSend) return;
+    const sentBody = body;
+    const sentFile = file;
     setSending(true);
     setError(undefined);
+    // Vide des l'envoi : ce qui est tape pendant l'attente appartient au
+    // message suivant et ne doit pas etre efface a la reponse du serveur.
+    setBody("");
+    if (textareaRef.current) textareaRef.current.style.height = "auto";
     try {
-      await onSend({ body: trimmed, file });
-      setBody("");
-      setFile(undefined);
-      if (textareaRef.current) textareaRef.current.style.height = "auto";
+      await onSend({ body: trimmed, file: sentFile });
+      setFile((current) => (current === sentFile ? undefined : current));
     } catch (cause) {
+      setBody((next) => (next ? `${sentBody}\n${next}` : sentBody));
       setError(
         cause instanceof ApiError
           ? cause.message
