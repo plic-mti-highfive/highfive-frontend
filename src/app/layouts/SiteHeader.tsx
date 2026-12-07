@@ -216,7 +216,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-[21] w-full bg-background">
-      <div className="mx-auto grid h-18 max-w-content grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-8 md:grid-cols-[minmax(0,1fr)_minmax(0,35rem)_minmax(0,1fr)]">
+      <div className="mx-auto grid h-18 max-w-content grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-8 md:grid-cols-[1fr_minmax(0,35rem)_1fr]">
         <Logo className="justify-self-start text-3xl" />
 
         <div className="hidden md:block">
