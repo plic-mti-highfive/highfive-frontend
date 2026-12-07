@@ -151,7 +151,7 @@ export const searchHandlers = [
     await simulateLatency();
     const db = getDb();
     const url = new URL(request.url);
-    const q = url.searchParams.get("q")?.toLowerCase();
+    const q = normalizeSearchText(url.searchParams.get("q") ?? "");
     const types = url.searchParams.get("types")?.split(",").filter(Boolean) ?? [
       "projects",
       "users",
@@ -169,8 +169,8 @@ export const searchHandlers = [
       if (q)
         projects = projects.filter(
           (p) =>
-            p.title.toLowerCase().includes(q) ||
-            p.tagline.toLowerCase().includes(q),
+            normalizeSearchText(p.title).includes(q) ||
+            normalizeSearchText(p.tagline).includes(q),
         );
       if (tags?.length)
         projects = projects.filter((p) => tags.some((t) => p.tags.includes(t)));
@@ -183,20 +183,18 @@ export const searchHandlers = [
       if (q)
         users = users.filter(
           (u) =>
-            u.username.toLowerCase().includes(q) ||
-            u.displayName?.toLowerCase().includes(q),
+            normalizeSearchText(u.username).includes(q) ||
+            normalizeSearchText(u.displayName ?? "").includes(q),
         );
       const page = paginate(users, cursor, limit);
       result.users = { ...page, items: page.items.map(toUserSummary) };
     }
     if (types.includes("tags")) {
       let tagRows = db.tags.all();
-      if (q) {
-        const needle = normalizeSearchText(q);
+      if (q)
         tagRows = tagRows.filter((t) =>
-          normalizeSearchText(t.label).includes(needle),
+          normalizeSearchText(t.label).includes(q),
         );
-      }
       const page = paginate(tagRows, cursor, limit);
       result.tags = page;
     }
