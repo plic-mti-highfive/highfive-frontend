@@ -88,6 +88,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Profil : le porteur retrouve ses brouillons et ses projets archives dans
+  « Brouillons et archives », visible par lui seul.
 - Fiche projet : les actions que le serveur proposait sans bouton sont
   accessibles (publier, terminer, rouvrir, archiver, reactiver, supprimer,
   quitter l'equipe), et la page defile jusqu'au commentaire publie.
