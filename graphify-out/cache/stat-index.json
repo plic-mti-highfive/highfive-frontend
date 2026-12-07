@@ -33,10 +33,10 @@
     }
   },
   "CHANGELOG.md": {
-    "size": 7247,
-    "mtime_ns": 1796672346302362600,
-    "indexed_at_ns": 1796672347991071700,
-    "word_count": 1057
+    "size": 7848,
+    "mtime_ns": 1796673191733716900,
+    "indexed_at_ns": 1796673193248490600,
+    "word_count": 1152
   },
   "DESIGN.md": {
     "size": 22064,
@@ -1488,9 +1488,9 @@
     "word_count": 262
   },
   "src/app/layouts/SiteHeader.tsx": {
-    "size": 10176,
-    "mtime_ns": 1796421924914608300,
-    "indexed_at_ns": 1796424642954726000,
+    "size": 10156,
+    "mtime_ns": 1796672970522892000,
+    "indexed_at_ns": 1796673193514298900,
     "word_count": 873
   },
   "src/app/layouts/SiteLayout.tsx": {
@@ -1734,10 +1734,10 @@
     "word_count": 92
   },
   "src/features/admin/pages/AdminDashboardPage.tsx": {
-    "size": 3059,
-    "mtime_ns": 1796421924918658000,
-    "indexed_at_ns": 1796424643013899500,
-    "word_count": 223
+    "size": 3162,
+    "mtime_ns": 1796672980309155600,
+    "indexed_at_ns": 1796673193572227800,
+    "word_count": 230
   },
   "src/features/auth/auth.test.tsx": {
     "size": 11715,
@@ -1746,10 +1746,10 @@
     "word_count": 1089
   },
   "src/features/auth/components/AuthLayout.tsx": {
-    "size": 2644,
-    "mtime_ns": 1796672068083432900,
-    "indexed_at_ns": 1796672348339614100,
-    "word_count": 230
+    "size": 2736,
+    "mtime_ns": 1796672970524167900,
+    "indexed_at_ns": 1796673193575301500,
+    "word_count": 237
   },
   "src/features/auth/hooks/useCurrentUser.ts": {
     "size": 889,
@@ -1788,10 +1788,10 @@
     "word_count": 101
   },
   "src/features/home/components/TagFilterBar.tsx": {
-    "size": 3448,
-    "mtime_ns": 1796421924923650000,
-    "indexed_at_ns": 1796424643032473600,
-    "word_count": 378
+    "size": 3681,
+    "mtime_ns": 1796673099613370600,
+    "indexed_at_ns": 1796673193590149700,
+    "word_count": 407
   },
   "src/features/home/index.ts": {
     "size": 56,
@@ -1866,10 +1866,10 @@
     "word_count": 723
   },
   "src/features/lab/pages/WallPage.tsx": {
-    "size": 12069,
-    "mtime_ns": 1796421924928837600,
-    "indexed_at_ns": 1796424643065971800,
-    "word_count": 1175
+    "size": 12300,
+    "mtime_ns": 1796672970525167500,
+    "indexed_at_ns": 1796673193618348400,
+    "word_count": 1188
   },
   "src/features/lab/wall/presence.test.ts": {
     "size": 1224,
@@ -1944,10 +1944,10 @@
     "word_count": 670
   },
   "src/features/messages/components/MessageBubble.tsx": {
-    "size": 7503,
-    "mtime_ns": 1796421924933357300,
-    "indexed_at_ns": 1796424643089316100,
-    "word_count": 536
+    "size": 7513,
+    "mtime_ns": 1796672970522892000,
+    "indexed_at_ns": 1796673193640014900,
+    "word_count": 537
   },
   "src/features/messages/components/MessageDateSeparator.tsx": {
     "size": 681,
@@ -1992,16 +1992,16 @@
     "word_count": 217
   },
   "src/features/messages/pages/MessagesPage.tsx": {
-    "size": 3540,
-    "mtime_ns": 1796421924934357100,
-    "indexed_at_ns": 1796424643102914600,
-    "word_count": 301
+    "size": 3637,
+    "mtime_ns": 1796672970525167500,
+    "indexed_at_ns": 1796673193653362200,
+    "word_count": 308
   },
   "src/features/notifications/components/NotificationItem.tsx": {
-    "size": 3580,
-    "mtime_ns": 1796421924935859100,
-    "indexed_at_ns": 1796424643104920100,
-    "word_count": 279
+    "size": 3637,
+    "mtime_ns": 1796672970524167900,
+    "indexed_at_ns": 1796673193655882200,
+    "word_count": 282
   },
   "src/features/notifications/index.ts": {
     "size": 198,
@@ -2016,22 +2016,22 @@
     "word_count": 323
   },
   "src/features/notifications/lib/notificationText.test.ts": {
-    "size": 818,
-    "mtime_ns": 1796421917835589600,
-    "indexed_at_ns": 1796424643110453100,
-    "word_count": 88
+    "size": 1514,
+    "mtime_ns": 1796672970524167900,
+    "indexed_at_ns": 1796673193659964700,
+    "word_count": 162
   },
   "src/features/notifications/lib/notificationText.ts": {
-    "size": 3208,
-    "mtime_ns": 1796421917836624500,
-    "indexed_at_ns": 1796424643111452100,
-    "word_count": 391
+    "size": 3409,
+    "mtime_ns": 1796672970524167900,
+    "indexed_at_ns": 1796673193660964900,
+    "word_count": 428
   },
   "src/features/notifications/pages/NotificationsPage.tsx": {
-    "size": 7504,
-    "mtime_ns": 1796421924936863500,
-    "indexed_at_ns": 1796424643112959300,
-    "word_count": 551
+    "size": 7606,
+    "mtime_ns": 1796672980308162900,
+    "indexed_at_ns": 1796673193663061000,
+    "word_count": 558
   },
   "src/features/pages.test.tsx": {
     "size": 3912,
@@ -2394,10 +2394,10 @@
     "word_count": 789
   },
   "src/features/search/components/SearchBar.tsx": {
-    "size": 4189,
-    "mtime_ns": 1796421924953408300,
-    "indexed_at_ns": 1796424643226844400,
-    "word_count": 382
+    "size": 4617,
+    "mtime_ns": 1796672970525167500,
+    "indexed_at_ns": 1796673193788759600,
+    "word_count": 430
   },
   "src/features/search/components/SearchResultsDropdown.tsx": {
     "size": 4361,
@@ -3313,5 +3313,11 @@
     "mtime_ns": 1796672082875071700,
     "indexed_at_ns": 1796672348537545700,
     "word_count": 83
+  },
+  "src/features/search/components/SearchBar.test.tsx": {
+    "size": 1240,
+    "mtime_ns": 1796672980331942000,
+    "indexed_at_ns": 1796673193787255400,
+    "word_count": 130
   }
 }
