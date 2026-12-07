@@ -33,10 +33,10 @@
     }
   },
   "CHANGELOG.md": {
-    "size": 6808,
-    "mtime_ns": 1796671338269174100,
-    "indexed_at_ns": 1796671339865610000,
-    "word_count": 983
+    "size": 7247,
+    "mtime_ns": 1796672346302362600,
+    "indexed_at_ns": 1796672347991071700,
+    "word_count": 1057
   },
   "DESIGN.md": {
     "size": 22064,
@@ -1740,16 +1740,16 @@
     "word_count": 223
   },
   "src/features/auth/auth.test.tsx": {
-    "size": 10767,
-    "mtime_ns": 1796421917826075700,
-    "indexed_at_ns": 1796424643015917400,
-    "word_count": 1007
+    "size": 11715,
+    "mtime_ns": 1796672165293615000,
+    "indexed_at_ns": 1796672348337549600,
+    "word_count": 1089
   },
   "src/features/auth/components/AuthLayout.tsx": {
-    "size": 2503,
-    "mtime_ns": 1796421924919649900,
-    "indexed_at_ns": 1796424643016911300,
-    "word_count": 208
+    "size": 2644,
+    "mtime_ns": 1796672068083432900,
+    "indexed_at_ns": 1796672348339614100,
+    "word_count": 230
   },
   "src/features/auth/hooks/useCurrentUser.ts": {
     "size": 889,
@@ -1956,10 +1956,10 @@
     "word_count": 71
   },
   "src/features/messages/components/MessageInput.tsx": {
-    "size": 5034,
-    "mtime_ns": 1796421924934357100,
-    "indexed_at_ns": 1796424643092316200,
-    "word_count": 435
+    "size": 5360,
+    "mtime_ns": 1796672068056944200,
+    "indexed_at_ns": 1796672348410727700,
+    "word_count": 486
   },
   "src/features/messages/components/PeoplePicker.tsx": {
     "size": 2845,
@@ -2340,33 +2340,33 @@
     "word_count": 92
   },
   "src/features/projects/lib/useUnsavedChangesGuard.test.tsx": {
-    "size": 1292,
-    "mtime_ns": 1793179213963560000,
-    "indexed_at_ns": 1796395987760529400,
-    "word_count": 130
+    "size": 1948,
+    "mtime_ns": 1796672165293615000,
+    "indexed_at_ns": 1796672348533379600,
+    "word_count": 208
   },
   "src/features/projects/lib/useUnsavedChangesGuard.ts": {
-    "size": 799,
-    "mtime_ns": 1793179213964552700,
-    "indexed_at_ns": 1796395987763553700,
-    "word_count": 99
+    "size": 1160,
+    "mtime_ns": 1796672068084364700,
+    "indexed_at_ns": 1796672348534995300,
+    "word_count": 134
   },
   "src/features/projects/pages/CreateProjectPage.tsx": {
-    "size": 11702,
-    "mtime_ns": 1796421924949902900,
-    "indexed_at_ns": 1796424643214762400,
-    "word_count": 1050
+    "size": 11908,
+    "mtime_ns": 1796672068056944200,
+    "indexed_at_ns": 1796672348539151900,
+    "word_count": 1073
   },
   "src/features/projects/pages/ProjectCustomizePage.test.tsx": {
-    "size": 15569,
-    "mtime_ns": 1796670291154070000,
-    "indexed_at_ns": 1796670437972307000,
-    "word_count": 1350
+    "size": 16334,
+    "mtime_ns": 1796672082828286000,
+    "indexed_at_ns": 1796672348540168500,
+    "word_count": 1442
   },
   "src/features/projects/pages/ProjectCustomizePage.tsx": {
-    "size": 20084,
-    "mtime_ns": 1796670291154070000,
-    "indexed_at_ns": 1796670437974306500,
+    "size": 20033,
+    "mtime_ns": 1796672068224176300,
+    "indexed_at_ns": 1796672348542161000,
     "word_count": 1676
   },
   "src/features/projects/pages/ProjectDetailPage.tsx": {
@@ -2463,10 +2463,10 @@
     "word_count": 1842
   },
   "src/main.tsx": {
-    "size": 1485,
-    "mtime_ns": 1793179213970552200,
-    "indexed_at_ns": 1796395987808192500,
-    "word_count": 156
+    "size": 1991,
+    "mtime_ns": 1796672068259631100,
+    "indexed_at_ns": 1796672348571869700,
+    "word_count": 225
   },
   "src/mocks/browser.ts": {
     "size": 360,
@@ -3279,10 +3279,10 @@
     "word_count": 621
   },
   "src/features/projects/components/DeleteProjectSection.tsx": {
-    "size": 2152,
-    "mtime_ns": 1796669808487158800,
-    "indexed_at_ns": 1796670437888242700,
-    "word_count": 198
+    "size": 2312,
+    "mtime_ns": 1796672068238666500,
+    "indexed_at_ns": 1796672348445480700,
+    "word_count": 217
   },
   "src/features/projects/components/ProjectClosingSection.tsx": {
     "size": 2640,
@@ -3301,5 +3301,17 @@
     "mtime_ns": 1796671022831676300,
     "indexed_at_ns": 1796671340376120500,
     "word_count": 195
+  },
+  "src/features/messages/components/MessageInput.test.tsx": {
+    "size": 1569,
+    "mtime_ns": 1796672082854214500,
+    "indexed_at_ns": 1796672348408727500,
+    "word_count": 179
+  },
+  "src/features/projects/pages/CreateProjectPage.test.tsx": {
+    "size": 856,
+    "mtime_ns": 1796672082875071700,
+    "indexed_at_ns": 1796672348537545700,
+    "word_count": 83
   }
 }
