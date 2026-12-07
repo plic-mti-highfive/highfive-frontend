@@ -84,14 +84,21 @@ function CardPoster({ className }: { className?: string }) {
   );
 }
 
+/** État annoncé sur la carte ; un projet actif n'en porte pas. */
+const STATE_LABELS: Partial<Record<ProjectSummary["state"], string>> = {
+  draft: "Brouillon",
+  done: "Terminé",
+  archived: "Archivé",
+};
+
 /** Thèmes du projet, en pastilles posées en haut à gauche de l'image. */
-function MediaTags({ tags, done }: { tags: string[]; done: boolean }) {
-  if (tags.length === 0 && !done) return null;
+function MediaTags({ tags, status }: { tags: string[]; status?: string }) {
+  if (tags.length === 0 && !status) return null;
   return (
     <ul className="absolute top-3 left-3 flex flex-wrap gap-1">
-      {done && (
+      {status && (
         <li className="rounded-full bg-card px-2 py-0.5 text-body-sm font-medium text-foreground">
-          Terminé
+          {status}
         </li>
       )}
       {tags.map((label) => (
@@ -301,7 +308,7 @@ export function ProjectCard({
       ) : (
         <CardPoster className={MEDIA_FILL} />
       )}
-      <MediaTags tags={shownTags} done={project.state === "done"} />
+      <MediaTags tags={shownTags} status={STATE_LABELS[project.state]} />
       {/* Même bloc texte sur image et sur aplat : titre, porteur, besoin. */}
       <div className="absolute inset-x-0 bottom-0 flex flex-col gap-1 bg-gradient-to-t from-black/75 to-transparent px-4 pt-14 pb-4 text-white">
         <h3

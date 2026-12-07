@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { PackageOpen, UserX } from "lucide-react";
 import { ApiError } from "@/api/client";
+import { useMyProjects } from "@/api/queries/projects";
 import { useUser, useUserProjects } from "@/api/queries/users";
 import { useAuth } from "@shared/contexts";
 import { useDocumentTitle } from "@shared/lib/useDocumentTitle";
@@ -49,6 +50,7 @@ function ProfileSkeleton() {
  */
 function ProjectSection({
   title,
+  note,
   projects,
   isLoading,
   isError,
@@ -57,12 +59,13 @@ function ProjectSection({
   emptyDescription,
 }: {
   title: string;
+  note?: string;
   projects: ProjectSummary[];
   isLoading: boolean;
   isError: boolean;
   onRetry: () => void;
-  emptyTitle: string;
-  emptyDescription: string;
+  emptyTitle?: string;
+  emptyDescription?: string;
 }) {
   return (
     <section className="flex flex-col gap-3.5">
@@ -74,6 +77,7 @@ function ProjectSection({
           </span>
         )}
       </h2>
+      {note && <p className="text-body-sm text-muted-foreground">{note}</p>}
       {isLoading ? (
         <ProjectListSkeleton />
       ) : isError ? (
@@ -81,7 +85,7 @@ function ProjectSection({
           message="Les projets n'ont pas pu être chargés."
           onRetry={onRetry}
         />
-      ) : projects.length === 0 ? (
+      ) : projects.length === 0 && emptyTitle ? (
         <EmptyState
           icon={PackageOpen}
           title={emptyTitle}
@@ -95,6 +99,33 @@ function ProjectSection({
         </div>
       )}
     </section>
+  );
+}
+
+/**
+ * Brouillons et archives du porteur : absents des listes publiques (R-V4), ils
+ * ne seraient sinon retrouvables que par leur adresse. Rendu sur son propre
+ * profil seulement, et masqué quand il n'y a rien à retrouver.
+ */
+function HiddenProjectsSection({ userId }: { userId: string }) {
+  const mine = useMyProjects();
+  const hidden = (mine.data ?? []).filter(
+    (project) =>
+      project.owner.id === userId &&
+      (project.state === "draft" || project.state === "archived"),
+  );
+
+  if (!mine.isError && hidden.length === 0) return null;
+
+  return (
+    <ProjectSection
+      title="Brouillons et archives"
+      note="Visibles par toi seul·e."
+      projects={hidden}
+      isLoading={false}
+      isError={mine.isError}
+      onRetry={() => void mine.refetch()}
+    />
   );
 }
 
@@ -207,6 +238,7 @@ export default function UserProfilePage() {
                 : `${displayName} n'a pas encore rejoint de projet public.`
             }
           />
+          {isOwnProfile && <HiddenProjectsSection userId={user.id} />}
         </div>
       </div>
 

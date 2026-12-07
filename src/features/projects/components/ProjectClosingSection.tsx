@@ -18,7 +18,7 @@ const ACTIONS = {
     label: "Archiver le projet",
     title: "Archiver ce projet ?",
     description:
-      "Il n'apparaîtra plus dans les listes ni sur les profils. Garde son adresse : c'est par elle que tu le réactiveras.",
+      "Il n'apparaîtra plus dans les listes ni sur les profils. Tu le retrouveras sur ton profil, dans « Brouillons et archives », pour le réactiver.",
     confirm: "Archiver",
   },
 };
