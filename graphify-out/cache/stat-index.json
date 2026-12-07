@@ -33,10 +33,10 @@
     }
   },
   "CHANGELOG.md": {
-    "size": 6465,
-    "mtime_ns": 1796421917744308900,
-    "indexed_at_ns": 1796424642670853900,
-    "word_count": 932
+    "size": 6808,
+    "mtime_ns": 1796671338269174100,
+    "indexed_at_ns": 1796671339865610000,
+    "word_count": 983
   },
   "DESIGN.md": {
     "size": 22064,
@@ -1344,10 +1344,10 @@
     "word_count": 178
   },
   "src/api/queries/keys.ts": {
-    "size": 3021,
-    "mtime_ns": 1796421917822555700,
-    "indexed_at_ns": 1796424642920295000,
-    "word_count": 404
+    "size": 3056,
+    "mtime_ns": 1796671014076278800,
+    "indexed_at_ns": 1796671340089866400,
+    "word_count": 410
   },
   "src/api/queries/memberships.ts": {
     "size": 4845,
@@ -1362,10 +1362,10 @@
     "word_count": 292
   },
   "src/api/queries/projects.ts": {
-    "size": 2873,
-    "mtime_ns": 1793179213845341800,
-    "indexed_at_ns": 1796395987186784900,
-    "word_count": 236
+    "size": 3209,
+    "mtime_ns": 1796671014148450400,
+    "indexed_at_ns": 1796671340093866400,
+    "word_count": 263
   },
   "src/api/queries/queries.test.tsx": {
     "size": 16153,
@@ -2448,10 +2448,10 @@
     "word_count": 8
   },
   "src/features/user/pages/UserProfilePage.tsx": {
-    "size": 6963,
-    "mtime_ns": 1796421924955910000,
-    "indexed_at_ns": 1796424643241420300,
-    "word_count": 662
+    "size": 8005,
+    "mtime_ns": 1796671014239131900,
+    "indexed_at_ns": 1796671340377120500,
+    "word_count": 784
   },
   "src/index.css": {
     "size": 19340,
@@ -2667,10 +2667,10 @@
     "word_count": 260
   },
   "src/mocks/handlers/projects.ts": {
-    "size": 9606,
-    "mtime_ns": 1793179213990670700,
-    "indexed_at_ns": 1796395987885651100,
-    "word_count": 915
+    "size": 9694,
+    "mtime_ns": 1796671022809850200,
+    "indexed_at_ns": 1796671340422143700,
+    "word_count": 923
   },
   "src/mocks/handlers/reports.test.ts": {
     "size": 3838,
@@ -2691,10 +2691,10 @@
     "word_count": 230
   },
   "src/mocks/handlers/search.ts": {
-    "size": 8113,
-    "mtime_ns": 1796432418897355900,
-    "indexed_at_ns": 1796432491167562400,
-    "word_count": 826
+    "size": 8096,
+    "mtime_ns": 1796671014041771100,
+    "indexed_at_ns": 1796671340427143600,
+    "word_count": 824
   },
   "src/mocks/handlers/tags.ts": {
     "size": 284,
@@ -2769,10 +2769,10 @@
     "word_count": 508
   },
   "src/shared/components/projects/ProjectCard.tsx": {
-    "size": 11583,
-    "mtime_ns": 1796421924959914100,
-    "indexed_at_ns": 1796424643320546700,
-    "word_count": 1158
+    "size": 11808,
+    "mtime_ns": 1796671014076278800,
+    "indexed_at_ns": 1796671340446149500,
+    "word_count": 1183
   },
   "src/shared/components/projects/index.ts": {
     "size": 328,
@@ -3261,10 +3261,10 @@
     "word_count": 110
   },
   "src/shared/lib/searchText.ts": {
-    "size": 685,
-    "mtime_ns": 1796429943344789800,
-    "indexed_at_ns": 1796430784830019100,
-    "word_count": 82
+    "size": 741,
+    "mtime_ns": 1796671013991228100,
+    "indexed_at_ns": 1796671340472727200,
+    "word_count": 86
   },
   "src/features/search/components/SearchResultsDropdown.test.tsx": {
     "size": 953,
@@ -3285,15 +3285,21 @@
     "word_count": 198
   },
   "src/features/projects/components/ProjectClosingSection.tsx": {
-    "size": 2610,
-    "mtime_ns": 1796670290984356600,
-    "indexed_at_ns": 1796670437900451400,
-    "word_count": 283
+    "size": 2640,
+    "mtime_ns": 1796671014239131900,
+    "indexed_at_ns": 1796671340283039700,
+    "word_count": 287
   },
   "src/features/projects/components/ProjectStateBanner.tsx": {
     "size": 2552,
     "mtime_ns": 1796670290965694000,
     "indexed_at_ns": 1796670437915207800,
     "word_count": 258
+  },
+  "src/features/user/pages/UserProfilePage.test.tsx": {
+    "size": 1858,
+    "mtime_ns": 1796671022831676300,
+    "indexed_at_ns": 1796671340376120500,
+    "word_count": 195
   }
 }
