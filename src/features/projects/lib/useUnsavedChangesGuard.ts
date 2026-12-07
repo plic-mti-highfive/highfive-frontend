@@ -1,13 +1,26 @@
-import { useEffect } from "react";
+import { useCallback, useEffect, useRef } from "react";
+import { useBlocker } from "react-router-dom";
 
 /**
- * Avertit le navigateur avant de fermer l'onglet ou de recharger la page tant
- * que des changements ne sont pas enregistres. `useBlocker` de react-router
- * n'est pas utilisable ici (l'app utilise `<BrowserRouter>`, pas un data
- * router) : la navigation interne est donc gardee a la main par l'editeur
- * (lien retour, bouton Annuler). Le bouton retour du navigateur n'est pas couvert.
+ * Retient la personne tant que des changements ne sont pas enregistres :
+ * navigation interne (liens, boutons, retour du navigateur) via `blocker`,
+ * fermeture ou rechargement de l'onglet via `beforeunload`.
+ *
+ * `allowLeave` leve la garde avant une navigation voulue par la page elle-meme
+ * (enregistrement, suppression), que `dirty` ne reflete pas encore.
  */
-export function useUnsavedChangesGuard(dirty: boolean): void {
+export function useUnsavedChangesGuard(dirty: boolean) {
+  const allowed = useRef(false);
+  const blocker = useBlocker(
+    ({ currentLocation, nextLocation }) =>
+      dirty &&
+      !allowed.current &&
+      currentLocation.pathname !== nextLocation.pathname,
+  );
+  const allowLeave = useCallback(() => {
+    allowed.current = true;
+  }, []);
+
   useEffect(() => {
     if (!dirty) return;
     function handleBeforeUnload(event: BeforeUnloadEvent) {
@@ -16,4 +29,6 @@ export function useUnsavedChangesGuard(dirty: boolean): void {
     window.addEventListener("beforeunload", handleBeforeUnload);
     return () => window.removeEventListener("beforeunload", handleBeforeUnload);
   }, [dirty]);
+
+  return { blocker, allowLeave };
 }
