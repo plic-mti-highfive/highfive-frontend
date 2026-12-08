@@ -2,7 +2,20 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Pencil, Share2 } from "lucide-react";
 
-import { Avatar, Button, IconButton, TagPill } from "@shared/ui";
+import {
+  Avatar,
+  Button,
+  DropdownMenu,
+  DropdownMenuItem,
+  DropdownMenuPopup,
+  DropdownMenuPortal,
+  DropdownMenuPositioner,
+  DropdownMenuTrigger,
+  IconButton,
+  TagPill,
+} from "@shared/ui";
+import { useCurrentUser } from "@features/auth/hooks/useCurrentUser";
+import { ShareProjectDialog } from "@features/messages/components/ShareProjectDialog";
 import { HighfiveButton } from "@shared/components/projects";
 import {
   formatAbsoluteDate,
@@ -40,8 +53,12 @@ export function ProjectHeader({
   highfiveGiven: boolean;
 }) {
   const [copied, setCopied] = useState(false);
+  const [sendOpen, setSendOpen] = useState(false);
+  const { user } = useCurrentUser();
+  // R-P1 : un compte suspendu perd toute capacite d'ecriture.
+  const canSend = user && user.accountStatus !== "suspended";
 
-  async function handleShare() {
+  async function handleCopy() {
     try {
       await navigator.clipboard.writeText(window.location.href);
       setCopied(true);
@@ -126,14 +143,41 @@ export function ProjectHeader({
             count={project.highfiveCount}
             className="h-10 flex-1"
           />
-          <IconButton
-            aria-label={copied ? "Lien copié" : "Partager"}
-            onClick={handleShare}
-            size="lg"
-            className="shrink-0 border border-input bg-card"
-          >
-            <Share2 size={16} />
-          </IconButton>
+          <DropdownMenu>
+            <DropdownMenuTrigger
+              render={
+                <IconButton
+                  aria-label="Partager"
+                  size="lg"
+                  className="shrink-0 border border-input bg-card"
+                />
+              }
+            >
+              <Share2 size={16} />
+            </DropdownMenuTrigger>
+            <DropdownMenuPortal>
+              <DropdownMenuPositioner>
+                <DropdownMenuPopup>
+                  <DropdownMenuItem onClick={handleCopy}>
+                    Copier le lien
+                  </DropdownMenuItem>
+                  {canSend && (
+                    <DropdownMenuItem onClick={() => setSendOpen(true)}>
+                      Envoyer à quelqu'un
+                    </DropdownMenuItem>
+                  )}
+                </DropdownMenuPopup>
+              </DropdownMenuPositioner>
+            </DropdownMenuPortal>
+          </DropdownMenu>
+          {canSend && (
+            <ShareProjectDialog
+              open={sendOpen}
+              onOpenChange={setSendOpen}
+              projectId={project.id}
+              currentUserId={user.id}
+            />
+          )}
         </div>
         {copied && (
           <span role="status" className="text-body-sm text-muted-foreground">

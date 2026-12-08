@@ -73,6 +73,43 @@ export function useMessages(conversationId: string) {
   });
 }
 
+/**
+ * R-MSG4 : la creation d'une conversation ne porte que du texte, la carte du
+ * projet part donc dans un second message.
+ */
+export function useShareProject() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: async ({
+      recipientId,
+      message,
+      projectId,
+    }: {
+      recipientId: string;
+      message: string;
+      projectId: string;
+    }) => {
+      const conversation = await conversationsApi.createConversation({
+        participantIds: [recipientId],
+        message,
+      });
+      await conversationsApi.sendMessage(conversation.id, {
+        attachment: { kind: "project", projectId },
+      });
+      return conversation;
+    },
+    // Meme en echec : le premier message a pu partir.
+    onSettled: (conversation) => {
+      void invalidateConversationList(queryClient);
+      if (conversation) {
+        void queryClient.invalidateQueries({
+          queryKey: queryKeys.conversations.messages(conversation.id),
+        });
+      }
+    },
+  });
+}
+
 export function useCreateConversation() {
   const queryClient = useQueryClient();
   return useMutation({
