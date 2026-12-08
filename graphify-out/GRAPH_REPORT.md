@@ -1,33 +1,33 @@
-# Graph Report - highfive-frontend (2026-12-07)
+# Graph Report - highfive-frontend (2026-12-08)
 
 ## Corpus Check
 
-- 482 files · ~186,278 words
+- 494 files · ~189,413 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 9 file(s) not represented in the graph (top: (none) 6, .example 1, .conf 1)
+- Unclassified: 8 file(s) not represented in the graph (top: (none) 6, .example 1, .conf 1)
 
 ## Summary
 
-- 5534 nodes · 10834 edges · 389 communities (385 shown, 4 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 61 edges (avg confidence: 0.81)
+- 5443 nodes · 10621 edges · 387 communities (382 shown, 5 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 47 edges (avg confidence: 0.79)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
 
-- Built from commit: `3a17cebb`
+- Built from commit: `4e846e25`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 
-- ui/index.ts
+- ModerationSection.tsx
 - api/admin.ts
-- Button
-- lib/customization.ts
+- Field
+- EditableOverview.tsx
 - getDb
-- UserProfilePage.tsx
+- apiFetch
 - data/index.ts
-- CreateProjectPage.tsx
+- api/notifications.ts
 - properties
 - properties
 - lucide-react
@@ -42,11 +42,11 @@
 - properties
 - properties
 - ReportTargetPreview.json
-- devDependencies
+- ErrorState
 - properties
 - PaginatedUserSummary.json
-- zod
-- useDocumentTitle
+- user.ts
+- react-router-dom
 - ConversationDetail.tsx
 - data/users.ts
 - properties
@@ -58,7 +58,7 @@
 - properties
 - properties
 - ProjectBanner.json
-- CommentItem.test.tsx
+- ProjectHeader.tsx
 - TrendingTag.json
 - WallPage.tsx
 - properties
@@ -72,34 +72,34 @@
 - vitest
 - Column.json
 - properties
-- api/users.ts
+- SiteLayout.tsx
 - router.tsx
 - Membership.json
 - properties
 - useWallSync.ts
 - yjsStoreSync.ts
-- SearchPage.tsx
+- ProjectLayout.tsx
 - compilerOptions
 - RegisterInput.json
-- queries.test.tsx
+- domain/index.ts
 - DESIGN.md Design System HighFive!
 - ConversationCreateInput.json
 - UserSummary.json
 - WallSession.json
-- ReportDialog.tsx
-- ProjectCard.tsx
-- apiFetch
-- data/conversations.ts
+- api/customization.ts
+- EditableOverview.tsx
+- api/memberships.ts
+- handlers/customization.test.ts
 - components.json
 - NotificationsPage.tsx
-- api/tasks.ts
+- ProjectCustomizePage.test.tsx
 - project.ts
 - GalleryItem.json
 - properties
 - Tag.json
 - TaskUpdateInput.json
-- membership.ts
-- ProjectCustomizePage.tsx
+- ProjectTeamPage.tsx
+- paginatedSchema
 - api/search.ts
 - db.ts
 - EditableOverview.tsx
@@ -108,14 +108,14 @@
 - ProposedTask.json
 - ReportCreateInput.json
 - properties
-- cn
+- ui/index.ts
 - ViewerBody
 - compilerOptions
 - Highfive.json
 - MessageUpload.json
 - ProjectTheme.json
 - WallToTasksInput.json
-- domain/index.ts
+- auth.test.tsx
 - Cahier de tests highfive-frontend
 - properties
 - author
@@ -125,21 +125,21 @@
 - with
 - api/wall.ts
 - ProjectOverview.tsx
-- api/projects.ts
+- queries/projects.ts
 - properties
 - InvitationCreateInput.json
 - theme
 - theme
 - .portfolio.yml
-- presence.ts
-- vite.config.ts
+- main.tsx
+- @tanstack/react-query
 - AnnouncementCreateInput.json
 - properties
 - items
 - properties
-- FicheIdentityEditor.tsx
-- handlers/customization.test.ts
-- ProjectNewsPage.tsx
+- SearchPage.tsx
+- CommentsSection.tsx
+- CommentItem.test.tsx
 - PRODUCT.md
 - BannerFocal.json
 - CommentCreateInput.json
@@ -148,17 +148,17 @@
 - NotificationPreference.json
 - properties
 - TaskMoveInput.json
-- api/auth.ts
+- queries.test.tsx
 - Changelog
 - ColumnCreateInput.json
 - CustomizationImageUpload.json
 - PaginatedProjectSummary.json
 - properties
 - items
-- ProjectTeamPage.tsx
-- useUnsavedChangesGuard.test.tsx
-- HomePage.tsx
-- handlers/conversations.ts
+- App.tsx
+- customizationFixtures.ts
+- ProjectCard.test.tsx
+- ImageViewer.test.tsx
 - properties
 - id
 - PasswordResetInput.json
@@ -166,9 +166,9 @@
 - focal
 - properties
 - scripts
-- ImageViewer.test.tsx
-- ProjectLayout.tsx
-- auth.test.tsx
+- preload.ts
+- ProjectCustomizePage.tsx
+- projects/lib/labels.ts
 - ApiErrorBody.json
 - properties
 - items
@@ -184,7 +184,7 @@
 - properties
 - e2e
 - SortableList.test.tsx
-- ConversationAvatar.tsx
+- api/comments.ts
 - ConversationUpdateInput.json
 - MessageBodyUpdateInput.json
 - MessageCreateInput.json
@@ -202,14 +202,14 @@
 - mockServiceWorker.js
 - Input
 - HighFive! — frontend
-- queries/auth.ts
+- useUnsavedChangesGuard.test.tsx
 - Table
 - JoinRequestCreateInput.json
 - properties
 - test
-- main.tsx
-- CommentsSection.tsx
-- SiteLayout.tsx
+- contexts/index.ts
+- ProjectNewsPage.tsx
+- ProjectGallery.test.tsx
 - frontend
 - Tableau blanc (tldraw, temps reel)
 - properties
@@ -221,8 +221,8 @@
 - properties
 - total
 - icons.svg (SVG symbol sprite of social/docs icons)
-- check-tokens.mjs
 - export-schemas.mjs
+- AuthLayout.tsx
 - tsconfig.json
 - items
 - properties
@@ -236,8 +236,8 @@
 - Slug.json
 - Username.json
 - steps
-- GalleryEditor.test.tsx
-- App.tsx
+- navigation-pending.ts
+- NeedsEditor.test.tsx
 - ConversationDetail.json
 - ConversationSummary.json
 - CurrentUser.json
@@ -261,9 +261,7 @@
 - Session.json
 - interests
 - permissions
-- accentPresets.test.ts
-- CommentThread.test.tsx
-- ReportDialog.test.tsx
+- pendingSend
 - AccentColor.json
 - AccountStatus.json
 - AdminActionType.json
@@ -410,29 +408,29 @@
 
 ## God Nodes (most connected - your core abstractions)
 
-1. `cn()` - 174 edges
+1. `cn()` - 175 edges
 2. `apiFetch()` - 124 edges
-3. `Button()` - 124 edges
-4. `react` - 121 edges
-5. `react-router-dom` - 60 edges
-6. `vitest` - 55 edges
-7. `lucide-react` - 53 edges
-8. `Avatar()` - 52 edges
-9. `Input()` - 49 edges
-10. `getDb()` - 48 edges
+3. `react` - 123 edges
+4. `Button()` - 122 edges
+5. `react-router-dom` - 62 edges
+6. `vitest` - 59 edges
+7. `lucide-react` - 54 edges
+8. `getDb()` - 51 edges
+9. `Avatar()` - 50 edges
+10. `Input()` - 49 edges
 
 ## Surprising Connections (you probably didn't know these)
 
 - `Carte du code` --references--> `ApiError` [INFERRED]
   CLAUDE.md → src/api/client.ts
-- `Économie de tokens` --references--> `offset()` [INFERRED]
-  CLAUDE.md → src/mocks/data/ids.ts
 - `Don't invent what isn't real` --semantically_similar_to--> `Texte alternatif obligatoire` [INFERRED] [semantically similar]
   PRODUCT.md → docs/v2/customization-scope.md
 - `The Deterministic Tint Rule` --semantically_similar_to--> `Palette de quatre couleurs + presets` [INFERRED] [semantically similar]
   DESIGN.md → docs/v2/customization-scope.md
-- `Règles non négociables` --references--> `EmptyState()` [INFERRED]
-  CLAUDE.md → src/shared/ui/empty-state.tsx
+- `Vérification` --references--> `setupMswServer()` [INFERRED]
+  CLAUDE.md → src/test/msw.ts
+- `Vérification` --references--> `renderRoutes()` [INFERRED]
+  CLAUDE.md → src/test/render.tsx
 
 ## Import Cycles
 
@@ -444,47 +442,47 @@
 - **MSW comme spec backend (V2-5, V2-6, API-ROUTES, SPEC)** — docs_v2_conventions_v2_5, docs_v2_conventions_v2_6, docs_v2_api_routes_doc, docs_v2_backend_spec_doc [INFERRED 0.85]
 - **Personnalisation de la fiche projet (scope, contrat, routes, editeur)** — docs_v2_customization_scope_doc, docs_v2_customization_scope_data_contract, docs_v2_customization_scope_api_routes, docs_v2_customization_scope_editor, docs_v2_customization_scope_moderation [INFERRED 0.85]
 
-## Communities (389 total, 4 thin omitted)
+## Communities (387 total, 5 thin omitted)
 
-### Community 0 - "ui/index.ts"
+### Community 0 - "ModerationSection.tsx"
 
-Cohesion: 0.05
-Nodes (69): Règles non négociables, class-variance-authority, recharts, AnnouncementWithAuthor, useAdminProjectsInfinite(), useAdminStats(), useAdminUsersInfinite(), useDeleteProjectAsAdmin() (+61 more)
+Cohesion: 0.10
+Nodes (41): useAdminProjectsInfinite(), useAdminUsersInfinite(), useDeleteProjectAsAdmin(), useDeleteReportedComment(), useHideReportedComment(), useReactivateUser(), useRejectReport(), useReportsInfinite() (+33 more)
 
 ### Community 1 - "api/admin.ts"
 
-Cohesion: 0.07
-Nodes (26): adminDeleteProject(), getAdminProjectMedia(), getAdminStats(), listAdminTags(), reactivateUser(), rejectReport(), resolveReport(), suspendUser() (+18 more)
+Cohesion: 0.08
+Nodes (28): adminDeleteProject(), getAdminProjectMedia(), getAdminStats(), listAdminTags(), reactivateUser(), rejectReport(), resolveReport(), suspendUser() (+20 more)
 
-### Community 2 - "Button"
+### Community 2 - "Field"
 
-Cohesion: 0.09
-Nodes (56): useAdminProjectMedia(), useAdminRemoveProjectMedia(), useCreateConversation(), useUploadAvatar(), useCreateInvitation(), useCreateJoinRequest(), useSearch(), useUpdateCurrentUser() (+48 more)
+Cohesion: 0.08
+Nodes (62): ApiError, useAdminProjectMedia(), useAdminRemoveProjectMedia(), useCreateConversation(), useUploadAvatar(), useCreateInvitation(), useCreateJoinRequest(), useUpdateCurrentUser() (+54 more)
 
-### Community 3 - "lib/customization.ts"
+### Community 3 - "EditableOverview.tsx"
 
-Cohesion: 0.06
-Nodes (35): CUSTOMIZATION_UNAVAILABLE_CODE, deleteCustomizationImage(), isRouteMissing(), input, updateCustomization(), uploadCustomizationImage(), whenAvailable(), invalidateProjectCards() (+27 more)
+Cohesion: 0.13
+Nodes (21): EditableOverview(), move(), toggle(), GalleryEditor(), handleFiles(), move(), setup(), Harness() (+13 more)
 
 ### Community 4 - "getDb"
 
 Cohesion: 0.06
-Nodes (57): msw, apiConfig, invitationCreateInputSchema, currentUserSchema, enableMocking(), worker, getDb(), buildTargetPreview() (+49 more)
+Nodes (78): msw, ApiConfig, apiConfig, joinRequestCreateInputSchema, columnCreateInputSchema, taskCreateInputSchema, taskMoveInputSchema, taskUpdateInputSchema (+70 more)
 
-### Community 5 - "UserProfilePage.tsx"
+### Community 5 - "apiFetch"
 
-Cohesion: 0.40
-Nodes (8): useMyProjects(), useUser(), useUserProjects(), HiddenProjectsSection(), ProfileSkeleton(), ProjectListSkeleton(), ProjectSection(), UserProfilePage()
+Cohesion: 0.08
+Nodes (37): apiFetch(), ApiFetchOptions, ApiFetchOptionsNoSchema, buildHeaders(), buildUrl(), isFormData(), looksLikeApiErrorBody(), Method (+29 more)
 
 ### Community 6 - "data/index.ts"
 
 Cohesion: 0.04
-Nodes (62): Économie de tokens, announcementSchema, messageSchema, highfiveSchema, membershipSchema, Participation, ProjectState, Visibility (+54 more)
+Nodes (87): adminActionSchema, MessageAttachment, membershipSchema, PATTERN, SIGNUPS_LAST_30_DAYS, announcement(), ANNOUNCEMENTS, comment() (+79 more)
 
-### Community 7 - "CreateProjectPage.tsx"
+### Community 7 - "api/notifications.ts"
 
-Cohesion: 0.10
-Nodes (16): @tanstack/react-query, transitionProject(), queryKeys, useCreateProject(), ProjectCreateInput, ProjectTransition, ProjectUpdateInput, Access (+8 more)
+Cohesion: 0.18
+Nodes (12): getNotificationPreferences(), listNotifications(), markAllNotificationsRead(), markNotificationRead(), updateNotificationPreferences(), useNotifications(), useNotificationsInfinite(), useUnreadNotificationsCount() (+4 more)
 
 ### Community 8 - "properties"
 
@@ -498,8 +496,8 @@ Nodes (46): additionalProperties, default, items, type, format, pattern, type, f
 
 ### Community 10 - "lucide-react"
 
-Cohesion: 0.12
-Nodes (41): lucide-react, CommentWithAuthor, JoinRequestWithUser, LINKS, THEME_ICONS, ThemeSwitcher(), isDoneColumn(), MatrixCell() (+33 more)
+Cohesion: 0.09
+Nodes (51): lucide-react, react-router-dom, AnnouncementWithAuthor, LabLayout(), segmentCls(), LINKS, THEME_ICONS, ThemeSwitcher() (+43 more)
 
 ### Community 11 - "AdminProjectMedia.json"
 
@@ -513,8 +511,8 @@ Nodes (45): maximum, minimum, type, additionalProperties, maximum, minimum, type
 
 ### Community 13 - "dependencies"
 
-Cohesion: 0.08
-Nodes (26): dependencies, @base-ui/react, class-variance-authority, clsx, date-fns, @dnd-kit/core, @dnd-kit/sortable, @fontsource-variable/fraunces (+18 more)
+Cohesion: 0.07
+Nodes (29): dependencies, @base-ui/react@^1.4.1, class-variance-authority@^0.7.1, clsx@^2.1.1, @dnd-kit/sortable@^10.0.0, @fontsource-variable/fraunces@^5.2.9, @fontsource-variable/geist@^5.2.8, lucide-react@^1.14.0 (+21 more)
 
 ### Community 14 - "properties"
 
@@ -528,8 +526,8 @@ Nodes (41): additionalProperties, oneOf, format, pattern, type, maxLength, type,
 
 ### Community 16 - "package.json"
 
-Cohesion: 0.07
-Nodes (30): msw, workerDirectory, name, private, type, version, clsx, @dnd-kit/sortable (+22 more)
+Cohesion: 0.06
+Nodes (48): @tailwindcss/vite@^4.3.0, devDependencies, eslint@^10.3.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.2, globals@^17.6.0, husky@^9.1.7 (+40 more)
 
 ### Community 17 - "properties"
 
@@ -556,10 +554,10 @@ Nodes (36): additionalProperties, format, pattern, type, format, pattern, type, 
 Cohesion: 0.05
 Nodes (36): additionalProperties, additionalProperties, properties, required, type, format, type, maxLength (+28 more)
 
-### Community 22 - "devDependencies"
+### Community 22 - "ErrorState"
 
-Cohesion: 0.09
-Nodes (22): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, husky, jsdom (+14 more)
+Cohesion: 0.12
+Nodes (26): date-fns@^4.1.0, date-fns, useAdminStats(), useMarkAllNotificationsRead(), useMarkNotificationRead(), useMyProjects(), useUser(), useUserProjects() (+18 more)
 
 ### Community 23 - "properties"
 
@@ -571,25 +569,25 @@ Nodes (35): additionalProperties, format, type, maxLength, type, format, pattern
 Cohesion: 0.06
 Nodes (34): additionalProperties, format, type, maxLength, minLength, type, format, pattern (+26 more)
 
-### Community 25 - "zod"
+### Community 25 - "user.ts"
 
-Cohesion: 0.11
-Nodes (24): zod, announcementCreateInputSchema, commentCreateInputSchema, apiErrorBodySchema, CursorPagination, cursorPaginationSchema, idSchema, isoDateTimeSchema (+16 more)
+Cohesion: 0.06
+Nodes (35): getCurrentUser(), login(), logout(), register(), requestPasswordReset(), resetPassword(), getUserByUsername(), getUserProjects() (+27 more)
 
-### Community 26 - "useDocumentTitle"
+### Community 26 - "react-router-dom"
 
-Cohesion: 0.15
-Nodes (16): useDiscoverFeed(), NotFoundPage(), DiscoverSection, DiscoverSectionId, AdminDashboardPage(), EXPLORE_SECTION_IDS, ExploreTabs(), rowFor() (+8 more)
+Cohesion: 0.12
+Nodes (25): useDiscoverFeed(), NotFoundPage(), DiscoverSectionId, AdminDashboardPage(), CreateProjectCta(), EXPLORE_SECTION_IDS, ExploreTabs(), rowFor() (+17 more)
 
 ### Community 27 - "ConversationDetail.tsx"
 
-Cohesion: 0.08
-Nodes (43): invalidateConversationList(), invalidateNotifications(), useAddConversationParticipants(), useConversation(), useConversations(), useDeleteMessage(), useEditMessage(), useGroupDetailMutation() (+35 more)
+Cohesion: 0.07
+Nodes (46): invalidateConversationList(), invalidateNotifications(), useAddConversationParticipants(), useConversation(), useConversations(), useDeleteMessage(), useEditMessage(), useGroupDetailMutation() (+38 more)
 
 ### Community 28 - "data/users.ts"
 
 Cohesion: 0.08
-Nodes (27): alexRivera, amelieVasseur, avatarFor(), baptisteN, camillePetit, cedricP, claraMartinez, compteSupprime (+19 more)
+Nodes (26): alexRivera, amelieVasseur, avatarFor(), baptisteN, camillePetit, cedricP, claraMartinez, compteSupprime (+18 more)
 
 ### Community 29 - "properties"
 
@@ -636,10 +634,10 @@ Nodes (30): additionalProperties, enum, type, additionalProperties, items, prope
 Cohesion: 0.06
 Nodes (30): additionalProperties, maxLength, minLength, type, additionalProperties, properties, required, type (+22 more)
 
-### Community 38 - "CommentItem.test.tsx"
+### Community 38 - "ProjectHeader.tsx"
 
-Cohesion: 0.40
-Nodes (3): COMMENT, Props, setup()
+Cohesion: 0.09
+Nodes (3): ShareProjectDialog(), handleOpenChange(), handleSubmit()
 
 ### Community 39 - "TrendingTag.json"
 
@@ -649,7 +647,7 @@ Nodes (29): enum, type, additionalProperties, enum, type, maxLength, minLength, 
 ### Community 40 - "WallPage.tsx"
 
 Cohesion: 0.13
-Nodes (18): useAcceptSuggestedTasks(), useConvertWallSelectionToTasks(), useSuggestWallTasks(), WallSelectionItem, SuggestTasksPhase, useLabContext(), apiMessage(), describeShape() (+10 more)
+Nodes (19): useAcceptSuggestedTasks(), useConvertWallSelectionToTasks(), useSuggestWallTasks(), WallSelectionItem, SuggestTasksPhase, useLabContext(), apiMessage(), describeShape() (+11 more)
 
 ### Community 41 - "properties"
 
@@ -658,18 +656,18 @@ Nodes (28): additionalProperties, format, pattern, type, format, pattern, type, 
 
 ### Community 42 - "ProjectMediaDialog.test.tsx"
 
-Cohesion: 0.15
-Nodes (8): AdminProjectMedia, IMAGE_BASE, MEDIA, mocks, PROJECT, setup(), PROJECTS, setup()
+Cohesion: 0.25
+Nodes (6): AdminProjectMedia, IMAGE_BASE, MEDIA, mocks, PROJECT, setup()
 
 ### Community 43 - "api/conversations.ts"
 
-Cohesion: 0.05
-Nodes (35): addConversationParticipants(), createConversation(), deleteMessage(), editMessage(), getConversation(), leaveConversation(), listConversations(), markConversationRead() (+27 more)
+Cohesion: 0.07
+Nodes (29): conversationBase, ConversationCreateInput, conversationCreateInputSchema, ConversationDetail, conversationDetailSchema, ConversationParticipantsAddInput, conversationParticipantsAddInputSchema, conversationSchema (+21 more)
 
 ### Community 44 - "accentColor.ts"
 
-Cohesion: 0.11
-Nodes (34): commit(), ACCENT_THEME_SURFACES, accentStyle(), AccentThemeTokens, AccentTokens, cache, contrastRatio(), deriveAccentOn() (+26 more)
+Cohesion: 0.10
+Nodes (38): commit(), ACCENT_THEME_SURFACES, accentAttributes(), accentStyle(), AccentThemeTokens, AccentTokens, cache, contrastRatio() (+30 more)
 
 ### Community 45 - "AcceptSuggestedTasksInput.json"
 
@@ -693,8 +691,8 @@ Nodes (27): Jeu de demo MSW etoffe (23 comptes), Exception : theme de projet cho
 
 ### Community 49 - "vitest"
 
-Cohesion: 0.18
-Nodes (18): Vérification, @testing-library/react, @testing-library/user-event, vitest, TAGS, alexId(), findProject(), renderFiche() (+10 more)
+Cohesion: 0.14
+Nodes (27): Vérification, @testing-library/react, @testing-library/user-event, vitest, TAGS, PROJECTS, send(), alexId() (+19 more)
 
 ### Community 50 - "Column.json"
 
@@ -706,15 +704,15 @@ Nodes (25): additionalProperties, enum, type, format, pattern, type, maxLength, 
 Cohesion: 0.08
 Nodes (25): additionalProperties, type, enum, type, maximum, minimum, type, properties (+17 more)
 
-### Community 52 - "api/users.ts"
+### Community 52 - "SiteLayout.tsx"
 
-Cohesion: 0.14
-Nodes (9): getUserByUsername(), getUserProjects(), listSuggestedPeople(), updateCurrentUser(), UserProjectsResponse, userProjectsResponseSchema, User, UserProfileUpdateInput (+1 more)
+Cohesion: 0.22
+Nodes (11): useTrendingTags(), SiteFooter(), OutletFallback(), SiteLayout(), WORKSPACE_PATHS, itemClass(), SiteMobileTabBar(), preloadMainPagesWhenIdle() (+3 more)
 
 ### Community 53 - "router.tsx"
 
-Cohesion: 0.10
-Nodes (39): AccountMenu(), SiteHeader(), useUnreadMessagesCount(), WorkspaceShell(), NavigationPendingProvider, preloadCreateProject(), preloadCustomizeProject(), preloadHome() (+31 more)
+Cohesion: 0.14
+Nodes (27): WorkspaceShell(), NavigationPendingProvider, preloadCustomizeProject(), preloadNotifications(), AdminDashboardPage, AppRouter(), CreateProjectPage, HomePage (+19 more)
 
 ### Community 54 - "Membership.json"
 
@@ -728,18 +726,18 @@ Nodes (25): maxLength, type, format, pattern, type, enum, type, properties (+17 
 
 ### Community 56 - "useWallSync.ts"
 
-Cohesion: 0.20
-Nodes (13): useWallSession(), getWallSession(), WallRole, Awareness, emptyLive(), FIRST_SYNC_TIMEOUT_MS, idle(), Live (+5 more)
+Cohesion: 0.11
+Nodes (23): @hocuspocus/provider@3.4.4, tldraw@^5.0.0, @hocuspocus/provider, tldraw, useWallSession(), getWallSession(), WallRole, Awareness (+15 more)
 
 ### Community 57 - "yjsStoreSync.ts"
 
-Cohesion: 0.21
-Nodes (12): tldraw, yjs, bindStoreToYjs(), isSharedRecord(), LOCAL_ORIGIN, pullYjsEventIntoStore(), pushChangesToYjs(), putRemoteRecords() (+4 more)
+Cohesion: 0.17
+Nodes (15): @tldraw/editor@5.0.0, yjs@^13.6.33, @tldraw/editor, yjs, bindStoreToYjs(), observer(), isSharedRecord(), LOCAL_ORIGIN (+7 more)
 
-### Community 58 - "SearchPage.tsx"
+### Community 58 - "ProjectLayout.tsx"
 
-Cohesion: 0.11
-Nodes (20): SearchBar(), Header(), SearchResultsSkeleton(), SearchPage(), addFirstVisibleTag(), addTag(), clearFilters(), removeTag() (+12 more)
+Cohesion: 0.17
+Nodes (17): useProjectHighfivers(), useMembers(), useProject(), ProjectBanner(), ProjectFicheHeader(), ProjectHeader(), ProjectDetailSkeleton(), ProjectLayout() (+9 more)
 
 ### Community 59 - "compilerOptions"
 
@@ -751,10 +749,10 @@ Nodes (24): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, jsx
 Cohesion: 0.08
 Nodes (23): additionalProperties, maxLength, minLength, type, format, pattern, type, maxLength (+15 more)
 
-### Community 61 - "queries.test.tsx"
+### Community 61 - "domain/index.ts"
 
-Cohesion: 0.18
-Nodes (19): loadBoard(), setup(), useColumns(), useCreateColumn(), useCreateTask(), useDeleteColumn(), useDeleteTask(), useMoveTask() (+11 more)
+Cohesion: 0.04
+Nodes (69): zod, avatarResponseSchema, uploadAvatar(), loadBoard(), useColumns(), useCreateColumn(), useCreateTask(), useDeleteColumn() (+61 more)
 
 ### Community 62 - "DESIGN.md Design System HighFive!"
 
@@ -776,25 +774,25 @@ Nodes (22): additionalProperties, format, type, maxLength, minLength, type, form
 Cohesion: 0.09
 Nodes (22): additionalProperties, minLength, type, format, pattern, type, properties, canvasId (+14 more)
 
-### Community 66 - "ReportDialog.tsx"
+### Community 66 - "api/customization.ts"
 
-Cohesion: 0.20
-Nodes (8): useCreateReport(), ReportReason, ReportTargetType, AccountStatus, ACCOUNT_STATUS_LABELS, PROJECT_STATE_LABELS, REPORT_REASON_LABELS, REPORT_TARGET_TYPE_LABELS
+Cohesion: 0.23
+Nodes (10): CUSTOMIZATION_UNAVAILABLE_CODE, deleteCustomizationImage(), isRouteMissing(), input, updateCustomization(), uploadCustomizationImage(), whenAvailable(), CustomizationImageUpload (+2 more)
 
-### Community 67 - "ProjectCard.tsx"
+### Community 67 - "EditableOverview.tsx"
 
 Cohesion: 0.17
-Nodes (13): ProjectSummary, HighfiveButtonProps, CardCover(), CardPoster(), HighfiveCount(), MediaTags(), ProjectCard(), ProjectCardProps (+5 more)
+Nodes (14): BannerEditor(), handleFiles(), handleImageClick(), setFocal(), clampPercent(), DEFAULT_FOCAL, EditableSection(), GalleryItemEditor() (+6 more)
 
-### Community 68 - "apiFetch"
+### Community 68 - "api/memberships.ts"
 
-Cohesion: 0.05
-Nodes (45): announcementWithAuthorSchema, createAnnouncement(), deleteAnnouncement(), listAnnouncements(), pinAnnouncement(), apiFetch(), ApiFetchOptions, ApiFetchOptionsNoSchema (+37 more)
+Cohesion: 0.09
+Nodes (24): acceptInvitation(), acceptJoinRequest(), blockMember(), createInvitation(), createJoinRequest(), JoinRequestWithUser, joinRequestWithUserSchema, leaveProject() (+16 more)
 
-### Community 69 - "data/conversations.ts"
+### Community 69 - "handlers/customization.test.ts"
 
-Cohesion: 0.07
-Nodes (27): MessageAttachment, notificationSchema, canalFresque, canalMaree, CHANNEL_TALK, CONVERSATIONS, create(), direct() (+19 more)
+Cohesion: 0.13
+Nodes (16): annickR, ALLOWED_IMAGE_TYPES, canCustomize(), customizationHandlers, findProjectBySlug(), MAX_IMAGE_SIZE, deleteImage(), getMedia() (+8 more)
 
 ### Community 70 - "components.json"
 
@@ -803,18 +801,18 @@ Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent 
 
 ### Community 71 - "NotificationsPage.tsx"
 
-Cohesion: 0.09
-Nodes (34): date-fns, useMarkAllNotificationsRead(), useMarkNotificationRead(), useNotifications(), useNotificationsInfinite(), useUnreadNotificationsCount(), NotificationPreferencesUpdateInput, NotificationSummary (+26 more)
+Cohesion: 0.14
+Nodes (22): NotificationSummary, NotificationTarget, NotificationType, ICON_BY_TYPE, NotificationItem(), handleActivate(), NotificationItemProps, CATEGORY_BY_TYPE (+14 more)
 
-### Community 72 - "api/tasks.ts"
+### Community 72 - "ProjectCustomizePage.test.tsx"
 
-Cohesion: 0.07
-Nodes (25): createColumn(), createTask(), deleteColumn(), deleteTask(), listColumns(), listTasks(), moveTask(), updateTask() (+17 more)
+Cohesion: 0.14
+Nodes (13): ProjectTheme, ColorField(), PaletteButton(), swatchStyle(), Harness(), ThemeEditor(), mocks, png (+5 more)
 
 ### Community 73 - "project.ts"
 
-Cohesion: 0.08
-Nodes (26): AccentColor, accentColorSchema, BannerFocal, bannerFocalSchema, CustomizationImageUpload, CustomizationSectionId, customizationSectionIdSchema, customizationSectionSchema (+18 more)
+Cohesion: 0.07
+Nodes (32): ApiErrorBody, apiErrorBodySchema, CursorPagination, cursorPaginationSchema, slugSchema, AccentColor, accentColorSchema, BannerFocal (+24 more)
 
 ### Community 74 - "GalleryItem.json"
 
@@ -836,30 +834,30 @@ Nodes (20): enum, type, additionalProperties, enum, type, maxLength, minLength, 
 Cohesion: 0.10
 Nodes (20): additionalProperties, items, type, maxLength, type, anyOf, format, pattern (+12 more)
 
-### Community 78 - "membership.ts"
+### Community 78 - "ProjectTeamPage.tsx"
 
-Cohesion: 0.18
-Nodes (10): InvitationCreateInput, invitationSchema, InvitationStatus, invitationStatusSchema, JoinRequestCreateInput, joinRequestCreateInputSchema, joinRequestSchema, JoinRequestStatus (+2 more)
+Cohesion: 0.25
+Nodes (14): useAcceptJoinRequest(), useBlockMember(), useJoinRequests(), useLeaveProject(), useRejectJoinRequest(), useRemoveMember(), useUpdateMemberRole(), OpenNeeds() (+6 more)
 
-### Community 79 - "ProjectCustomizePage.tsx"
+### Community 79 - "paginatedSchema"
 
-Cohesion: 0.06
-Nodes (37): useUploadCustomizationImage(), invalidateProjectLists(), useDeleteProject(), useTransitionProject(), useUpdateProject(), ProjectTheme, Need, ColorField() (+29 more)
+Cohesion: 0.13
+Nodes (16): listAdminProjects(), listAdminUsers(), listReports(), giveHighfive(), HighfiveToggleResponse, highfiveToggleResponseSchema, listProjectHighfivers(), withdrawHighfive() (+8 more)
 
 ### Community 80 - "api/search.ts"
 
-Cohesion: 0.11
-Nodes (15): getDiscoverFeed(), getTrendingTags(), search(), DiscoverFeed, discoverFeedSchema, discoverSectionIdSchema, discoverSectionSchema, SearchEntityType (+7 more)
+Cohesion: 0.12
+Nodes (19): getDiscoverFeed(), getTrendingTags(), search(), DiscoverFeed, discoverFeedSchema, DiscoverSection, discoverSectionIdSchema, discoverSectionSchema (+11 more)
 
 ### Community 81 - "db.ts"
 
-Cohesion: 0.13
-Nodes (29): AdminAction, Report, Announcement, Comment, Conversation, Message, ProjectFile, Highfive (+21 more)
+Cohesion: 0.21
+Nodes (23): AdminAction, Report, Announcement, Comment, Conversation, Message, ProjectFile, Highfive (+15 more)
 
 ### Community 82 - "EditableOverview.tsx"
 
-Cohesion: 0.07
-Nodes (40): ProjectBanner, BannerEditor(), handleFiles(), handleImageClick(), setFocal(), clampPercent(), DEFAULT_FOCAL, BANNER (+32 more)
+Cohesion: 0.09
+Nodes (19): MAX_GALLERY_IMAGES, BANNER, png, setup(), Harness(), UPLOADED, ACCEPTED_IMAGE_ATTRIBUTE, ACCEPTED_IMAGE_TYPES (+11 more)
 
 ### Community 83 - "Need.json"
 
@@ -886,10 +884,10 @@ Nodes (19): additionalProperties, maxLength, type, properties, detail, reason, t
 Cohesion: 0.10
 Nodes (20): properties, accent, avatar, banner, displayName, family, highfiveCount, id (+12 more)
 
-### Community 88 - "cn"
+### Community 88 - "ui/index.ts"
 
-Cohesion: 0.07
-Nodes (40): @base-ui/react, react, react-router-dom, useToggleHighfive(), Logo(), LogoProps, itemClass(), AUTH_TABS (+32 more)
+Cohesion: 0.06
+Nodes (52): @base-ui/react, class-variance-authority, react, SortableRow(), AccentName, twMerge, AVATAR_SIZES, AvatarGroup() (+44 more)
 
 ### Community 89 - "ViewerBody"
 
@@ -921,10 +919,10 @@ Nodes (18): pattern, type, additionalProperties, pattern, type, pattern, type, p
 Cohesion: 0.11
 Nodes (18): additionalProperties, items, minItems, type, type, additionalProperties, properties, required (+10 more)
 
-### Community 95 - "domain/index.ts"
+### Community 95 - "auth.test.tsx"
 
-Cohesion: 0.11
-Nodes (15): createReport(), adminActionSchema, ReportCreateInput, reportSchema, commentSchema, comment(), COMMENTS, COMMENTS_LIST (+7 more)
+Cohesion: 0.21
+Nodes (9): AdminRoute(), AuthPending(), loginRedirect(), ProtectedRoute(), ALEX, ANNICK, loginViaApi(), Whoami() (+1 more)
 
 ### Community 96 - "Cahier de tests highfive-frontend"
 
@@ -963,18 +961,18 @@ Nodes (18): with, cache, cache-from, cache-to, context, images, labels, name (+1
 
 ### Community 103 - "api/wall.ts"
 
-Cohesion: 0.11
-Nodes (14): acceptSuggestedTasks(), convertWallSelectionToTasks(), getWall(), suggestWallTasks(), AcceptSuggestedTasksInput, acceptSuggestedTasksInputSchema, proposedTaskSchema, wallRoleSchema (+6 more)
+Cohesion: 0.17
+Nodes (15): useWall(), acceptSuggestedTasks(), convertWallSelectionToTasks(), getWall(), suggestWallTasks(), AcceptSuggestedTasksInput, acceptSuggestedTasksInputSchema, proposedTaskSchema (+7 more)
 
 ### Community 104 - "ProjectOverview.tsx"
 
 Cohesion: 0.14
-Nodes (18): useProjects(), NearbyProjects(), OpenNeeds(), ProjectNeeds(), ProjectOverview(), BASE, DEFAULT, IMAGE (+10 more)
+Nodes (15): useProjects(), NearbyProjects(), ProjectOverview(), BASE, DEFAULT, IMAGE, NEED, renderOverview() (+7 more)
 
-### Community 105 - "api/projects.ts"
+### Community 105 - "queries/projects.ts"
 
-Cohesion: 0.07
-Nodes (27): listAdminProjects(), listAdminUsers(), listReports(), QueryValue, listMessages(), giveHighfive(), HighfiveToggleResponse, highfiveToggleResponseSchema (+19 more)
+Cohesion: 0.23
+Nodes (10): transitionProject(), invalidateProjectLists(), useCreateProject(), useDeleteProject(), useTransitionProject(), useUpdateProject(), ProjectUpdateInput, DeleteProjectSection() (+2 more)
 
 ### Community 106 - "properties"
 
@@ -1001,15 +999,15 @@ Nodes (17): pattern, type, pattern, type, pattern, type, accent, background (+9 
 Cohesion: 0.12
 Nodes (16): authorship, contribution, course, dates, description, highlight, languages, repo (+8 more)
 
-### Community 111 - "presence.ts"
+### Community 111 - "main.tsx"
 
-Cohesion: 0.24
-Nodes (7): @hocuspocus/provider, @tldraw/editor, Awareness, bindRemotePresence(), presencesFromAwareness(), PresenceState, presenceStateSchema
+Cohesion: 0.18
+Nodes (6): AppProviders(), queryClient, createAppRouter(), ErrorBoundary, Props, State
 
-### Community 112 - "vite.config.ts"
+### Community 112 - "@tanstack/react-query"
 
-Cohesion: 0.40
-Nodes (3): @tailwindcss/vite, vite, @vitejs/plugin-react
+Cohesion: 0.22
+Nodes (9): @tanstack/react-query, deleteFile(), listFiles(), uploadFile(), useDeleteFile(), useFiles(), useUploadFile(), queryKeys (+1 more)
 
 ### Community 113 - "AnnouncementCreateInput.json"
 
@@ -1031,20 +1029,20 @@ Nodes (15): items, type, items, additionalProperties, enum, properties, required
 Cohesion: 0.12
 Nodes (16): additionalProperties, required, type, additionalProperties, properties, required, type, maxItems (+8 more)
 
-### Community 117 - "FicheIdentityEditor.tsx"
+### Community 117 - "SearchPage.tsx"
 
-Cohesion: 0.16
-Nodes (14): useTags(), FicheIdentityEditor(), FieldError(), TagPicker(), PARTICIPATION_LABEL, STATE_LABEL, INFO_FIELD_IDS, InfoIssue (+6 more)
+Cohesion: 0.07
+Nodes (49): useTags(), ProjectSummary, getTagById(), FicheIdentityEditor(), FieldError(), TagPicker(), Access, ACCESS_OPTIONS (+41 more)
 
-### Community 118 - "handlers/customization.test.ts"
+### Community 118 - "CommentsSection.tsx"
 
-Cohesion: 0.12
-Nodes (16): annickR, adminHandlers, ALLOWED_IMAGE_TYPES, canCustomize(), customizationHandlers, findProjectBySlug(), MAX_IMAGE_SIZE, deleteImage() (+8 more)
+Cohesion: 0.27
+Nodes (8): useComments(), useCreateComment(), useHideComment(), copyLink(), CommentsSection(), CommentThread(), setup(), commentAnchor()
 
-### Community 119 - "ProjectNewsPage.tsx"
+### Community 119 - "CommentItem.test.tsx"
 
-Cohesion: 0.47
-Nodes (6): useAnnouncements(), useCreateAnnouncement(), useDeleteAnnouncement(), usePinAnnouncement(), AnnouncementForm(), ProjectNewsPage()
+Cohesion: 0.20
+Nodes (6): CommentWithAuthor, COMMENT, Props, setup(), REPLIES, ROOT
 
 ### Community 120 - "PRODUCT.md"
 
@@ -1086,10 +1084,10 @@ Nodes (15): default, type, properties, maxLength, minLength, type, fulfilled, la
 Cohesion: 0.13
 Nodes (14): additionalProperties, format, pattern, type, maximum, minimum, type, properties (+6 more)
 
-### Community 128 - "api/auth.ts"
+### Community 128 - "queries.test.tsx"
 
-Cohesion: 0.10
-Nodes (16): getCurrentUser(), login(), logout(), register(), requestPasswordReset(), resetPassword(), LoginInput, loginInputSchema (+8 more)
+Cohesion: 0.17
+Nodes (10): useLogin(), useLogout(), useSession(), setup(), TokenStorage, tokenStorage, useCurrentUser(), recordRequests() (+2 more)
 
 ### Community 129 - "Changelog"
 
@@ -1121,25 +1119,25 @@ Nodes (14): pattern, type, properties, enum, type, accent, participation, state 
 Cohesion: 0.16
 Nodes (14): additionalProperties, required, type, default, items, maxItems, type, needs (+6 more)
 
-### Community 135 - "ProjectTeamPage.tsx"
+### Community 135 - "App.tsx"
 
-Cohesion: 0.13
-Nodes (19): TeamMember, useAcceptJoinRequest(), useBlockMember(), useJoinRequests(), useLeaveProject(), useRejectJoinRequest(), useRemoveMember(), useUpdateMemberRole() (+11 more)
+Cohesion: 0.36
+Nodes (4): App(), ScrollToTop(), ScrollToTopButton(), scrollScope()
 
-### Community 136 - "useUnsavedChangesGuard.test.tsx"
+### Community 136 - "customizationFixtures.ts"
 
-Cohesion: 0.50
-Nodes (3): Children, DataRouter(), Slot()
+Cohesion: 0.20
+Nodes (6): CustomizationSection, buildCustomizationImages(), CUSTOMIZATIONS, FixtureImage, IMAGES, DbCustomizationImage
 
-### Community 138 - "HomePage.tsx"
+### Community 138 - "ProjectCard.test.tsx"
 
-Cohesion: 0.15
-Nodes (12): SearchParams, SearchSort, FeaturedMosaic(), SPAN_CLASS, titleFor(), FeedSkeleton(), TILE_SPANS, MOSAIC_MAX (+4 more)
+Cohesion: 0.20
+Nodes (5): ProjectBanner, banner, BANNER, PROJECT, renderCard()
 
-### Community 139 - "handlers/conversations.ts"
+### Community 139 - "ImageViewer.test.tsx"
 
-Cohesion: 0.11
-Nodes (14): conversationParticipantsAddInputSchema, conversationUpdateInputSchema, GROUP_MAX_PARTICIPANTS, MessageAttachmentPreview, DbConversation, FORBIDDEN_MIME, isMessageRequest(), messagesOf() (+6 more)
+Cohesion: 0.22
+Nodes (5): Closed(), Harness(), image(), IMAGES, pan()
 
 ### Community 140 - "properties"
 
@@ -1176,20 +1174,20 @@ Nodes (13): maxLength, type, properties, detail, reason, status, targetType, enu
 Cohesion: 0.15
 Nodes (13): scripts, build, check, check:tokens, dev, export:schemas, format, lint (+5 more)
 
-### Community 147 - "ImageViewer.test.tsx"
+### Community 147 - "preload.ts"
 
-Cohesion: 0.22
-Nodes (5): Closed(), Harness(), image(), IMAGES, pan()
+Cohesion: 0.39
+Nodes (8): preloadHome(), run(), preloadMessages(), preloadProjectDetail(), preloadProjectFiche(), preloadSearch(), preloadUserProfile(), preloadFiche()
 
-### Community 148 - "ProjectLayout.tsx"
+### Community 148 - "ProjectCustomizePage.tsx"
 
-Cohesion: 0.22
-Nodes (15): useProjectHighfivers(), useMembers(), useProject(), ProjectDetailSkeleton(), ProjectLayout(), ProjectOutletContext, getMembershipRole(), getProjectCapabilities() (+7 more)
+Cohesion: 0.15
+Nodes (21): invalidateProjectCards(), useDeleteCustomizationImage(), useUpdateCustomization(), useUploadCustomizationImage(), applyInfoDraft(), getInfoIssues(), INFO_FIELD_IDS, INFO_NEED_MIN (+13 more)
 
-### Community 149 - "auth.test.tsx"
+### Community 149 - "projects/lib/labels.ts"
 
-Cohesion: 0.18
-Nodes (10): tokenStorage, AdminRoute(), AuthPending(), loginRedirect(), ProtectedRoute(), ALEX, ANNICK, loginViaApi() (+2 more)
+Cohesion: 0.25
+Nodes (8): Need, Participation, ProjectState, Visibility, PARTICIPATION_LABEL, STATE_LABEL, STATE_TONE, ProjectSeed
 
 ### Community 150 - "ApiErrorBody.json"
 
@@ -1263,13 +1261,13 @@ Nodes (11): secrets, uses, with, jobs, e2e, name, on, push (+3 more)
 
 ### Community 164 - "SortableList.test.tsx"
 
-Cohesion: 0.20
-Nodes (8): @dnd-kit/core, SortableList(), captured, drop(), Harness(), props(), Row, ROWS
+Cohesion: 0.16
+Nodes (9): @dnd-kit/core@^6.3.1, @dnd-kit/core, SortableList(), captured, drop(), Harness(), props(), Row (+1 more)
 
-### Community 165 - "ConversationAvatar.tsx"
+### Community 165 - "api/comments.ts"
 
-Cohesion: 0.21
-Nodes (11): ConversationAvatar(), AccentName, getAccent(), hashString(), AVATAR_SIZES, AvatarGroup(), AvatarGroupProps, AvatarProps (+3 more)
+Cohesion: 0.25
+Nodes (7): commentWithAuthorSchema, createComment(), deleteComment(), hideComment(), listComments(), useDeleteComment(), userSummarySchema
 
 ### Community 166 - "ConversationUpdateInput.json"
 
@@ -1348,18 +1346,18 @@ Nodes (8): activeClientIds, getResponse(), handleRequest(), IS_MOCKED_RESPONSE, 
 
 ### Community 181 - "Input"
 
-Cohesion: 0.27
-Nodes (11): ApiError, useRegister(), AuthLayout(), LoginPage(), handleSubmit(), safeSuiteRedirect(), RegisterPage(), handleSubmit() (+3 more)
+Cohesion: 0.13
+Nodes (17): useRegister(), useSearch(), AuthLayout(), LoginPage(), handleSubmit(), safeSuiteRedirect(), RegisterPage(), handleSubmit() (+9 more)
 
 ### Community 182 - "HighFive! — frontend"
 
-Cohesion: 0.40
-Nodes (4): Carte du code, Git, graphify, HighFive! — frontend
+Cohesion: 0.29
+Nodes (6): Carte du code, Git, graphify, HighFive! — frontend, Règles non négociables, Économie de tokens
 
-### Community 183 - "queries/auth.ts"
+### Community 183 - "useUnsavedChangesGuard.test.tsx"
 
-Cohesion: 0.26
-Nodes (8): useLogin(), useLogout(), useSession(), useTrendingTags(), getTagById(), useCurrentUser(), TagFilterBar(), useScrollDirection()
+Cohesion: 0.32
+Nodes (4): Children, DataRouter(), Slot(), useUnsavedChangesGuard()
 
 ### Community 185 - "JoinRequestCreateInput.json"
 
@@ -1376,20 +1374,20 @@ Nodes (9): minItems, type, properties, actors, read, target, default, type (+1 m
 Cohesion: 0.22
 Nodes (8): env, IMAGE_NAME, REGISTRY, jobs, test, name, name, runs-on
 
-### Community 188 - "main.tsx"
+### Community 188 - "contexts/index.ts"
 
-Cohesion: 0.11
-Nodes (16): react-dom, AppProviders(), queryClient, renderProfile(), createAppRouter(), ErrorBoundary, AuthProvider(), getStoredTheme() (+8 more)
+Cohesion: 0.19
+Nodes (10): getStoredTheme(), getSystemTheme(), ResolvedTheme, resolveTheme(), Theme, ThemeContext, ThemeContextType, ThemeProvider() (+2 more)
 
-### Community 189 - "CommentsSection.tsx"
+### Community 189 - "ProjectNewsPage.tsx"
 
-Cohesion: 0.27
-Nodes (7): useComments(), useCreateComment(), useHideComment(), copyLink(), CommentsSection(), CommentThread(), commentAnchor()
+Cohesion: 0.24
+Nodes (12): announcementWithAuthorSchema, createAnnouncement(), deleteAnnouncement(), listAnnouncements(), pinAnnouncement(), useAnnouncements(), useCreateAnnouncement(), useDeleteAnnouncement() (+4 more)
 
-### Community 190 - "SiteLayout.tsx"
+### Community 190 - "ProjectGallery.test.tsx"
 
-Cohesion: 0.27
-Nodes (9): NavigationProgress(), SiteFooter(), OutletFallback(), SiteLayout(), WORKSPACE_PATHS, SiteMobileTabBar(), NavigationPendingContext, useNavigationPending() (+1 more)
+Cohesion: 0.43
+Nodes (4): GalleryItem, ProjectGallery(), GALLERY, setup()
 
 ### Community 191 - "frontend"
 
@@ -1446,15 +1444,15 @@ Nodes (8): type, nextCursor, total, properties, maximum, minimum, type, properti
 Cohesion: 0.25
 Nodes (8): favicon.svg (purple lightning-bolt favicon with blurred gradient glows), bluesky-icon symbol, discord-icon symbol, documentation-icon symbol, github-icon symbol, icons.svg (SVG symbol sprite of social/docs icons), social-icon symbol, x-icon symbol
 
-### Community 202 - "check-tokens.mjs"
+### Community 202 - "export-schemas.mjs"
 
-Cohesion: 0.27
-Nodes (7): checkFile(), EXEMPT_FILES, listSourceFiles(), main(), ROOT, RULES, stripComments()
+Cohesion: 0.11
+Nodes (19): checkFile(), EXEMPT_FILES, listSourceFiles(), main(), ROOT, RULES, stripComments(), \_\_dirname (+11 more)
 
-### Community 203 - "export-schemas.mjs"
+### Community 203 - "AuthLayout.tsx"
 
-Cohesion: 0.31
-Nodes (8): \_\_dirname, isZodSchema(), main(), outDir, PAGINATED_EXPORTS, root, schemaNameFromExport(), writeSchema()
+Cohesion: 0.40
+Nodes (4): Logo(), LogoProps, AUTH_TABS, AuthLayoutProps
 
 ### Community 204 - "tsconfig.json"
 
@@ -1521,15 +1519,10 @@ Nodes (6): maxLength, minLength, pattern, $schema, title, type
 Cohesion: 0.43
 Nodes (7): steps, id, if, name, run, uses, steps
 
-### Community 217 - "GalleryEditor.test.tsx"
+### Community 217 - "navigation-pending.ts"
 
-Cohesion: 0.15
-Nodes (7): GalleryItem, MAX_GALLERY_IMAGES, setup(), Harness(), ProjectGallery(), GALLERY, setup()
-
-### Community 218 - "App.tsx"
-
-Cohesion: 0.42
-Nodes (4): App(), ScrollToTop(), ScrollToTopButton(), scrollScope()
+Cohesion: 0.60
+Nodes (3): NavigationProgress(), NavigationPendingContext, useNavigationPending()
 
 ### Community 219 - "ConversationDetail.json"
 
@@ -1645,16 +1638,6 @@ Nodes (6): default, items, maxItems, type, type, interests
 
 Cohesion: 0.40
 Nodes (6): permissions, checks, contents, packages, pull-requests, permissions
-
-### Community 242 - "accentPresets.test.ts"
-
-Cohesion: 0.38
-Nodes (4): ACCENT_NAMES, ACCENT_PRESETS, presetColor(), css
-
-### Community 243 - "CommentThread.test.tsx"
-
-Cohesion: 0.40
-Nodes (4): comment(), REPLIES, ROOT, setup()
 
 ### Community 245 - "AccentColor.json"
 
@@ -1918,8 +1901,8 @@ Nodes (5): on, pull_request, push, branches, branches
 
 ### Community 297 - "SuggestTasksDialog.test.tsx"
 
-Cohesion: 0.33
-Nodes (5): ProposedTask, DraftProposal, SuggestTasksDialogProps, PROPOSALS, setup()
+Cohesion: 0.50
+Nodes (4): ProposedTask, DraftProposal, SuggestTasksDialogProps, PROPOSALS
 
 ### Community 298 - "adminId"
 
@@ -2373,25 +2356,25 @@ Nodes (3): createSessions(), PersistedSessions, storage()
 
 ## Knowledge Gaps
 
-- **42 isolated node(s):** `@fontsource-variable/fraunces`, `@fontsource-variable/geist`, `shadcn`, `tailwindcss`, `tw-animate-css` (+37 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2799 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **27 isolated node(s):** `Accessibilite : pas de standard formel`, `Etapes (kanban)`, `favicon.svg (purple lightning-bolt favicon with blurred gradient glows)`, `bluesky-icon symbol`, `discord-icon symbol` (+22 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2709 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `index.html point d'entree Vite` connect `PRODUCT.md` to `main.tsx`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **What connects `@fontsource-variable/fraunces`, `@fontsource-variable/geist`, `shadcn` to the rest of the system?**
-  _42 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `ui/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.054871220604703244 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `cn` to `ui/index.ts`, `Button`, `UserProfilePage.tsx`, `CreateProjectPage.tsx`, `useUnsavedChangesGuard.test.tsx`, `lucide-react`, `package.json`, `ImageViewer.test.tsx`, `ProjectLayout.tsx`, `auth.test.tsx`, `useDocumentTitle`, `ConversationDetail.tsx`, `SortableList.test.tsx`, `ConversationAvatar.tsx`, `WallPage.tsx`, `accentColor.ts`, `vitest`, `router.tsx`, `Input`, `queries/auth.ts`, `useWallSync.ts`, `SearchPage.tsx`, `main.tsx`, `CommentsSection.tsx`, `queries.test.tsx`, `SiteLayout.tsx`, `ReportDialog.tsx`, `ProjectCard.tsx`, `NotificationsPage.tsx`, `ProjectCustomizePage.tsx`, `EditableOverview.tsx`, `GalleryEditor.test.tsx`, `App.tsx`, `ProjectOverview.tsx`, `FicheIdentityEditor.tsx`?**
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
+- **What connects `Accessibilite : pas de standard formel`, `Etapes (kanban)`, `favicon.svg (purple lightning-bolt favicon with blurred gradient glows)` to the rest of the system?**
+  _27 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `ModerationSection.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.09948979591836735 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `ui/index.ts` to `queries.test.tsx`, `ModerationSection.tsx`, `Field`, `App.tsx`, `lucide-react`, `ImageViewer.test.tsx`, `dependencies`, `package.json`, `ProjectCustomizePage.tsx`, `ErrorState`, `react-router-dom`, `ConversationDetail.tsx`, `SortableList.test.tsx`, `ProjectHeader.tsx`, `WallPage.tsx`, `accentColor.ts`, `vitest`, `SiteLayout.tsx`, `router.tsx`, `Input`, `useUnsavedChangesGuard.test.tsx`, `useWallSync.ts`, `ProjectLayout.tsx`, `contexts/index.ts`, `ProjectNewsPage.tsx`, `ProjectGallery.test.tsx`, `EditableOverview.tsx`, `ProjectCustomizePage.test.tsx`, `EditableOverview.tsx`, `navigation-pending.ts`, `NeedsEditor.test.tsx`, `auth.test.tsx`, `ProjectOverview.tsx`, `queries/projects.ts`, `main.tsx`, `SearchPage.tsx`, `CommentsSection.tsx`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Should `api/admin.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.06507936507936508 - nodes in this community are weakly interconnected._
-- **Should `Button` be split into smaller, more focused modules?**
-  _Cohesion score 0.09009009009009009 - nodes in this community are weakly interconnected._
-- **Should `lib/customization.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07862903225806452 - nodes in this community are weakly interconnected._
+- **Should `Field` be split into smaller, more focused modules?**
+  _Cohesion score 0.07912322908313285 - nodes in this community are weakly interconnected._
+- **Should `EditableOverview.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.12923076923076923 - nodes in this community are weakly interconnected._
