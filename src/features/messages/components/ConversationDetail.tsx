@@ -12,6 +12,7 @@ import {
   useSendMessage,
   useUploadMessageAttachment,
 } from "@/api/queries/conversations";
+import { useFetchProject } from "@/api/queries/projects";
 import {
   Button,
   EmptyState,
@@ -21,6 +22,7 @@ import {
   Spinner,
 } from "@shared/ui";
 import { getConversationDisplay } from "../lib/conversationDisplay";
+import { findProjectSlug } from "../lib/projectLink";
 import { ConversationAvatar } from "./ConversationAvatar";
 import { GroupSettingsDialog } from "./GroupSettingsDialog";
 import { MessageBubble } from "./MessageBubble";
@@ -48,6 +50,7 @@ export function ConversationDetail({
   const messages = useMessages(conversationId);
   const sendMessage = useSendMessage(conversationId);
   const uploadAttachment = useUploadMessageAttachment(conversationId);
+  const fetchProject = useFetchProject();
   const editMessage = useEditMessage(conversationId);
   const deleteMessage = useDeleteMessage(conversationId);
   const markRead = useMarkConversationRead();
@@ -106,11 +109,27 @@ export function ConversationDetail({
     void messages.fetchNextPage();
   }
 
+  /** R-MSG4 : un lien illisible part comme simple texte. */
+  async function projectAttachment(
+    body: string,
+  ): Promise<MessageAttachment | undefined> {
+    const slug = findProjectSlug(body);
+    if (!slug) return undefined;
+    try {
+      const project = await fetchProject(slug);
+      return { kind: "project", projectId: project.id };
+    } catch {
+      return undefined;
+    }
+  }
+
   async function handleSend({ body, file }: MessageDraft) {
     let attachment: MessageAttachment | undefined;
     if (file) {
       const upload = await uploadAttachment.mutateAsync(file);
       attachment = { kind: "upload", uploadId: upload.id };
+    } else {
+      attachment = await projectAttachment(body);
     }
     await sendMessage.mutateAsync({ body: body || undefined, attachment });
   }

@@ -33,6 +33,16 @@ export function useProject(slug: string) {
   });
 }
 
+/** Lecture ponctuelle d'une fiche, hors rendu (carte projet d'un message). */
+export function useFetchProject() {
+  const queryClient = useQueryClient();
+  return (slug: string) =>
+    queryClient.fetchQuery({
+      queryKey: queryKeys.projects.detail(slug),
+      queryFn: () => projectsApi.getProject(slug),
+    });
+}
+
 export function useMyProjects() {
   return useQuery({
     queryKey: queryKeys.projects.mine(),
