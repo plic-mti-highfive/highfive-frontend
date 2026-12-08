@@ -63,6 +63,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Page Notifications paginee (« Charger la suite »).
   - Erreurs de creation de conversation et d'action sur un message affichees.
 
+- Partage d'une fiche (R-MSG4) : le bouton « Partager » ouvre un menu
+  (« Copier le lien », « Envoyer à quelqu'un »), et un lien de fiche collé dans
+  une conversation ajoute la carte du projet au message.
+
 ### Changed
 
 - Jeu de demo (MSW) beaucoup plus vivant : 23 comptes, un « A propos » sur
